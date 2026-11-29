@@ -26,6 +26,14 @@ Kanken game for beginners (a dream)
 
 ## Credits
 
-Word data from [OpenJLPT](PASTE-THE-REPO-URL-HERE) (CC BY-SA 4.0), built on
-[Jonathan Waller's JLPT lists](https://www.tanos.co.uk/jlpt/),
-[JMdict/KANJIDIC2](https://www.edrdg.org/) (EDRDG), and [Tatoeba](https://tatoeba.org).
+## Credits
+
+Word data from [OpenJLPT](https://github.com/evanclan/OpenJLPT), which is built on
+[Jonathan Waller's JLPT lists](https://www.tanos.co.uk/jlpt/) (CC BY),
+[JMdict/KANJIDIC2](https://www.edrdg.org/) (EDRDG, used under the
+[EDRDG licence](https://www.edrdg.org/edrdg/licence.html)), and
+[Tatoeba](https://tatoeba.org) example sentences (CC BY 2.0 FR).
+
+The word data in this repo is licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes I made are noted
+in the commit history.
