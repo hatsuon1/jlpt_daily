@@ -23,3 +23,9 @@ version 0.1.0
 Kanken game for beginners (a dream)
 - easier version of kanken using real example sentences
 - handwriting
+
+## Credits
+
+Word data from [OpenJLPT](PASTE-THE-REPO-URL-HERE) (CC BY-SA 4.0), built on
+[Jonathan Waller's JLPT lists](https://www.tanos.co.uk/jlpt/),
+[JMdict/KANJIDIC2](https://www.edrdg.org/) (EDRDG), and [Tatoeba](https://tatoeba.org).
