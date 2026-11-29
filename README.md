@@ -26,8 +26,6 @@ Kanken game for beginners (a dream)
 
 ## Credits
 
-## Credits
-
 Word data from [OpenJLPT](https://github.com/evanclan/OpenJLPT), which is built on
 [Jonathan Waller's JLPT lists](https://www.tanos.co.uk/jlpt/) (CC BY),
 [JMdict/KANJIDIC2](https://www.edrdg.org/) (EDRDG, used under the
