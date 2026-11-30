@@ -20,7 +20,9 @@ fetch("/jlpt_daily/data/json/words/n5.json") // fetch resolves with res
   .then(res => res.json()) // returns res.json()
   .then(words => {
     todaysWord = words[0]; // later: pick by date
-    console.log(words[1]); // <<< FOR DEBUGGING PURPOSES >>>
+    if (todaysWord.reading === ""){
+      console.log("there is no reading")
+    }
     document.getElementById("change-text").textContent = todaysWord.word;
   });
 
