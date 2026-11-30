@@ -5,7 +5,7 @@
 // randmize output based on date
 //
 "use strict"; // "modern way" of javascript
-console.log("Loaded");
+
 
 // Where we get the answers from
 const form = document.querySelector("#guess-form"); // form contains the submit
@@ -14,6 +14,8 @@ const responseInput = document.querySelector("#response");
 //variables
 let todaysWord = null; // holds today's word of the day based on time
 let count = 0; // how many times the user got it wrong
+
+
 
 // 1. A separate helper function just for the confusing Date math
 function getDayOfYear() {
@@ -42,9 +44,6 @@ async function loadDailyWord() {
 
 // 3. Run it!
 loadDailyWord();
-
-//expermentation
-const form2 = document.querySelector("#guess-form");
 
 /*
 Runs whenever the form is submitted, however it happens:
