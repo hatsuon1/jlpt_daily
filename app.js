@@ -24,7 +24,7 @@ fetch("/jlpt_daily/data/json/words/n5.json") // fetch resolves with res
       console.log("there is no reading")
     }
     console.log(words[0])
-    document.getElementById("change-text").textContent = todaysWord.meaning;
+    document.getElementById("change-text").textContent = todaysWord.meanings;
   });
 
 //expermentation
