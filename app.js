@@ -19,7 +19,7 @@ let count = 0; // how many times the user got it wrong
 fetch("/jlpt_daily/data/json/words/n5.json") // fetch resolves with res
   .then(res => res.json()) // returns res.json()
   .then(words => {
-    now = new Date()
+    const now = new Date()
     const startOfYear = new Date(now.getFullYear(), 0 , 1);
     const msPerDay = 1000 * 60 * 60 * 24;
     const dayOfYear = Math.ceil((now - startOfYear) / msPerDay); 
