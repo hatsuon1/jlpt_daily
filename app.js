@@ -15,19 +15,33 @@ const responseInput = document.querySelector("#response");
 let todaysWord = null; // holds today's word of the day based on time
 let count = 0; // how many times the user got it wrong
 
-// a way to get data from .json files
-fetch("/jlpt_daily/data/json/words/n5.json") // fetch resolves with res
-  .then(res => res.json()) // returns res.json()
-  .then(words => {
-    const now = new Date()
-    const startOfYear = new Date(now.getFullYear(), 0 , 1);
-    const msPerDay = 1000 * 60 * 60 * 24;
-    const dayOfYear = Math.ceil((now - startOfYear) / msPerDay); 
+// 1. A separate helper function just for the confusing Date math
+function getDayOfYear() {
+  const now = new Date();
+  const startOfYear = new Date(now.getFullYear(), 0, 1);
+  const msPerDay = 1000 * 60 * 60 * 24;
+  
+  // Using Math.floor instead of Math.ceil so Jan 1st starts at index 0
+  return Math.floor((now - startOfYear) / msPerDay);
+}
 
-    todaysWord = words[0]; // later: pick by date
-    console.log(words[0])
-    document.getElementById("change-text").textContent = todaysWord.meanings;
-  });
+// 2. The main function to load the file and update the page
+async function loadDailyWord() {
+  const res = await fetch("/jlpt_daily/data/json/words/n5.json");
+  const words = await res.json();
+
+  const dayNumber = getDayOfYear();
+
+  // The % (modulo) wraps back around to 0 if dayNumber is bigger than your word list!
+  const wordIndex = dayNumber % words.length; 
+  const todaysWord = words[wordIndex];
+
+  console.log("Today's word:", todaysWord);
+  document.getElementById("change-text").textContent = todaysWord.meanings;
+}
+
+// 3. Run it!
+loadDailyWord();
 
 //expermentation
 const form2 = document.querySelector("#guess-form");
