@@ -19,6 +19,8 @@ let count = 0; // how many times the user got it wrong
 fetch("/jlpt_daily/data/json/words/n5.json") // fetch resolves with res
   .then(res => res.json()) // returns res.json()
   .then(words => {
+
+    console.log(new Date())
     todaysWord = words[0]; // later: pick by date
     console.log(words[0])
     document.getElementById("change-text").textContent = todaysWord.meanings;
