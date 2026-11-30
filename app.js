@@ -23,7 +23,7 @@ fetch("/jlpt_daily/data/json/words/n5.json") // fetch resolves with res
     if (todaysWord.reading === ""){
       console.log("there is no reading")
     }
-    console.log(todaysWord[0])
+    console.log(words[0])
     document.getElementById("change-text").textContent = todaysWord.word;
   });
 
