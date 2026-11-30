@@ -33,7 +33,7 @@ async function loadDailyWord() {
   const dayNumber = getDayOfYear();
 
   // The % (modulo) wraps back around to 0 if dayNumber is bigger than your word list!
-  const wordIndex = dayNumber % words.length; 
+  const wordIndex = dayNumber % words.length + 1; 
   const todaysWord = words[wordIndex];
 
   console.log("Today's word:", todaysWord);
