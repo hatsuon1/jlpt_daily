@@ -52,11 +52,11 @@ form.addEventListener("submit", function (event) {
   if (!todaysWord) return;
 
   const cleaned = responseInput.value.trim();
-  if (!cleaned) return; // Ignore empty submissions
+  if (!cleaned) return; // Ignore empty submissions which seems similar to python
 
   // Check if the guess matches the word or reading
   if (cleaned === todaysWord.word || cleaned === todaysWord.reading) {
-    console.log("correct");
+    console.log("correct"); //hiragana or kanji gives tells us correct
 
     // Hide the mobile keyboard so it doesn't block the popup
     responseInput.blur();
@@ -74,6 +74,11 @@ form.addEventListener("submit", function (event) {
   } else {
     counter++;
     console.log("incorrect, attempts:", counter);
+
+    if(counter == 4) {
+      //then display you lost box
+      console.log(`Player lost answer: ${todaysWord.word} : ${todaysWord.reading}`
+    }
     responseInput.value = ""; // Optional: clear input for the next guess
   }
 });

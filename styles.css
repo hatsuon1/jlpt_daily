@@ -80,7 +80,9 @@ body {
   border-radius: 6px;
 }
 
-  /* animating the characters later */
+/*--------------------------------*/
+/* animating the characters later */
+/*================================*/
 .char {
   display: inline-block; /* makes spans into something that can be animated in the future */
 }
@@ -161,7 +163,7 @@ body {
 
 /* Dialog when the player wins */
 
-#win-modal {
+#result-modal {
   border: none;
   border-radius: 12px;
   padding: 0;
@@ -172,7 +174,7 @@ body {
 }
 
 /* Dims the background behind the popup */
-#win-modal::backdrop {
+#result-modal::backdrop {
   background: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(2px);
 }
@@ -197,3 +199,5 @@ body {
   cursor: pointer;
   width: 100%; /* Easy thumb-tap target on mobile */
 }
+
+/* Dialog when player loses
