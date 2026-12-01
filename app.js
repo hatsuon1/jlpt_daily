@@ -1,9 +1,10 @@
 "use strict";
 
-// 1. Grab DOM elements
+// 1. Grab DOM elements (Updated to match your HTML)
 const form = document.querySelector("#guess-form");
 const responseInput = document.querySelector("#response");
-const winModal = document.getElementById("win-modal");
+const resultModal = document.getElementById("result-modal");
+const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
 
 // 2. Store the daily word and guess counter at the top level
@@ -35,50 +36,45 @@ loadDailyWord();
 
 // 5. Modal close listeners
 closeModalBtn.addEventListener("click", () => {
-  winModal.close();
+  resultModal.close();
 });
 
-winModal.addEventListener("click", (event) => {
-  if (event.target === winModal) {
-    winModal.close();
+resultModal.addEventListener("click", (event) => {
+  if (event.target === resultModal) {
+    resultModal.close();
   }
 });
+
+// Helper function to open the modal for either win or loss
+function showResultModal(titleText, attemptCount) {
+  responseInput.blur();
+  responseInput.disabled = true;
+
+  modalTitle.textContent = titleText;
+  document.getElementById("result-word").textContent = `Word: ${todaysWord.word}`;
+  document.getElementById("result-reading").textContent = `Reading: ${todaysWord.reading}`;
+  document.getElementById("result-attempts").textContent = `Attempts: ${attemptCount}`;
+
+  resultModal.showModal();
+}
 
 // 6. Handle form submissions
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  // Guard clause: stop if the JSON hasn't finished loading yet
   if (!todaysWord) return;
 
   const cleaned = responseInput.value.trim();
-  if (!cleaned) return; // Ignore empty submissions which seems similar to python
+  if (!cleaned) return;
 
-  // Check if the guess matches the word or reading
   if (cleaned === todaysWord.word || cleaned === todaysWord.reading) {
-    console.log("correct"); //hiragana or kanji gives tells us correct
-
-    // Hide the mobile keyboard so it doesn't block the popup
-    responseInput.blur();
-
-    // Fill in the popup details
-    document.getElementById("win-word").textContent = `Word: ${todaysWord.word}`;
-    document.getElementById("win-reading").textContent = `Reading: ${todaysWord.reading}`;
-    document.getElementById("win-attempts").textContent = `Attempts: ${counter + 1}`;
-
-    // Disable input and submit button so they can't keep submitting after winning
-    responseInput.disabled = true;
-
-    // Open the popup
-    winModal.showModal();
+    showResultModal("Correct!", counter + 1);
   } else {
     counter++;
-    console.log("incorrect, attempts:", counter);
+    responseInput.value = "";
 
-    if(counter == 4) {
-      //then display you lost box
-      console.log(`Player lost answer: ${todaysWord.word} : ${todaysWord.reading}`);
+    if (counter === 4) {
+      showResultModal("Out of Attempts!", counter);
     }
-    responseInput.value = ""; // Optional: clear input for the next guess
   }
 });
