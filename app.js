@@ -29,23 +29,27 @@ function getDayOfYear() {
 
 // 2. The main function to load the file and update the page
 async function loadDailyWord() {
-  //
   const res = await fetch("/jlpt_daily/data/json/words/n5.json");
-  console.log(res)
-
-  //
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const words = await res.json();
-  console.log(words)
 
-  const dayNumber = getDayOfYear();
+  const startDate = new Date(2026, 0, 1); 
+  const today = new Date();
+  startDate.setHours(0, 0, 0, 0);
+  today.setHours(0, 0, 0, 0);
 
-  // The % (modulo) wraps back around to 0 if dayNumber is bigger than your word list!
-  const wordIndex = dayNumber % words.length; 
+  const msPerDay = 1000 * 60 * 60 * 24;
+  const daysElapsed = Math.round((today - startDate) / msPerDay);
+
+  const wordIndex = daysElapsed % words.length;
   const todaysWord = words[wordIndex];
 
-  console.log("Today's word:", todaysWord);
   document.getElementById("change-text").textContent = todaysWord.meanings;
+
+  // Return the object so other functions can use it
+  return todaysWord; 
 }
+
 
 // 3. Run it!
 loadDailyWord();
