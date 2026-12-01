@@ -77,7 +77,7 @@ form.addEventListener("submit", function (event) {
 
     if(counter == 4) {
       //then display you lost box
-      console.log(`Player lost answer: ${todaysWord.word} : ${todaysWord.reading}`
+      console.log(`Player lost answer: ${todaysWord.word} : ${todaysWord.reading}`);
     }
     responseInput.value = ""; // Optional: clear input for the next guess
   }
