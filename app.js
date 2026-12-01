@@ -3,6 +3,11 @@
 // 1. Grab DOM elements (Updated to match your HTML)
 const form = document.querySelector("#guess-form");
 const responseInput = document.querySelector("#response");
+
+// We are selecting all the line class
+const lines = document.querySelectorAll(".line");
+let linesIndex = 0;
+
 const resultModal = document.getElementById("result-modal");
 const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
@@ -70,6 +75,11 @@ form.addEventListener("submit", function (event) {
   if (cleaned === todaysWord.word || cleaned === todaysWord.reading) {
     showResultModal("Correct!", counter + 1);
   } else {
+
+    if (lines[counter]) {
+      lines[counter].textContent = cleaned;
+    }
+
     counter++;
     responseInput.value = "";
 
