@@ -55,3 +55,36 @@ form.addEventListener("submit", function (event) {
     console.log("incorrect, attempts:", counter);
   }
 });
+
+const winModal = document.getElementById("win-modal");
+const closeModalBtn = document.getElementById("close-modal-btn");
+
+// Close popup when clicking the Close button
+closeModalBtn.addEventListener("click", () => {
+  winModal.close();
+});
+
+// Close popup if user taps outside the box on the dark backdrop
+winModal.addEventListener("click", (event) => {
+  if (event.target === winModal) {
+    winModal.close();
+  }
+});
+
+// --- Inside your existing form submit listener ---
+if (cleaned === todaysWord.word || cleaned === todaysWord.reading) {
+  // 1. Hide the mobile keyboard so it doesn't block the popup
+  responseInput.blur();
+
+  // 2. Fill in the popup details
+  document.getElementById("win-word").textContent = `Word: ${todaysWord.word}`;
+  document.getElementById("win-reading").textContent = `Reading: ${todaysWord.reading}`;
+  document.getElementById("win-attempts").textContent = `Attempts: ${counter + 1}`;
+
+  // 3. Disable input so they can't keep submitting after winning
+  responseInput.disabled = true;
+
+  // 4. Open the popup
+  winModal.showModal();
+}
+
