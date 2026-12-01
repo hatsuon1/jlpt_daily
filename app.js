@@ -29,8 +29,13 @@ function getDayOfYear() {
 
 // 2. The main function to load the file and update the page
 async function loadDailyWord() {
+  //
   const res = await fetch("/jlpt_daily/data/json/words/n5.json");
+  console.log(res)
+
+  //
   const words = await res.json();
+  console.log(words)
 
   const dayNumber = getDayOfYear();
 
