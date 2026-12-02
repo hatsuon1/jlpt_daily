@@ -1,4 +1,6 @@
 "use strict";
+// add a review feature for past words seen
+  // store locally on computer
 
 // 1. Grab DOM elements (Updated to match your HTML)
 const form = document.querySelector("#guess-form");
