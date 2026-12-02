@@ -18,6 +18,7 @@ const closeModalBtn = document.getElementById("close-modal-btn");
 let todaysWord = null;
 let counter = 0;
 
+
 // 3. Load the daily word and update the page
 async function loadDailyWord() {
   const res = await fetch("/jlpt_daily/data/json/words/n5.json");
@@ -29,13 +30,17 @@ async function loadDailyWord() {
   startDate.setHours(0, 0, 0, 0);
   today.setHours(0, 0, 0, 0);
 
+
   const msPerDay = 1000 * 60 * 60 * 24;
   const daysElapsed = Math.round((today - startDate) / msPerDay);
 
   const wordIndex = daysElapsed % words.length;
   todaysWord = words[wordIndex];
 
+  console.log(todaysWord);
+
   document.getElementById("change-text").textContent = todaysWord.meanings;
+  document.getElementById("example-text").textContent = todaysWord.meanings;
 }
 
 // 4. Run it!
