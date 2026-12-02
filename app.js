@@ -40,7 +40,7 @@ async function loadDailyWord() {
   console.log(todaysWord);
 
   document.getElementById("change-text").textContent = todaysWord.meanings;
-  document.getElementById("example-text").textContent = todaysWord.meanings;
+  document.getElementById("example-text").textContent = todaysWord.examples;
 }
 
 // 4. Run it!
