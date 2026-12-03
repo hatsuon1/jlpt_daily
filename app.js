@@ -27,9 +27,15 @@ const closeModalBtn = document.getElementById("close-modal-btn");
 let todaysWord = null;
 let counter = 0;
 
-
 // 3. Load the daily word and update the page
 async function loadDailyWord(level) {
+
+  const counter = 0;
+  const linesIndex = 0;
+
+  for (const line of lines) {
+    line.textContent = "";
+  }
 
   const address = "/jlpt_daily/data/json/words/";
   const extension = ".json"
