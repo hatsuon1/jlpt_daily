@@ -30,6 +30,7 @@ let counter = 0;
 // 3. Load the daily word and update the page
 async function loadDailyWord(level) {
 
+  responseInput.disabled = false;
   counter = 0;
   linesIndex = 0;
 
