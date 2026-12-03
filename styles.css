@@ -61,6 +61,11 @@ body {
   text-align: center;
 }
 
+/* hint box */
+.hint {
+  
+}
+
 /* the boxes for player attempts */
 
 #lines {
