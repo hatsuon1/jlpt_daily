@@ -66,6 +66,7 @@ body {
 #change-text {
   font-size:xx-large;
   text-align: center;
+  white-space: pre-line;
 }
 
 /* hint box */
