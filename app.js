@@ -17,7 +17,6 @@ const responseInput = document.querySelector("#response");
 
 // We are selecting all the line class
 const lines = document.querySelectorAll(".line");
-let linesIndex = 0;
 
 const resultModal = document.getElementById("result-modal");
 const modalTitle = resultModal.querySelector("h2");
@@ -32,7 +31,6 @@ async function loadDailyWord(level) {
 
   responseInput.disabled = false;
   counter = 0;
-  linesIndex = 0;
 
   for (const line of lines) {
     line.textContent = "";
