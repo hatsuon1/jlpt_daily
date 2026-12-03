@@ -58,6 +58,7 @@ body {
 /* jlpt level which prints: n5, n4, n3, n2 */
 #level-text {
   color:#6B7280;
+  font-family: "Roboto Mono", monospace;
 }
 
 /* question text */
