@@ -57,7 +57,7 @@ async function loadDailyWord() {
     document.getElementById("example-text2").textContent = todaysWord.examples[1].en;
     
   }
-
+}
 // 4. Run it!
 loadDailyWord();
 
