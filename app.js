@@ -5,7 +5,7 @@
 // 1. Grab DOM elements (Updated to match your HTML)
 
 // menu modal
-const menuBtn = docment.getElementById("menu-btn");
+const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
 
 const form = document.querySelector("#guess-form");
