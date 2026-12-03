@@ -18,10 +18,11 @@
             <!--RADIO BUTTON FEATURE-->
             <!--example n5=false n4=true n3=false n2=false n1=false and beyond=false-->
 
-            <div class="menu-wrapper">
-                <button type="button" id="menu-btn" aria-label="Open settings">☰</button>
+            <button type="button" id="menu-btn" aria-label="Open settings">☰</button>
+            
+            <dialog id="menu-modal">
 
-                <div id="settings-menu" class="dropdown hidden">
+                <div id="settings-menu" class="dropdown">
                     <!--Where the radio buttons go-->
                     <label><input type="radio" name="jlpt" value="n5" checked> N5</label>
                     <label><input type="radio" name="jlpt" value="n4"> N4</label>
@@ -32,7 +33,7 @@
                     <label><input type="button" name="game-list" value="Other Games"></label>
                     <!--add dark mode okay set to default -->
                 </div>
-            </div>
+            </dialog>
         </header>
 
         <main>

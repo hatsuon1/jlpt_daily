@@ -3,6 +3,11 @@
   // store locally on computer
 
 // 1. Grab DOM elements (Updated to match your HTML)
+
+// menu modal
+const menuBtn = docment.getElementById("menu-btn");
+const menuModal = document.getElementById("menu-modal");
+
 const form = document.querySelector("#guess-form");
 const responseInput = document.querySelector("#response");
 
