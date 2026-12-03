@@ -7,6 +7,7 @@
 // menu modal
 const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
+const closeMenuBtn = document.getElementById("close-menu-btn")
 
 const form = document.querySelector("#guess-form");
 const responseInput = document.querySelector("#response");
@@ -60,7 +61,7 @@ menuBtn.addEventListener("click", () => {
 
 // 5. Modal close listeners
 
-closeModalBtn.addEventListener("click", () => {
+closeMenuBtn.addEventListener("click", () => {
   menuModal.close();
 });
 
