@@ -19,6 +19,11 @@ body {
   padding: 0 1rem;
 }
 
+#settings-menu {
+  display: flex;
+  flex-direction: column;
+}
+
 .menu-wrapper, .spacer{
   flex: 1;
 }
