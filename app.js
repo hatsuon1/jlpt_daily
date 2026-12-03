@@ -54,7 +54,12 @@ async function loadDailyWord() {
 // 4. Run it!
 loadDailyWord();
 
+menuBtn.addEventListener("click", () => {
+  menuModal.showModal();
+});
+
 // 5. Modal close listeners
+
 closeModalBtn.addEventListener("click", () => {
   resultModal.close();
 });
