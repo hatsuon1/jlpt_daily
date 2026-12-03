@@ -45,18 +45,10 @@ async function loadDailyWord() {
 
   console.log(todaysWord);
 
-  if (todaysWord.meanings.length >= 2) {
-    for (const word of todaysWord.meanings) {
-      document.getElementById("change-text").textContent = word;
-      document.getElementById("example-text1").textContent = todaysWord.examples[0].en;
-      document.getElementById("example-text2").textContent = todaysWord.examples[1].en;
-    }
-  }
-  else {
-    document.getElementById("change-text").textContent = todaysWord.meanings;
-    document.getElementById("example-text1").textContent = todaysWord.examples[0].en;
-    document.getElementById("example-text2").textContent = todaysWord.examples[1].en;
-  }
+  document.getElementById("change-text").textContent = todaysWord.meanings.join("<br>");
+  document.getElementById("example-text1").textContent = todaysWord.examples[0].en;
+  document.getElementById("example-text2").textContent = todaysWord.examples[1].en;
+  
 }
 // 4. Run it!
 loadDailyWord();
