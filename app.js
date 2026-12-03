@@ -7,7 +7,9 @@
 // menu modal
 const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
-const closeMenuBtn = document.getElementById("close-menu-btn")
+const closeMenuBtn = document.getElementById("close-menu-btn");
+
+const levelText = document.getElementById("level-text");
 
 const form = document.querySelector("#guess-form");
 const responseInput = document.querySelector("#response");
@@ -44,6 +46,8 @@ async function loadDailyWord() {
   todaysWord = words[wordIndex];
 
   console.log(todaysWord);
+
+  document.getElementById("level-text").textContent = todaysWord.level;
 
   document.getElementById("change-text").textContent = todaysWord.meanings.join(",\n");
   document.getElementById("example-text1").textContent = todaysWord.examples[0].en;
