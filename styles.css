@@ -44,11 +44,6 @@ body {
   cursor: pointer;
 }
 
-.dropdown {
-  position: absolute;
-  right: 0;
-}
-
 /* ---- The board game design ---- */
 
 /* jlpt level which prints: n5, n4, n3, n2 */
