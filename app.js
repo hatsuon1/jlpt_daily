@@ -30,15 +30,15 @@ let counter = 0;
 // 3. Load the daily word and update the page
 async function loadDailyWord(level) {
 
-  const counter = 0;
-  const linesIndex = 0;
+  counter = 0;
+  linesIndex = 0;
 
   for (const line of lines) {
     line.textContent = "";
   }
 
   const address = "/jlpt_daily/data/json/words/";
-  const extension = ".json"
+  const extension = ".json";
 
   const res = await fetch(address + level + extension);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
