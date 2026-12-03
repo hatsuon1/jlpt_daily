@@ -18,6 +18,8 @@ const responseInput = document.querySelector("#response");
 // We are selecting all the line class
 const lines = document.querySelectorAll(".line");
 
+const jaSentences = todaysWord.example.map(ex => ex.ja);
+
 const resultModal = document.getElementById("result-modal");
 const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
@@ -103,6 +105,11 @@ function showResultModal(titleText, attemptCount) {
   document.getElementById("result-word").textContent = `Word: ${todaysWord.word}`;
   document.getElementById("result-reading").textContent = `Reading: ${todaysWord.reading}`;
   document.getElementById("result-attempts").textContent = `Attempts: ${attemptCount}`;
+
+  // japanese example sentences
+
+  document.getElementById("result-translations").textContent = jaSentences.join("\n");
+  
 
   resultModal.showModal();
 }
