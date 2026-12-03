@@ -61,6 +61,10 @@ menuBtn.addEventListener("click", () => {
 // 5. Modal close listeners
 
 closeModalBtn.addEventListener("click", () => {
+  menuModal.close();
+});
+
+closeModalBtn.addEventListener("click", () => {
   resultModal.close();
 });
 
