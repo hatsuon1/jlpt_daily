@@ -9,6 +9,7 @@ const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
 const closeMenuBtn = document.getElementById("close-menu-btn");
 
+const radiosJlptSelection = document.querySelectorAll('input[name="jlpt"]');
 const levelText = document.getElementById("level-text");
 
 const form = document.querySelector("#guess-form");
@@ -28,8 +29,12 @@ let counter = 0;
 
 
 // 3. Load the daily word and update the page
-async function loadDailyWord() {
-  const res = await fetch("/jlpt_daily/data/json/words/n5.json");
+async function loadDailyWord(level) {
+
+  const address = "/jlpt_daily/data/json/words/";
+  const extension = ".json"
+
+  const res = await fetch(address + level + extension);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const words = await res.json();
 
@@ -47,15 +52,22 @@ async function loadDailyWord() {
 
   console.log(todaysWord);
 
-  document.getElementById("level-text").textContent = todaysWord.level;
+  levelText.textContent = todaysWord.level;
 
   document.getElementById("change-text").textContent = todaysWord.meanings.join(",\n");
   document.getElementById("example-text1").textContent = todaysWord.examples[0].en;
   document.getElementById("example-text2").textContent = todaysWord.examples[1].en;
   
 }
+
+for (const radio of radiosJlptSelection) {
+  radio.addEventListener("change", () => {
+    loadDailyWord(radio.value);
+  });
+}
+
 // 4. Run it!
-loadDailyWord();
+loadDailyWord("n5");
 
 menuBtn.addEventListener("click", () => {
   menuModal.showModal();
