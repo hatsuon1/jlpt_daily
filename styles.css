@@ -214,4 +214,8 @@ body {
   width: 100%; /* Easy thumb-tap target on mobile */
 }
 
+#result-translations {
+  white-space: pre-line;
+}
+
 /* Dialog when player loses
