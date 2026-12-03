@@ -55,6 +55,11 @@ body {
 
 /* ---- The board game design ---- */
 
+/* jlpt level which prints: n5, n4, n3, n2 */
+#level-text {
+  color:#6B7280;
+}
+
 /* question text */
 #change-text {
   font-size:xx-large;
@@ -63,7 +68,7 @@ body {
 
 /* hint box */
 .hint-decor {
-
+  
 }
 
 /* the boxes for player attempts */
