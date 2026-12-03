@@ -175,6 +175,10 @@ body {
   }
 }
 
+[hidden] {
+  display: none;
+}
+
 
 /* Dialog when the player wins */
 
