@@ -107,7 +107,7 @@ function showResultModal(titleText, attemptCount) {
   // japanese example sentences
 
   const jaSentences = todaysWord.examples.map(ex => ex.ja);
-  document.getElementById("result-translations").textContent = jaSentences.join("\n");
+  document.getElementById("result-translations").textContent = jaSentences.join(",\n");
   
 
   resultModal.showModal();
