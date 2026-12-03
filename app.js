@@ -19,6 +19,7 @@ const responseInput = document.querySelector("#response");
 const lines = document.querySelectorAll(".line");
 
 const resultModal = document.getElementById("result-modal");
+const viewResultsBtn = document.getElementById("view-results-btn");
 const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
 
@@ -109,9 +110,14 @@ function showResultModal(titleText, attemptCount) {
   const jaSentences = todaysWord.examples.map(ex => ex.ja);
   document.getElementById("result-translations").textContent = jaSentences.join(",\n");
   
-
+  viewResultsBtn.hidden = false;
+  
   resultModal.showModal();
 }
+
+viewResultsBtn.addEventListener("click", () => {
+  resultModal.showModal();
+});
 
 // 6. Handle form submissions
 form.addEventListener("submit", function (event) {
