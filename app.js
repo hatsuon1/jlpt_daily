@@ -120,9 +120,9 @@ function showResultModal(titleText, attemptCount) {
   responseInput.disabled = true;
 
   modalTitle.textContent = titleText;
-  document.getElementById("result-word").textContent = `Word: ${todaysWord.word}`;
-  document.getElementById("result-reading").textContent = `Reading: ${todaysWord.reading}`;
-  document.getElementById("result-attempts").textContent = `Attempts: ${attemptCount}`;
+  document.getElementById("result-word").textContent = `${todaysWord.word}`;
+  document.getElementById("result-reading").textContent = `${todaysWord.reading}`;
+  document.getElementById("result-attempts").textContent = `${attemptCount}`;
 
   // japanese example sentences
 
