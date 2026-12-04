@@ -23,8 +23,8 @@ const viewResultsBtn = document.getElementById("view-results-btn");
 const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
 
-const supabaseUrl = 'YOUR_SUPABASE_URL';
-const supabaseKey = 'YOUR_SUPABASE_ANON_KEY';
+const supabaseUrl = 'https://ivjxtjnagnpmauymbyxn.supabase.co';
+const supabaseKey = 'sb_publishable_FW3amZOWoatYKLXe3x-ltw_z-vipOB-';
 const db = supabase.createClient(supabaseUrl, supabaseKey);
 
 
