@@ -23,9 +23,12 @@ body {
 /* !--- menu sandwich button --- */
 /*===============================*/
 #settings-menu {
-  display: flex;
-  flex-direction: column;
-  padding: 3rem;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+  align-items: center;
+  justify-items: center;
+  padding: 15px;
 }
 
 .menu-wrapper, .spacer{
