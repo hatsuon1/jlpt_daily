@@ -38,13 +38,6 @@ body {
   justify-content: flex-end; /* pushes the button to the right */
 }
 
-#menu-modal {
-  border: none;
-  border-radius: 12px;
-  max-width: 400px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
-}
-
 /* JLPT TITLE DECORATION */
 #title {
   text-align: center;
@@ -189,7 +182,7 @@ body {
 
 /* Dialog when the player wins */
 
-#result-modal {
+#result-modal, #menu-modal {
   border: none;
   border-radius: 12px;
   padding: 0;
@@ -200,7 +193,7 @@ body {
 }
 
 /* Dims the background behind the popup */
-#result-modal::backdrop {
+#result-modal::backdrop, #menu-modal::backdrop {
   background: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(2px);
 }
