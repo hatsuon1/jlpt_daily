@@ -23,9 +23,28 @@ const viewResultsBtn = document.getElementById("view-results-btn");
 const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
 
+const supabaseUrl = 'YOUR_SUPABASE_URL';
+const supabaseKey = 'YOUR_SUPABASE_ANON_KEY';
+const db = supabase.createClient(supabaseUrl, supabaseKey);
+
+
 // 2. Store the daily word and guess counter at the top level
 let todaysWord = null;
 let counter = 0;
+
+// for supabase
+async function submitReport(questionId, issueType, comment) {
+  const { error } = await db
+    .from('question_reports')
+    .insert([{ question_id: questionId, issue_type: issueType, comment: comment }]);
+
+  if (error) {
+    alert('Failed to send report.');
+    console.error(error);
+  } else {
+    alert('Thanks! Report saved to database.');
+  }
+}
 
 // 3. Load the daily word and update the page
 async function loadDailyWord(level) {
