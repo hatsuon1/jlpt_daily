@@ -38,6 +38,11 @@ body {
   justify-content: flex-end; /* pushes the button to the right */
 }
 
+#menu-modal {
+  border: none;
+  border-radius: 12px;
+}
+
 /* JLPT TITLE DECORATION */
 #title {
   text-align: center;
