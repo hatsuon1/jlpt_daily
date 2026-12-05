@@ -192,10 +192,13 @@ body {
   max-width: 400px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
   text-align: center;
+}
 
-  /* align items to the center for menu-modal*/
+/* Only apply flex when the dialog is actually open */
+#result-modal[open], #menu-modal[open] {
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 /* Dims the background behind the popup */
