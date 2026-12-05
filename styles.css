@@ -226,4 +226,43 @@ body {
   white-space: pre-line;
 }
 
+/* Align the label contents nicely */
+.btn-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Hide the default radio button accessibly */
+.btn-option input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  position: absolute;
+  opacity: 0;
+}
+
+/* Create the checkmark placeholder before the text */
+.btn-option input[type="radio"] + span::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  text-align: center;
+  margin-right: 6px;
+  font-weight: bold;
+  color: #4caf50; /* Checkmark color */
+}
+
+/* Show the checkmark when checked */
+.btn-option input[type="radio"]:checked + span::before {
+  content: "✔";
+}
+
+/* Keep keyboard navigation accessible */
+.btn-option:has(input[type="radio"]:focus-visible) {
+  outline: 2px solid #4caf50;
+  outline-offset: 2px;
+}
+
 /* Dialog when player loses
