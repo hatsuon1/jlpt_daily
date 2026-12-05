@@ -229,6 +229,7 @@ body {
 }
 
 /* Base bordered button style */
+/* also to align the boxes */
 .btn-option {
   display: flex;
   align-items: center;
