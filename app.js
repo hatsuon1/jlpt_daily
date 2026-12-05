@@ -177,6 +177,7 @@ form.addEventListener("submit", function (event) {
   if (!cleaned) return;
 
   if (cleaned === todaysWord.word || cleaned === todaysWord.reading) {
+    lines[counter].textContent = cleaned;
     showResultModal("Correct!", counter + 1);
   } else {
 
