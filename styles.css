@@ -228,14 +228,6 @@ body {
   white-space: pre-line;
 }
 
-/* Arrange the buttons in your menu */
-#settings-menu {
-  display: flex;
-  flex-direction: column; /* Stacks them neatly; change to 'row' for side-by-side */
-  gap: 10px;
-  max-width: 240px;
-}
-
 /* Base bordered button style */
 .btn-option {
   display: flex;
