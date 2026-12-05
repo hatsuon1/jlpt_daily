@@ -5,7 +5,7 @@
 // 1. Grab DOM elements (Updated to match your HTML)
 
 // menu modal
-const defaultLevel = "n5";
+const DEFAULT_LEVEL = "n5";
 
 const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
@@ -86,6 +86,18 @@ async function loadDailyWord(level) {
   document.getElementById("example-text2").textContent = todaysWord.examples[1].en;
   
 }
+
+function resetRadioDefaults() {
+  const radios = document.querySelectorAll('input[name="jlpt"]');
+  radios.forEach((radio) => {
+    radio.checked = radio.value === DEFAULT_LEVEL;
+  });
+}
+
+// helps reset the radio buttons
+window.addEventListener("DOMContentLoaded", resetRadioDefaults);
+window.addEventListener("pageshow", resetRadioDefaults);
+
 
 for (const radio of radiosJlptSelection) {
   radio.addEventListener("change", () => {
