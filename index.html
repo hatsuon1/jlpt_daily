@@ -43,60 +43,59 @@
         </header>
 
         <main>
-        <p id="level-text"></p>
+            <p id="level-text"></p>
 
-        <!--start of board 1 X 4 pancake grid-->
-        <!--beginning of QUESTION-->
-        <p id="change-text"></p>
-        <p class="hint-decor"><b>Ex 1:</b> <span id="example-text1"></span></p>
-        <p class="hint-decor"><b>Ex 2:</b> <span id="example-text2"></span></p>
-        <!--end of QUESTION-->
+            <!--start of board 1 X 4 pancake grid-->
+            <!--beginning of QUESTION-->
+            <p id="change-text"></p>
+            <p class="hint-decor"><b>Ex 1:</b> <span id="example-text1"></span></p>
+            <p class="hint-decor"><b>Ex 2:</b> <span id="example-text2"></span></p>
+            <!--end of QUESTION-->
  
         
-        <!--Player Responses-->
-        <!-- TODO -->
-        <!--a rainbow like border when someone wins-->
-        <div id="lines">
-            <!-- add a fade in for the text -->
-            <!-- a shaking feature for the characters -->
-            <div class="line"></div>
-            <div class="line"></div>
-            <div class="line"></div>
-            <div class="line"></div>
-        </div>
-        <!--end of PLAYER RESPONSES-->
-
-        <!-- end of board -->
-
-        <!--where the player inserts and submits their answer-->
-        <form id="guess-form" class="align-form">
-            <!-- TEXTBOX -->
-             <!--TODO-->
-             <!--Text shrinks as more characters are added-->
-            <input id="response" 
-            autocomplete="off"
-            autocapitalize="off"
-            autocorrect="off"
-            spellcheck="false"
-            type="text" placeholder="Enter Your Answer Here">
-            
-            <button id="checking-response" class="btn-checking-response" type="submit" role="button">submit</button>
-            <button type="button" id="view-results-btn" class="btn-checking-response" hidden>View results</button>
-        </form>
-        
-        <dialog id="result-modal">
-            <div class="modal-content">
-            <h2></h2>
-            <p><b>Word:</b> <span id="result-word"></span></p>
-            <p><b>Reading:</b> <span id="result-reading"></span></p>
-            <p><b>Attempts:</b> <span id="result-attempts"></span></p>
-
-            <p id="result-translations"></p>
-
-            <button id="close-modal-btn" type="button">Close</button>
+            <!--Player Responses-->
+            <!-- TODO -->
+            <!--a rainbow like border when someone wins-->
+            <div id="lines">
+                <!-- add a fade in for the text -->
+                <!-- a shaking feature for the characters -->
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
             </div>
-        </dialog>
+            <!--end of PLAYER RESPONSES-->
 
+            <!-- end of board -->
+
+            <!--where the player inserts and submits their answer-->
+            <form id="guess-form" class="align-form">
+                <!-- TEXTBOX -->
+                <!--TODO-->
+                <!--Text shrinks as more characters are added-->
+                <input id="response" 
+                autocomplete="off"
+                autocapitalize="off"
+                autocorrect="off"
+                spellcheck="false"
+                type="text" placeholder="Enter Your Answer Here">
+            
+                <button id="checking-response" class="btn-checking-response" type="submit" role="button">submit</button>
+                <button type="button" id="view-results-btn" class="btn-checking-response" hidden>View results</button>
+            </form>
+        
+            <dialog id="result-modal">
+                <div class="modal-content">
+                    <h2></h2>
+                    <p><b>Word:</b> <span id="result-word"></span></p>
+                    <p><b>Reading:</b> <span id="result-reading"></span></p>
+                    <p><b>Attempts:</b> <span id="result-attempts"></span></p>
+
+                    <p id="result-translations"></p>
+
+                    <button id="close-modal-btn" type="button">Close</button>
+                </div>
+            </dialog>
         </main>
     </body>
 </html>

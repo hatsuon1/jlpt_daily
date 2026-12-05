@@ -56,6 +56,7 @@ async function submitReport(questionId, issueType, comment) {
 async function loadDailyWord(level) {
 
   responseInput.disabled = false;
+  viewResultsBtn.hidden = true;
   counter = 0;
 
   for (const line of lines) {
@@ -91,7 +92,10 @@ async function loadDailyWord(level) {
   
 }
 
+// ===================================================
+// RESETING ALL VARIABLES WHEN PAGE IS RELOADED
 // sandiwch main menu code resets radio to n5
+// ===================================================
 function resetRadioDefaults() {
   const radios = document.querySelectorAll('input[name="jlpt"]');
   radios.forEach((radio) => {
@@ -103,7 +107,11 @@ function resetRadioDefaults() {
 window.addEventListener("DOMContentLoaded", resetRadioDefaults);
 window.addEventListener("pageshow", resetRadioDefaults);
 
+function resetViewResults () {
 
+}
+
+// ----------------------------------------------------
 for (const radio of radiosJlptSelection) {
   radio.addEventListener("change", () => {
     loadDailyWord(radio.value);
