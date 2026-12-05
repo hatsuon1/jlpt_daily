@@ -87,6 +87,7 @@ async function loadDailyWord(level) {
   
 }
 
+// sandiwch main menu code resets radio to n5
 function resetRadioDefaults() {
   const radios = document.querySelectorAll('input[name="jlpt"]');
   radios.forEach((radio) => {
