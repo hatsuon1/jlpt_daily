@@ -106,7 +106,7 @@ body {
   flex-direction: column;
 }
 
-/* Player input box  */
+/* Player in-put box  */
 #response {
     /* Size & Spacing */
   width: 100%;
@@ -127,6 +127,8 @@ body {
 
   /* Smooth Interaction */
   transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+
+  margin-bottom: 1rem;
 }
 
 /* submit button for player response */
