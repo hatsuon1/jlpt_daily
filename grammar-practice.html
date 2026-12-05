@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <title>JLPT Daily</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="styles.css">
+
+        
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+
+        <script src="app.js" defer></script>
+    </head>
+    <body>
+        <header class="top-bar">
+            
+        </header>
+        <main>
+                <h2 id="grammar-sentence"></h2>
+            <form>
+                <input id="response" 
+                autocomplete="off"
+                autocapitalize="off"
+                autocorrect="off"
+                spellcheck="false"
+                type="text" placeholder="Enter Your Answer Here">
+                <button id="checking-response" class="btn-checking-response" type="submit" role="button">submit</button>
+                <button type="button" id="view-results-btn" class="btn-checking-response" hidden>View results</button>     
+            </form>
+
+        </main>
+    </body>
+</html>

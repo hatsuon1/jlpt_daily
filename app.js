@@ -1,6 +1,10 @@
 "use strict";
-// add a review feature for past words seen
-  // store locally on computer
+// ---------- TODO ----------
+// make a calendar
+// create review calender
+  // create a seen list for the player
+
+// ==========================
 
 // 1. Grab DOM elements (Updated to match your HTML)
 
