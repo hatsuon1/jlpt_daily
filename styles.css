@@ -226,43 +226,62 @@ body {
   white-space: pre-line;
 }
 
-/* Align the label contents nicely */
+/* Arrange the buttons in your menu */
+#settings-menu {
+  display: flex;
+  flex-direction: column; /* Stacks them neatly; change to 'row' for side-by-side */
+  gap: 10px;
+  max-width: 240px;
+}
+
+/* Base bordered button style */
 .btn-option {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  padding: 10px 18px;
+  border: 2px solid #555555;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #e0e0e0; /* Light text for dark mode */
+  font-weight: 600;
   cursor: pointer;
   user-select: none;
+  transition: all 0.2s ease;
 }
 
-/* Hide the default radio button accessibly */
+/* Hover effect */
+.btn-option:hover {
+  border-color: #888888;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Hide the default radio circle accessibly */
 .btn-option input[type="radio"] {
-  appearance: none;
-  -webkit-appearance: none;
   position: absolute;
   opacity: 0;
+  pointer-events: none;
 }
 
-/* Create the checkmark placeholder before the text */
-.btn-option input[type="radio"] + span::before {
-  content: "";
-  display: inline-block;
-  width: 16px;
-  text-align: center;
-  margin-right: 6px;
-  font-weight: bold;
-  color: #4caf50; /* Checkmark color */
+/* Selected / Checked button state */
+.btn-option:has(input[type="radio"]:checked) {
+  border-color: #4caf50;
+  background-color: rgba(76, 175, 80, 0.15);
+  color: #ffffff;
 }
 
-/* Show the checkmark when checked */
+/* Add a checkmark before the text when selected */
 .btn-option input[type="radio"]:checked + span::before {
-  content: "✔";
+  content: "✔ ";
+  color: #4caf50;
+  margin-right: 6px;
 }
 
-/* Keep keyboard navigation accessible */
+/* Keyboard navigation focus ring */
 .btn-option:has(input[type="radio"]:focus-visible) {
-  outline: 2px solid #4caf50;
+  outline: 2px solid #81c784;
   outline-offset: 2px;
 }
+
 
 /* Dialog when player loses
