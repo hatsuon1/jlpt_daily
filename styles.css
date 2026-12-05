@@ -249,7 +249,6 @@ body {
   border: 2px solid #555555;
   border-radius: 8px;
   background-color: transparent;
-  color: #e0e0e0; /* Light text for dark mode */
   font-weight: 600;
   cursor: pointer;
   user-select: none;
