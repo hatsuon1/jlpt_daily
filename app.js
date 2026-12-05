@@ -55,6 +55,8 @@ async function submitReport(questionId, issueType, comment) {
 // 3. Load the daily word and update the page
 async function loadDailyWord(level) {
 
+  // resetting all variables for each jlpt level
+  document.getElementById("response").value = "";
   responseInput.disabled = false;
   viewResultsBtn.hidden = true;
   counter = 0;
