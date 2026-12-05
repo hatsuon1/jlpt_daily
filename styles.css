@@ -260,7 +260,7 @@ body {
 .btn-option:has(input[type="radio"]:checked) {
   border-color: #4caf50;
   background-color: rgba(76, 175, 80, 0.15);
-  color: #ffffff;
+  color: #8C8C8C;
 }
 
 /* Add a checkmark before the text when selected */
