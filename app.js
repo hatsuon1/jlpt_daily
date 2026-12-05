@@ -5,6 +5,8 @@
 // 1. Grab DOM elements (Updated to match your HTML)
 
 // menu modal
+const defaultLevel = "n5";
+
 const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
 const closeMenuBtn = document.getElementById("close-menu-btn");
