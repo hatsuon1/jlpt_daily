@@ -193,7 +193,7 @@ body {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
   text-align: center;
 
-  /* align items to the center for menu-modal
+  /* align items to the center for menu-modal*/
   display: flex;
   justify-content: center;
 }
