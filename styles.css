@@ -26,6 +26,7 @@ body {
   display: grid;
   grid-template-columns: repeat(1, 1fr);
   gap: 16px;
+  display: grid;
   align-items: center;
   justify-items: center;
   padding: 15px;
@@ -193,8 +194,6 @@ body {
   max-width: 400px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
   text-align: center;
-  display: grid;
-  justify-content: center;
 }
 
 /* Dims the background behind the popup */
