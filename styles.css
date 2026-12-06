@@ -103,8 +103,8 @@ body {
 
 /* Player Guess FORM */
 .align-form {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  justify-items: center;
 }
 
 /* Player in-put box  */
