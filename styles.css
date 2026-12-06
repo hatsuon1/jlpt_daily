@@ -3,9 +3,9 @@
   box-sizing: border-box;
 }
 body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    display: grid;
+    justify-items: center;
+    align-items: center; /*what is the purpose of this?*/
     margin: 0 auto;
     max-width: 1000px;
     padding: 1rem;
