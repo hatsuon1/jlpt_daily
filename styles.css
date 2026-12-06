@@ -110,7 +110,7 @@ body {
 /* Player in-put box  */
 #response {
     /* Size & Spacing */
-  width: 100%;
+  width: 85%;
   padding: 12px 16px;
   box-sizing: border-box;
 
@@ -156,7 +156,7 @@ body {
   user-select: none;
   -webkit-user-select: none;
   touch-action: manipulation;
-  width: 100%;
+  width: 85%;
 }
 
 .btn-checking-response:hover {
