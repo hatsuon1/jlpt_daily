@@ -70,7 +70,7 @@ body {
 
 /* hint box */
 .hint-decor {
-  width: 500px;
+  width: auto;
 }
 
 /* the boxes for player attempts */
