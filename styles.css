@@ -76,7 +76,8 @@ body {
 /* the boxes for player attempts */
 
 #lines {
-  display: flex;
+  display: grid;
+  justify-items: center;
   flex-direction: column; /* with flex it sets everything inside of lines as columns */
   gap: 8px;
   padding: 12px 16px;
