@@ -10,8 +10,11 @@ html { font-size: 16px; }
 dialog[open] {
   display: flex;
   flex-direction: column;
+  justify-content: flex-start;
   max-height: 90dvh;
   overflow-y: auto;
+  margin: auto;
+  box-sizing: border-box;
 }
 
 
