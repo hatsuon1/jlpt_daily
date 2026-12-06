@@ -7,19 +7,13 @@ html { font-size: 16px; }
 @media (min-width: 1800px) { html { font-size: 22px; } }
 
 /*claude fixes */
-dialog {
-  /* Prevent the dialog from exceeding the screen height */
-  max-height: 90dvh;
-  max-width: 90vw;
-  
-  /* Allow scrolling if content is taller than the landscape screen */
-  overflow-y: auto;
-  
-  /* Keep everything neatly contained */
+dialog[open] {
   display: flex;
   flex-direction: column;
-  box-sizing: border-box;
+  max-height: 90dvh;
+  overflow-y: auto;
 }
+
 
 
 body {
