@@ -74,7 +74,7 @@ body {
 }
 
 #sentences{
-  width: 100%;
+  width: 90%;
   display: grid;
   justify-items: center;
 }
