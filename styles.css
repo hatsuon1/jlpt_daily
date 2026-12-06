@@ -73,6 +73,12 @@ body {
   width: auto;
 }
 
+#sentences{
+  width: 100%;
+  display: grid;
+  justify-items: center;
+}
+
 /* the boxes for player attempts */
 
 #lines {
