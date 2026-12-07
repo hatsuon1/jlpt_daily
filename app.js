@@ -158,7 +158,7 @@ function showResultModal(titleText, attemptCount) {
   const jaSentences = todaysWord.examples.map(ex => ex.ja);
   const enSentences = todaysWord.examples.map(ex => ex.en);
   document.getElementById("result-translations").textContent = jaSentences.join(",\n");
-  document.getElementById("result-translations").textContent = enSentences.join(",\n");
+  document.getElementById("result-translations2").textContent = enSentences.join(",\n");
   
   viewResultsBtn.hidden = false;
   
