@@ -159,8 +159,8 @@ function showResultModal(titleText, attemptCount) {
   const output = document.getElementById("result-translations"); 
   
   output.innerHTML = sentences
-    .map(item => `${item.ja} — ${item.en}`)
-    .join("\n");
+    .map(item => `${item.ja} \n ${item.en}`)
+    .join("\n\n");
 
   viewResultsBtn.hidden = false;  
   resultModal.showModal();
