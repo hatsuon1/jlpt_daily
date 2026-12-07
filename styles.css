@@ -53,6 +53,13 @@ body {
   justify-content: flex-end; /* pushes the button to the right */
 }
 
+.right-group {
+  display: flex;
+  gap: 12px;
+  justify-self: end;
+}
+
+
 /* JLPT TITLE DECORATION */
 #title {
   text-align: center;
