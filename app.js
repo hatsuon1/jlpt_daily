@@ -182,6 +182,7 @@ form.addEventListener("submit", function (event) {
 
   if (cleaned === todaysWord.word || cleaned === todaysWord.reading) {
     lines[counter].textContent = cleaned;
+    lines[counter].style.backgroundColor = "#ADFFAD";
     showResultModal("Correct!", counter + 1);
   } else {
 
