@@ -69,7 +69,11 @@ body {
 }
 
 #give-up:hover {
-  background-color: #8f9399;
+  background-color: #bbc2c9;
+}
+
+#give-up:active{
+  background-color: #a8aeb4;
 }
 
 /* JLPT TITLE DECORATION */
