@@ -68,6 +68,9 @@ body {
   padding-right: 20px;
 }
 
+#give-up:hover {
+  background-color: #8f9399;
+}
 
 /* JLPT TITLE DECORATION */
 #title {
