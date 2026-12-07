@@ -160,7 +160,7 @@ function showResultModal(titleText, attemptCount) {
   
   output.innerHTML = sentences
     .map(item => `${item.ja} — ${item.en}`)
-    .join("<br>");
+    .join("\n");
 
   viewResultsBtn.hidden = false;  
   resultModal.showModal();
