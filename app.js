@@ -99,6 +99,7 @@ async function loadDailyWord(level) {
 // sandiwch main menu code resets radio to n5
 // ===================================================
 function resetRadioDefaults() {
+
   const radios = document.querySelectorAll('input[name="jlpt"]');
   radios.forEach((radio) => {
     radio.checked = radio.value === DEFAULT_LEVEL;
@@ -112,7 +113,6 @@ window.addEventListener("pageshow", resetRadioDefaults);
 function resetViewResults () {
 
 }
-
 // ----------------------------------------------------
 for (const radio of radiosJlptSelection) {
   radio.addEventListener("change", () => {
@@ -153,15 +153,16 @@ function showResultModal(titleText, attemptCount) {
   document.getElementById("result-reading").textContent = `${todaysWord.reading}`;
   document.getElementById("result-attempts").textContent = `${attemptCount}`;
 
-  // japanese example sentences
+  
+  // for japanese and english translations -> result.modal
+  const sentences = todaysWord.examples || [];
+  const output = document.getElementById("result-translations"); 
+  
+  output.innerHTML = sentences
+    .map(item => `${item.ja} — ${item.en}`)
+    .join("<br>");
 
-  const jaSentences = todaysWord.examples.map(ex => ex.ja);
-  const enSentences = todaysWord.examples.map(ex => ex.en);
-  document.getElementById("result-translations").textContent = jaSentences.join(",\n");
-  document.getElementById("result-translations2").textContent = enSentences.join(",\n");
-  
-  viewResultsBtn.hidden = false;
-  
+  viewResultsBtn.hidden = false;  
   resultModal.showModal();
 }
 
