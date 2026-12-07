@@ -62,7 +62,8 @@ body {
 #give-up {
   border: none;
   border-radius:0.75rem;
-  background-color: #d1d5db;
+  background-color: #dee2e7;
+  font-weight: bold;
   text-decoration-thickness: 4px;
   padding-left: 20px;
   padding-right: 20px;
