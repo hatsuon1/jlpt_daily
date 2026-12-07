@@ -59,7 +59,7 @@ body {
   justify-self: end;
 }
 
-.give-up {
+#give-up {
   border: none;
   background-color: #d1d5db;
   text-decoration-thickness: 4px;
