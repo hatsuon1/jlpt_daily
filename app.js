@@ -179,6 +179,7 @@ form.addEventListener("submit", function (event) {
   const cleaned = responseInput.value.trim();
   if (!cleaned) return;
 
+
   if (cleaned === todaysWord.word || cleaned === todaysWord.reading) {
     lines[counter].textContent = cleaned;
     showResultModal("Correct!", counter + 1);
@@ -186,6 +187,7 @@ form.addEventListener("submit", function (event) {
 
     if (lines[counter]) {
       lines[counter].textContent = cleaned;
+      lines[counter].style.backgroundColor = "#FFC1AD";
     }
 
     counter++;
