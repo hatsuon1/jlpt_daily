@@ -61,8 +61,10 @@ async function loadDailyWord(level) {
   viewResultsBtn.hidden = true;
   counter = 0;
 
+
   for (const line of lines) {
     line.textContent = "";
+    line.style.backgroundColor = "#fff"
   }
 
   const address = "/jlpt_daily/data/json/words/";
