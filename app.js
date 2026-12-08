@@ -11,6 +11,8 @@
 // menu modal
 const DEFAULT_LEVEL = "n5";
 
+const giveUpBtn = document.getElementById("give-up-btn")
+
 const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
 const closeMenuBtn = document.getElementById("close-menu-btn");
@@ -195,6 +197,11 @@ form.addEventListener("submit", function (event) {
 
     counter++;
     responseInput.value = "";
+
+
+    if (counter === 1){
+      giveUpBtn.hidden = false;
+    }
 
     if (counter === 4) {
       showResultModal("Out of Attempts!", counter);
