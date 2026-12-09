@@ -141,7 +141,6 @@ body {
 #sentences{
   width: 100%;
   max-width: 400px; /* Optional: keeps it from getting too wide */
-  height: 250px;    /* Needs a set height so front and back overlap */
   background-color:white;
   border-radius: 5px;
   perspective: 1000px;
