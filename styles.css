@@ -1,4 +1,12 @@
 /*need to beautify the app a bit more */
+/*claude fix 2 */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/*claude fix 2 */
+
 * {
   box-sizing: border-box;
 }
