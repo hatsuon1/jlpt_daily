@@ -59,6 +59,7 @@ async function submitReport(questionId, issueType, comment) {
 async function loadDailyWord(level) {
 
   // resetting all variables for each jlpt level
+  giveUpBtn.style.visibility = "hidden";
   document.getElementById("response").value = "";
   responseInput.disabled = false;
   viewResultsBtn.hidden = true;
@@ -201,7 +202,7 @@ form.addEventListener("submit", function (event) {
 
 
     if (counter === 1){
-      giveUpBtn.hidden = false;
+      giveUpBtn.style.visibility = "visible";
     }
 
     if (counter === 4) {
