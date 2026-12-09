@@ -34,13 +34,8 @@ dialog[open] {
 
 
 body {
-    display: grid;
-    justify-items: center;
-    align-items: center; /*what is the purpose of this?*/
-    margin: 0 auto;
-    max-width: 100%; /* was the issue 1000px
-    padding: 1rem;
-    gap: 0.75rem; /* adds spacing between h1, button and input box */
+    display: flex;
+    flex-direction: column;
 }
 
 .top-bar {
