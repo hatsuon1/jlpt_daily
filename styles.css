@@ -145,6 +145,7 @@ body {
   border-radius: 5px;
   perspective: 1000px;
   cursor: pointer;
+  margin-top: 1rem;
 }
 
 /* the boxes for player attempts */
@@ -154,6 +155,7 @@ body {
   justify-items: center;
   flex-direction: column; /* with flex it sets everything inside of lines as columns */
   gap: 8px;
+  margin-top: 1rem;
 }
 
 .line {
