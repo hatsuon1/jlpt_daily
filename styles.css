@@ -129,14 +129,14 @@ body {
 }
 
 #sentences{
-  width: 90%;
+  width: 100%;
 
   /* essential design */
   /* flashcard design */
   padding: 12px 55px 12px 55px;
   border-radius: 15px;
   background: white;
-  margin: 30px;
+  padding: 35px;
 }
 
 /* the boxes for player attempts */
