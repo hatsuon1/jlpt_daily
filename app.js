@@ -1,8 +1,9 @@
 "use strict";
 // ---------- TODO ----------
-// make a calendar
+// PRIORITY ->make the card reveal the answer instead
 // create review calender
   // create a seen list for the player
+
 
 // ==========================
 
