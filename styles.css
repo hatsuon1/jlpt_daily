@@ -53,8 +53,9 @@ body {
 .top-bar {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
+  margin-top: 1rem;
   align-items: center;
-  width: 100%;
+  width: 90%;
   background-color: #111827;
   border-radius: 5px;
 }
