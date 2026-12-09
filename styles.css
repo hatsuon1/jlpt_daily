@@ -130,13 +130,10 @@ body {
 
 #sentences{
   width: 100%;
-
-  /* essential design */
-  /* flashcard design */
-  padding: 12px 55px 12px 55px;
-  border-radius: 15px;
-  background: white;
-  padding: 35px;
+  max-width: 400px; /* Optional: keeps it from getting too wide */
+  height: 250px;    /* Needs a set height so front and back overlap */
+  perspective: 1000px;
+  cursor: pointer;
 }
 
 /* the boxes for player attempts */
