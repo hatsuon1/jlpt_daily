@@ -31,6 +31,15 @@ dialog[open] {
   box-sizing: border-box;
 }
 
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* Centers horizontally */
+  justify-content: center; /* Centers vertically */
+  min-height: 100vh;       /* Makes <main> take up the full height of the screen */
+  margin: 0;
+}
+
 
 
 body {
