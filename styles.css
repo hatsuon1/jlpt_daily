@@ -137,6 +137,12 @@ body {
   width: 350px;
 }
 
+/* dropshadow for all boxes */
+
+.soft-box-shadow {
+  box-shadow: 0px 8px 16px 0px rgba(200, 90, 50, 0.4);
+}
+
 /* creates a card shape */
 /* flash card */
 #sentences{
@@ -148,7 +154,6 @@ body {
   cursor: pointer;
   margin-top: 1rem;
   padding: 1rem;
-  box-shadow: 6px 6px 0px 0px #C85A32;
 }
 
 /* the boxes for player attempts */
