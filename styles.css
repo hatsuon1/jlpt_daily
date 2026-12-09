@@ -88,17 +88,19 @@ body {
 /* JLPT TITLE DECORATION */
 #title {
   text-align: center;
+  color: whitesmoke;
 }
 
 /* SANDWICH BUTTON TO HIDE ALLS THE buttons */
 
 #menu-btn {
   font-size: 1.75rem;
-  padding: 0.25rem 0.75rem;
+  padding: 0.25rem 2rem;
   background: none;
   border: none;
   cursor: pointer;
   justify-self: end;
+  color: whitesmoke;
 }
 
 /* ---- The board game design ---- */
