@@ -86,13 +86,14 @@ body {
 }
 
 /* JLPT TITLE DECORATION */
+/*essential design*/
 #title {
   text-align: center;
   color: whitesmoke;
 }
 
 /* SANDWICH BUTTON TO HIDE ALLS THE buttons */
-
+/* essential design */
 #menu-btn {
   font-size: 1.75rem;
   padding: 0.25rem 2rem;
@@ -128,6 +129,12 @@ body {
   width: 90%;
   display: grid;
   justify-items: center;
+
+  /* essential design */
+  padding: 12px 55px 12px 55px;
+  border-radius: 15px;
+  background: white;
+  margin: 30px;
 }
 
 /* the boxes for player attempts */
