@@ -138,14 +138,16 @@ body {
 }
 
 /* creates a card shape */
+/* flash card */
 #sentences{
   width: 100%;
   max-width: 400px; /* Optional: keeps it from getting too wide */
   background-color:white;
-  border-radius: 5px;
+  border-radius: 10px;
   perspective: 1000px;
   cursor: pointer;
   margin-top: 1rem;
+  padding: 1rem;
 }
 
 /* the boxes for player attempts */
