@@ -100,6 +100,15 @@ body {
   background-color: #a8aeb4;
 }
 
+#give-up-btn {
+  width: 100%;
+  border-radius: 10px;
+  background: #f1717124;
+  border: none;
+  padding: 10px;
+  visibility: hidden;
+}
+
 /* JLPT TITLE DECORATION */
 /*essential design*/
 #title {
