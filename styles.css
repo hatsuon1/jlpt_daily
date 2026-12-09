@@ -178,6 +178,8 @@ body {
 .align-form {
   display: grid;
   justify-items: center;
+  width: 400px;
+  margin-top: 1rem;
 }
 
 /* Player in-put box  */
