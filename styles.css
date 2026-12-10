@@ -45,8 +45,9 @@
   border-color: #fca5a5;
 
   /* height of red box */
-  width: 2rem;
+  width: 3rem;
   height:2rem;
+  border-radius: 15px;
 
   /* where it is aligned */
   justify-self: end;
