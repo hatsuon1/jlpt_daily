@@ -41,7 +41,7 @@
 .flag-btn.is-flagged {
   /* color of the flag and background of flag*/
   color: #dc2626; /* Red text & icon */
-  background-color: #fef2f2;
+  background-color: #fdebeb;
   border-color: #fca5a5;
 
   /* height of red box */
