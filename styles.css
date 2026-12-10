@@ -39,9 +39,18 @@
 
 /* Flagged / Active State */
 .flag-btn.is-flagged {
+  /* color of the flag and background of flag*/
   color: #dc2626; /* Red text & icon */
   background-color: #fef2f2;
   border-color: #fca5a5;
+
+  /* height of red box */
+  width: 2rem;
+  height:2rem;
+
+  /* where it is aligned */
+  justify-self: end;
+  justify-content: center;
 }
 
 /* Switches to Solid Flag when flagged */
