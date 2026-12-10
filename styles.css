@@ -193,8 +193,9 @@ body {
 
 #level-text {
   color:#6B7280;
-  text-align: right;
+  text-align: center;
   font-family: "Roboto Mono", monospace;
+  width: 2rem;
 }
 
 /* question text */
