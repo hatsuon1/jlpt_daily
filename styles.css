@@ -190,6 +190,7 @@ body {
 #card-top-row {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  place-items: center;
 }
 
 #level-text {
@@ -197,6 +198,7 @@ body {
   text-align: center;
   font-family: "Roboto Mono", monospace;
   width: 2rem;
+  justify-self: start;
 }
 
 /* question text */
