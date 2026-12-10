@@ -56,7 +56,7 @@ body {
   align-items: center;
   width: 100%;
   background-color: #111827;
-  border-radius: 5px;
+  border-radius: 5px 5px 0 0;
 }
 
 /* --------------------------------*/
