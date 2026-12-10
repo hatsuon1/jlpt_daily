@@ -176,6 +176,12 @@ body {
 /* ---- The board game design ---- */
 
 /* jlpt level which prints: n5, n4, n3, n2 */
+
+#card-top-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
 #level-text {
   color:#6B7280;
   text-align: right;
