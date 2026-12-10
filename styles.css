@@ -38,6 +38,7 @@ main {
   justify-content: center; /* Centers vertically */
   /*min-height: 100vh;        Makes <main> take up the full height of the screen */
   margin: 0;
+  width: 90%;
 }
 
 
@@ -200,7 +201,7 @@ body {
 .align-form {
   display: grid;
   justify-items: center;
-  width: 400px;
+  width: 100%;
   margin-top: 1rem;
 }
 
