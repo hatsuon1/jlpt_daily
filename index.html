@@ -67,10 +67,10 @@
             <div id="lines">
                 <!-- add a fade in for the text -->
                 <!-- a shaking feature for the characters -->
-                <div class="line"></div>
-                <div class="line"></div>
-                <div class="line"></div>
-                <div class="line"></div>
+                <div class="line textbox-box-width"></div>
+                <div class="line textbox-box-width"></div>
+                <div class="line textbox-box-width"></div>
+                <div class="line textbox-box-width"></div>
             </div>
             <!--end of PLAYER RESPONSES-->
 
@@ -82,13 +82,14 @@
                 <!--TODO-->
                 <!--Text shrinks as more characters are added-->
                 <input id="response" 
+                class="textbox-box-width"
                 autocomplete="off"
                 autocapitalize="off"
                 autocorrect="off"
                 spellcheck="false"
                 type="text" placeholder="Enter Your Answer Here">
             
-                <button id="checking-response" class="btn-checking-response" type="submit" role="button">submit</button>
+                <button id="checking-response" class="btn-checking-response textbox-box-width" type="submit" role="button">submit</button>
                 <button type="button" id="view-results-btn" class="btn-checking-response" hidden>View results</button>
             </form>
         
