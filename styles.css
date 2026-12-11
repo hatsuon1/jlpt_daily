@@ -77,8 +77,13 @@ html, body {
   margin: 0;
 }
 
-html { font-size: 16px; }
-@media (min-width: 1800px) { html { font-size: 22px; } }
+html { 
+  font-size: 15px; 
+}
+
+@media (min-width: 1800px) {
+   html { font-size: 22px; } 
+  }
 
 /*claude fixes */
 dialog[open] {
