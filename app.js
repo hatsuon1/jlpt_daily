@@ -138,7 +138,7 @@ menuBtn.addEventListener("click", () => {
 
 // added 2026/12/12
 giveUpBtn.addEventListener("click", () => {
-  btn-checking-response.disabled = true;
+  responseInput.disabled = true;
   resultModal.showModal();
 });
 
