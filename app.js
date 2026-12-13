@@ -55,6 +55,7 @@ async function submitReport(questionId, issueType, comment) {
   }
 }
 
+
 // 3. Load the daily word and update the page
 async function loadDailyWord(level) {
 
@@ -100,6 +101,7 @@ async function loadDailyWord(level) {
   
 }
 
+
 // ===================================================
 // RESETING ALL VARIABLES WHEN PAGE IS RELOADED
 // sandiwch main menu code resets radio to n5
@@ -119,6 +121,7 @@ window.addEventListener("pageshow", resetRadioDefaults);
 function resetViewResults () {
 
 }
+
 // ----------------------------------------------------
 for (const radio of radiosJlptSelection) {
   radio.addEventListener("change", () => {
@@ -131,6 +134,12 @@ loadDailyWord("n5");
 
 menuBtn.addEventListener("click", () => {
   menuModal.showModal();
+});
+
+// added 2026/12/12
+giveUpBtn.addEventListener("click", () => {
+  btn-checking-response.disabled = true;
+  resultModal.showModal();
 });
 
 // 5. Modal close listeners
