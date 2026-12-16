@@ -22,6 +22,8 @@ const radiosJlptSelection = document.querySelectorAll('input[name="jlpt"]');
 const levelText = document.getElementById("level-text");
 
 const form = document.querySelector("#guess-form");
+
+// responseInput disables the submit button
 const responseInput = document.querySelector("#response");
 
 // We are selecting all the line class
@@ -139,7 +141,8 @@ menuBtn.addEventListener("click", () => {
 // added 2026/12/12
 giveUpBtn.addEventListener("click", () => {
   responseInput.disabled = true;
-  resultModal.showModal();
+
+  showResultModal("Word Skipped", counter);
 });
 
 // 5. Modal close listeners

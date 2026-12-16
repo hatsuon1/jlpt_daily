@@ -129,7 +129,7 @@ body {
 /* !--- menu sandwich button --- */
 /*===============================*/
 #settings-menu {
-
+  padding: 20px;
 }
 
 .menu-wrapper, .spacer{
