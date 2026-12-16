@@ -51,6 +51,21 @@
                     <p id="level-text"></p>
                     <button type="button" id="flag-question" class="flag-btn is-flagged" aria-label="flag question as incorrect"></button>
                 </div>
+
+                <!-- Feedback box -->
+                <dialog id="feedback-modal">
+                    <form id="feedback-form" method="dialog">
+                        <label for="issue-details">Report an Issue:</label>
+                        <textarea id="issue-details" name="issue" rows="4" required></textarea>
+        
+                        <div>
+                            <button type="button" id="close-feedback">Cancel</button>
+                            <button type="submit">Submit</button>
+                        </div>
+                    </form>
+                </dialog>
+
+
                 <!--start of board 1 X 4 pancake grid-->
                 <!--beginning of QUESTION-->
                 <p id="change-text"></p>
