@@ -148,6 +148,11 @@ body {
   justify-self: end;
 }
 
+#issue-details {
+  min-width: 70vw;
+  min-height: 60vh;
+}
+
 #feedback-modal[open] {
   border-radius: 1rem;
   border: none ;
