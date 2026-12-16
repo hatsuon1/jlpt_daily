@@ -145,9 +145,9 @@ menuBtn.addEventListener("click", () => {
   menuModal.showModal();
 });
 
-feedbackBtn.addEvent("click", () => {
+feedbackBtn.addEventListener("click", () => {
   feedbackModal.showModal();
-})
+});
 
 // added 2026/12/12
 giveUpBtn.addEventListener("click", () => {
