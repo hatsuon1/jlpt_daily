@@ -149,6 +149,10 @@ body {
 }
 
 #feedback-modal[open] {
+  
+}
+
+#feedback-form {
   display: flex;
   flex-direction: column;
 }
