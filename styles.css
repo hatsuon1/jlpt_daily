@@ -148,9 +148,9 @@ body {
   justify-self: end;
 }
 
-#feedback-modal {
+#feedback-modal[open] {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
 }
 
 #give-up {
