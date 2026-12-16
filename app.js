@@ -14,15 +14,22 @@ const DEFAULT_LEVEL = "n5";
 
 const giveUpBtn = document.getElementById("give-up-btn")
 
+// Menu
 const menuBtn = document.getElementById("menu-btn");
 const menuModal = document.getElementById("menu-modal");
 const closeMenuBtn = document.getElementById("close-menu-btn");
-
+// Menu's JLPT buttons
 const radiosJlptSelection = document.querySelectorAll('input[name="jlpt"]');
 const levelText = document.getElementById("level-text");
 
+//What is guess form used for
 const form = document.querySelector("#guess-form");
 
+// feedback menu variables
+const feedbackBtn = document.getElementById("feedback-btn");
+const feedbackModal = document.getElementById("feedback-modal");
+
+// Where does response go to
 // responseInput disables the submit button
 const responseInput = document.querySelector("#response");
 
@@ -137,6 +144,10 @@ loadDailyWord("n5");
 menuBtn.addEventListener("click", () => {
   menuModal.showModal();
 });
+
+feedbackBtn.addEvent("click", () => {
+  feedbackModal.showModal();
+})
 
 // added 2026/12/12
 giveUpBtn.addEventListener("click", () => {
