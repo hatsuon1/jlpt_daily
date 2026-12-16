@@ -148,6 +148,11 @@ body {
   justify-self: end;
 }
 
+#feedback-modal {
+  display: flex;
+  flex-direction: row;
+}
+
 #give-up {
   border: none;
   border-radius:0.75rem;
