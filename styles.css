@@ -148,6 +148,9 @@ body {
   justify-self: end;
 }
 
+/* need to create different windows for */
+/* smartphone and computer */
+
 #issue-details {
   min-width: 70vw;
   min-height: 60vh;
