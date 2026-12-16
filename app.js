@@ -28,6 +28,7 @@ const form = document.querySelector("#guess-form");
 // feedback menu variables
 const feedbackBtn = document.getElementById("feedback-btn");
 const feedbackModal = document.getElementById("feedback-modal");
+const fbModalCloseBtn = document.getElementById("fb-modal-close-btn");
 
 // Where does response go to
 // responseInput disables the submit button
@@ -147,6 +148,10 @@ menuBtn.addEventListener("click", () => {
 
 feedbackBtn.addEventListener("click", () => {
   feedbackModal.showModal();
+});
+
+fbModalCloseBtn.addEventListener("click", () => {
+  feedbackModal.close();
 });
 
 // added 2026/12/12
