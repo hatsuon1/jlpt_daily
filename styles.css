@@ -173,6 +173,7 @@ body {
   border: none;
   padding: 10px;
   visibility: hidden;
+  cursor: pointer;
 }
 
 /* JLPT TITLE DECORATION */
@@ -238,7 +239,6 @@ body {
   background-color:white;
   border-radius: 10px;
   perspective: 1000px;
-  cursor: pointer;
   margin-top: 1rem;
   padding: 1rem;
 }
