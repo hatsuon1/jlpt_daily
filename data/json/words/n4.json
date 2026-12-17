@@ -15,7 +15,8 @@
         "ja": "問題だなあ。",
         "en": "It's a problem."
       }
-    ]
+    ],
+    "id": 1
   },
   {
     "word": "ああ",
@@ -33,7 +34,8 @@
         "ja": "ああ嬉しい。",
         "en": "How glad I am!"
       }
-    ]
+    ],
+    "id": 2
   },
   {
     "word": "あいさつする",
@@ -41,7 +43,8 @@
     "meanings": [
       "to greet"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 3
   },
   {
     "word": "あかちゃん",
@@ -59,7 +62,8 @@
         "ja": "あかちゃんがいるときはたばこを御遠慮下さい。",
         "en": "Would you please refrain from smoking when babies are here?"
       }
-    ]
+    ],
+    "id": 4
   },
   {
     "word": "アクセサリー",
@@ -77,7 +81,8 @@
         "ja": "この服にはどんなアクセサリーを付けるの？",
         "en": "What sort of jewelry are you going to wear with this dress?"
       }
-    ]
+    ],
+    "id": 5
   },
   {
     "word": "あげる",
@@ -95,7 +100,8 @@
         "ja": "待ってあげる。",
         "en": "I'll wait for you."
       }
-    ]
+    ],
+    "id": 6
   },
   {
     "word": "アジア",
@@ -113,7 +119,8 @@
         "ja": "日本人はアジア人です。",
         "en": "Japanese are Asians."
       }
-    ]
+    ],
+    "id": 7
   },
   {
     "word": "アナウンサー",
@@ -131,7 +138,8 @@
         "ja": "アナウンサーは英語を話した。",
         "en": "The announcer spoke English."
       }
-    ]
+    ],
+    "id": 8
   },
   {
     "word": "アフリカ",
@@ -149,7 +157,8 @@
         "ja": "彼はアフリカで生まれた。",
         "en": "He was born in Africa."
       }
-    ]
+    ],
+    "id": 9
   },
   {
     "word": "アメリカ",
@@ -167,7 +176,8 @@
         "ja": "彼はアメリカ人です。",
         "en": "He is an American."
       }
-    ]
+    ],
+    "id": 10
   },
   {
     "word": "アルコール",
@@ -185,7 +195,8 @@
         "ja": "アルコールは苦手です。",
         "en": "I don't like alcohol."
       }
-    ]
+    ],
+    "id": 11
   },
   {
     "word": "アルバイト",
@@ -203,7 +214,8 @@
         "ja": "アルバイトを見つけなくては。",
         "en": "I'll have to find a part-time job."
       }
-    ]
+    ],
+    "id": 12
   },
   {
     "word": "あんな",
@@ -221,7 +233,8 @@
         "ja": "あんな男、嫌い。",
         "en": "I don't like men like that."
       }
-    ]
+    ],
+    "id": 13
   },
   {
     "word": "いじめる",
@@ -239,7 +252,8 @@
         "ja": "いじめるのはやめて！",
         "en": "Stop bullying me!"
       }
-    ]
+    ],
+    "id": 14
   },
   {
     "word": "いただく",
@@ -247,7 +261,8 @@
     "meanings": [
       "(humble) to receive"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 15
   },
   {
     "word": "いっぱい",
@@ -265,7 +280,8 @@
         "ja": "お腹がいっぱい。",
         "en": "I'm full."
       }
-    ]
+    ],
+    "id": 16
   },
   {
     "word": "いらっしゃる",
@@ -284,7 +300,8 @@
         "ja": "長くいらっしゃるつもりですか。",
         "en": "Are you going to stay long?"
       }
-    ]
+    ],
+    "id": 17
   },
   {
     "word": "うかがう",
@@ -292,7 +309,8 @@
     "meanings": [
       "to visit"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 18
   },
   {
     "word": "うそ",
@@ -310,7 +328,8 @@
         "ja": "嘘うそつくな！",
         "en": "Don't lie!"
       }
-    ]
+    ],
+    "id": 19
   },
   {
     "word": "うち",
@@ -328,7 +347,8 @@
         "ja": "うちにいます。",
         "en": "I am at home."
       }
-    ]
+    ],
+    "id": 20
   },
   {
     "word": "うまい",
@@ -346,7 +366,8 @@
         "ja": "もう言うまい。",
         "en": "I'll say no more."
       }
-    ]
+    ],
+    "id": 21
   },
   {
     "word": "うれしい",
@@ -364,7 +385,8 @@
         "ja": "僕はとてもうれしい。",
         "en": "I'm very happy."
       }
-    ]
+    ],
+    "id": 22
   },
   {
     "word": "うん",
@@ -382,7 +404,8 @@
         "ja": "どう違うんだ？",
         "en": "What's the difference?"
       }
-    ]
+    ],
+    "id": 23
   },
   {
     "word": "エスカレーター",
@@ -400,7 +423,8 @@
         "ja": "上りのエスカレーターはどこですか？",
         "en": "Where's the up-escalator?"
       }
-    ]
+    ],
+    "id": 24
   },
   {
     "word": "おいでになる",
@@ -408,7 +432,8 @@
     "meanings": [
       "(respectful) to be"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 25
   },
   {
     "word": "オートバイ",
@@ -426,7 +451,8 @@
         "ja": "私はオートバイに乗りたい。",
         "en": "I want to ride a motorcycle."
       }
-    ]
+    ],
+    "id": 26
   },
   {
     "word": "おかげ",
@@ -444,7 +470,8 @@
         "ja": "すべて君のおかげだ。",
         "en": "I owe it all to you."
       }
-    ]
+    ],
+    "id": 27
   },
   {
     "word": "おかしい",
@@ -462,7 +489,8 @@
         "ja": "彼の話はおかしい。",
         "en": "His story sounds strange."
       }
-    ]
+    ],
+    "id": 28
   },
   {
     "word": "おっしゃる",
@@ -480,7 +508,8 @@
         "ja": "全くおっしゃる通りです。",
         "en": "You are absolutely right."
       }
-    ]
+    ],
+    "id": 29
   },
   {
     "word": "おつり",
@@ -499,7 +528,8 @@
         "ja": "おつりが違いますよ。",
         "en": "You gave me the wrong change."
       }
-    ]
+    ],
+    "id": 30
   },
   {
     "word": "おもちゃ",
@@ -517,7 +547,8 @@
         "ja": "僕のおもちゃを直して。",
         "en": "Please fix my toy."
       }
-    ]
+    ],
+    "id": 31
   },
   {
     "word": "お金持ち",
@@ -535,7 +566,8 @@
         "ja": "お金持ちだったらなあ。",
         "en": "I wish I were rich."
       }
-    ]
+    ],
+    "id": 32
   },
   {
     "word": "お見舞い",
@@ -554,7 +586,8 @@
         "ja": "彼女のお見舞いに行こうよ。",
         "en": "Why don't we go and see her in the hospital?"
       }
-    ]
+    ],
+    "id": 33
   },
   {
     "word": "お祭り",
@@ -572,7 +605,8 @@
         "ja": "お祭り中に高山に行きたい。",
         "en": "I'd like to go to Takayama during festival time."
       }
-    ]
+    ],
+    "id": 34
   },
   {
     "word": "お祝い",
@@ -590,7 +624,8 @@
         "ja": "心からお祝いを申し上げます。",
         "en": "I offer you my hearty congratulations."
       }
-    ]
+    ],
+    "id": 35
   },
   {
     "word": "お嬢さん",
@@ -608,7 +643,8 @@
         "ja": "お嬢さん、背が高いですね。",
         "en": "Your daughter is tall."
       }
-    ]
+    ],
+    "id": 36
   },
   {
     "word": "お宅",
@@ -626,7 +662,8 @@
         "ja": "お宅はどちらですか？",
         "en": "Where is your house?"
       }
-    ]
+    ],
+    "id": 37
   },
   {
     "word": "お土産",
@@ -644,7 +681,8 @@
         "ja": "お土産何買ったの？",
         "en": "What kind of souvenirs did you buy?"
       }
-    ]
+    ],
+    "id": 38
   },
   {
     "word": "お礼",
@@ -662,7 +700,8 @@
         "ja": "お礼には及びません。",
         "en": "Don't mention it."
       }
-    ]
+    ],
+    "id": 39
   },
   {
     "word": "カーテン",
@@ -680,7 +719,8 @@
         "ja": "カーテン下ろして。",
         "en": "Lower the curtains."
       }
-    ]
+    ],
+    "id": 40
   },
   {
     "word": "ガス",
@@ -698,7 +738,8 @@
         "ja": "ガスを止めろ。",
         "en": "Turn off the gas."
       }
-    ]
+    ],
+    "id": 41
   },
   {
     "word": "ガソリン",
@@ -716,7 +757,8 @@
         "ja": "車にガソリン入ってる？",
         "en": "Is there gas inside the car?"
       }
-    ]
+    ],
+    "id": 42
   },
   {
     "word": "ガソリンスタンド",
@@ -734,7 +776,8 @@
         "ja": "次のガソリンスタンドに寄ろうよ。",
         "en": "Let's stop at the next gas station."
       }
-    ]
+    ],
+    "id": 43
   },
   {
     "word": "かっこう",
@@ -742,7 +785,8 @@
     "meanings": [
       "appearance"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 44
   },
   {
     "word": "かまう",
@@ -750,7 +794,8 @@
     "meanings": [
       "to mind"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 45
   },
   {
     "word": "ガラス",
@@ -768,7 +813,8 @@
         "ja": "雨は窓ガラスを叩く。",
         "en": "The rain beats against the window pane."
       }
-    ]
+    ],
+    "id": 46
   },
   {
     "word": "きっと",
@@ -786,7 +832,8 @@
         "ja": "彼はきっと勝つ。",
         "en": "He is sure to win."
       }
-    ]
+    ],
+    "id": 47
   },
   {
     "word": "くださる",
@@ -800,7 +847,8 @@
         "ja": "最寄駅で降ろしてくださる？",
         "en": "Would you kindly let me off at the nearest station?"
       }
-    ]
+    ],
+    "id": 48
   },
   {
     "word": "くれる",
@@ -818,7 +866,8 @@
         "ja": "信じてくれる？",
         "en": "Do you believe me?"
       }
-    ]
+    ],
+    "id": 49
   },
   {
     "word": "ケーキ",
@@ -836,7 +885,8 @@
         "ja": "ケーキをどうぞ。",
         "en": "Help yourself to the cake."
       }
-    ]
+    ],
+    "id": 50
   },
   {
     "word": "けがする",
@@ -844,7 +894,8 @@
     "meanings": [
       "to injure"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 51
   },
   {
     "word": "けれど/けれども",
@@ -852,7 +903,8 @@
     "meanings": [
       "however"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 52
   },
   {
     "word": "けんかする",
@@ -870,7 +922,8 @@
         "ja": "彼らは会えば必ずけんかする。",
         "en": "Whenever they meet, they quarrel."
       }
-    ]
+    ],
+    "id": 53
   },
   {
     "word": "こう",
@@ -888,7 +941,8 @@
         "ja": "さあ行こう。",
         "en": "Now let's go."
       }
-    ]
+    ],
+    "id": 54
   },
   {
     "word": "ごちそう",
@@ -906,7 +960,8 @@
         "ja": "ごちそうさまでした。",
         "en": "Thank you for the lovely dinner."
       }
-    ]
+    ],
+    "id": 55
   },
   {
     "word": "こと",
@@ -925,7 +980,8 @@
         "ja": "僕のこと好き？",
         "en": "Do you love me?"
       }
-    ]
+    ],
+    "id": 56
   },
   {
     "word": "このあいだ",
@@ -934,7 +990,8 @@
       "the other day",
       "recently"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 57
   },
   {
     "word": "このごろ",
@@ -953,7 +1010,8 @@
         "ja": "彼はこのごろ影を潜めてる。",
         "en": "He is out of circulation these days."
       }
-    ]
+    ],
+    "id": 58
   },
   {
     "word": "ごみ",
@@ -971,7 +1029,8 @@
         "ja": "ごみを外に出して。",
         "en": "Take the garbage out."
       }
-    ]
+    ],
+    "id": 59
   },
   {
     "word": "ごらんになる",
@@ -979,7 +1038,8 @@
     "meanings": [
       "(respectful) to see"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 60
   },
   {
     "word": "これから",
@@ -997,7 +1057,8 @@
         "ja": "これからよろしく。",
         "en": "I look forward to working with you from now on."
       }
-    ]
+    ],
+    "id": 61
   },
   {
     "word": "コンサート",
@@ -1015,7 +1076,8 @@
         "ja": "コンサートに行くの？",
         "en": "Are you going to the concert?"
       }
-    ]
+    ],
+    "id": 62
   },
   {
     "word": "コンピュータ/コンピューター",
@@ -1023,7 +1085,8 @@
     "meanings": [
       "computer"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 63
   },
   {
     "word": "ご存じ",
@@ -1042,7 +1105,8 @@
         "ja": "既にご存じのように。",
         "en": "As you already know."
       }
-    ]
+    ],
+    "id": 64
   },
   {
     "word": "さっき",
@@ -1060,7 +1124,8 @@
         "ja": "さっき話してた人誰？",
         "en": "Who was that you were just talking to?"
       }
-    ]
+    ],
+    "id": 65
   },
   {
     "word": "サラダ",
@@ -1078,7 +1143,8 @@
         "ja": "サラダを食べますか。",
         "en": "Do you eat salad?"
       }
-    ]
+    ],
+    "id": 66
   },
   {
     "word": "サンダル",
@@ -1096,7 +1162,8 @@
         "ja": "サンダルを買ったんだ。",
         "en": "I bought sandals."
       }
-    ]
+    ],
+    "id": 67
   },
   {
     "word": "サンドイッチ",
@@ -1114,7 +1181,8 @@
         "ja": "大きなサンドイッチね。",
         "en": "That's a big sandwich."
       }
-    ]
+    ],
+    "id": 68
   },
   {
     "word": "さ来月",
@@ -1122,7 +1190,8 @@
     "meanings": [
       "the month after next"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 69
   },
   {
     "word": "さ来週",
@@ -1130,7 +1199,8 @@
     "meanings": [
       "the week after next"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 70
   },
   {
     "word": "しかる",
@@ -1138,7 +1208,8 @@
     "meanings": [
       "a particular"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 71
   },
   {
     "word": "しっかり",
@@ -1157,7 +1228,8 @@
         "ja": "しっかり食べなさい。",
         "en": "Eat well."
       }
-    ]
+    ],
+    "id": 72
   },
   {
     "word": "しばらく",
@@ -1175,7 +1247,8 @@
         "ja": "ここしばらくの間。",
         "en": "For the time being."
       }
-    ]
+    ],
+    "id": 73
   },
   {
     "word": "じゃま",
@@ -1194,7 +1267,8 @@
         "ja": "じゃましないで。",
         "en": "Stop bugging me!"
       }
-    ]
+    ],
+    "id": 74
   },
   {
     "word": "ジャム",
@@ -1212,7 +1286,8 @@
         "ja": "ジャムの作り方知ってる？",
         "en": "Do you know how to make jam?"
       }
-    ]
+    ],
+    "id": 75
   },
   {
     "word": "ずいぶん",
@@ -1230,7 +1305,8 @@
         "ja": "ずいぶんと暗いな。",
         "en": "It's so dark."
       }
-    ]
+    ],
+    "id": 76
   },
   {
     "word": "スーツ",
@@ -1248,7 +1324,8 @@
         "ja": "私のスーツは灰色です。",
         "en": "My suit is gray."
       }
-    ]
+    ],
+    "id": 77
   },
   {
     "word": "スーツケース",
@@ -1266,7 +1343,8 @@
         "ja": "スーツケースはこちらへ。",
         "en": "Put your suitcase over here."
       }
-    ]
+    ],
+    "id": 78
   },
   {
     "word": "すく",
@@ -1284,7 +1362,8 @@
         "ja": "波に足をすくわれた。",
         "en": "The waves carried me off my feet."
       }
-    ]
+    ],
+    "id": 79
   },
   {
     "word": "スクリーン",
@@ -1302,7 +1381,8 @@
         "ja": "最も効果の高いサンスクリーンはどれですか。",
         "en": "What's your strongest type of sunscreen?"
       }
-    ]
+    ],
+    "id": 80
   },
   {
     "word": "すっかり",
@@ -1320,7 +1400,8 @@
         "ja": "すっかり忘れてた。",
         "en": "I completely forgot it."
       }
-    ]
+    ],
+    "id": 81
   },
   {
     "word": "すっと",
@@ -1329,7 +1410,8 @@
       "straight",
       "all of a sudden"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 82
   },
   {
     "word": "ステーキ",
@@ -1347,7 +1429,8 @@
         "ja": "ステーキがもっと欲しい。",
         "en": "I want more of the steak."
       }
-    ]
+    ],
+    "id": 83
   },
   {
     "word": "ステレオ",
@@ -1365,7 +1448,8 @@
         "ja": "自分のステレオを持っています。",
         "en": "I have my own stereo set."
       }
-    ]
+    ],
+    "id": 84
   },
   {
     "word": "すばらしい",
@@ -1383,7 +1467,8 @@
         "ja": "すばらしい日ですね。",
         "en": "It's a nice day, isn't it?"
       }
-    ]
+    ],
+    "id": 85
   },
   {
     "word": "すり",
@@ -1401,7 +1486,8 @@
         "ja": "すりに用心せよ。",
         "en": "Look out for pickpockets."
       }
-    ]
+    ],
+    "id": 86
   },
   {
     "word": "すると",
@@ -1419,7 +1505,8 @@
         "ja": "登校するところです。",
         "en": "I am going to school."
       }
-    ]
+    ],
+    "id": 87
   },
   {
     "word": "ぜひ",
@@ -1437,7 +1524,8 @@
         "ja": "ぜひ来てください。",
         "en": "Do come by all means."
       }
-    ]
+    ],
+    "id": 88
   },
   {
     "word": "ぜんぜん",
@@ -1455,7 +1543,8 @@
         "ja": "ぜんぜん乾いてないね。",
         "en": "It's not dry at all."
       }
-    ]
+    ],
+    "id": 89
   },
   {
     "word": "そう",
@@ -1473,7 +1562,8 @@
         "ja": "晴れそうだ。",
         "en": "The sky is likely to clear up."
       }
-    ]
+    ],
+    "id": 90
   },
   {
     "word": "ソフト",
@@ -1491,7 +1581,8 @@
         "ja": "このソフトはフリーです。",
         "en": "This software is free."
       }
-    ]
+    ],
+    "id": 91
   },
   {
     "word": "それで",
@@ -1509,7 +1600,8 @@
         "ja": "それで全部？",
         "en": "Is that all?"
       }
-    ]
+    ],
+    "id": 92
   },
   {
     "word": "それに",
@@ -1527,7 +1619,8 @@
         "ja": "それに近づくな！",
         "en": "Keep away from that."
       }
-    ]
+    ],
+    "id": 93
   },
   {
     "word": "それほど",
@@ -1545,7 +1638,8 @@
         "ja": "彼はそれほど怒っていた。",
         "en": "He was that angry."
       }
-    ]
+    ],
+    "id": 94
   },
   {
     "word": "そろそろ",
@@ -1564,7 +1658,8 @@
         "ja": "そろそろ寝るね。",
         "en": "It's about time to sleep."
       }
-    ]
+    ],
+    "id": 95
   },
   {
     "word": "そんな",
@@ -1582,7 +1677,8 @@
         "ja": "そんなばかな。",
         "en": "There's no way."
       }
-    ]
+    ],
+    "id": 96
   },
   {
     "word": "そんなに",
@@ -1601,7 +1697,8 @@
         "ja": "そんなに吸うな。",
         "en": "Don't smoke so much."
       }
-    ]
+    ],
+    "id": 97
   },
   {
     "word": "たいてい",
@@ -1609,7 +1706,8 @@
     "meanings": [
       "usually"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 98
   },
   {
     "word": "タイプ",
@@ -1628,7 +1726,8 @@
         "ja": "トムって、タイプ？",
         "en": "Is Tom your type?"
       }
-    ]
+    ],
+    "id": 99
   },
   {
     "word": "だから",
@@ -1647,7 +1746,8 @@
         "ja": "だから、なに？",
         "en": "So what are you implying?"
       }
-    ]
+    ],
+    "id": 100
   },
   {
     "word": "たまに",
@@ -1665,7 +1765,8 @@
         "ja": "たまには頭を使えよ。",
         "en": "Use your head for a change."
       }
-    ]
+    ],
+    "id": 101
   },
   {
     "word": "だめ",
@@ -1683,7 +1784,8 @@
         "ja": "来ちゃだめだ。",
         "en": "You can't come."
       }
-    ]
+    ],
+    "id": 102
   },
   {
     "word": "チェックする",
@@ -1701,7 +1803,8 @@
         "ja": "ヤニーは、Facebookをチェックすることにした。",
         "en": "Yanni decided to check Facebook."
       }
-    ]
+    ],
+    "id": 103
   },
   {
     "word": "ちっとも",
@@ -1719,7 +1822,8 @@
         "ja": "ちっとも気にしてない。",
         "en": "I'm not the least bit worried about it."
       }
-    ]
+    ],
+    "id": 104
   },
   {
     "word": "ちゃん",
@@ -1737,7 +1841,8 @@
         "ja": "ちゃんと座ってろ。",
         "en": "Sit tight."
       }
-    ]
+    ],
+    "id": 105
   },
   {
     "word": "つき",
@@ -1755,7 +1860,8 @@
         "ja": "僕は嘘つきだ。",
         "en": "I'm a liar."
       }
-    ]
+    ],
+    "id": 106
   },
   {
     "word": "つもり",
@@ -1773,7 +1879,8 @@
         "ja": "何のつもりだ？",
         "en": "What's the big idea?"
       }
-    ]
+    ],
+    "id": 107
   },
   {
     "word": "テキスト",
@@ -1792,7 +1899,8 @@
         "ja": "テキストを開いてください。",
         "en": "Open your textbooks."
       }
-    ]
+    ],
+    "id": 108
   },
   {
     "word": "できるだけ",
@@ -1810,7 +1918,8 @@
         "ja": "できるだけしてるよ。",
         "en": "He's trying to do what he can."
       }
-    ]
+    ],
+    "id": 109
   },
   {
     "word": "テニス",
@@ -1828,7 +1937,8 @@
         "ja": "テニスはするの？",
         "en": "Do you play tennis?"
       }
-    ]
+    ],
+    "id": 110
   },
   {
     "word": "とうとう",
@@ -1847,7 +1957,8 @@
         "ja": "とうとう彼は殺された。",
         "en": "He was put to death finally."
       }
-    ]
+    ],
+    "id": 111
   },
   {
     "word": "とこや",
@@ -1855,7 +1966,8 @@
     "meanings": [
       "barber"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 112
   },
   {
     "word": "どんどん",
@@ -1873,7 +1985,8 @@
         "ja": "どんどん勉強しなさい。",
         "en": "Study on and on!"
       }
-    ]
+    ],
+    "id": 113
   },
   {
     "word": "なさる",
@@ -1891,7 +2004,8 @@
         "ja": "何をなさるつもりですか。",
         "en": "What are you driving at?"
       }
-    ]
+    ],
+    "id": 114
   },
   {
     "word": "なるべく",
@@ -1909,7 +2023,8 @@
         "ja": "なるべく早く行くよ。",
         "en": "I'll come as soon as I can."
       }
-    ]
+    ],
+    "id": 115
   },
   {
     "word": "なるほど",
@@ -1927,7 +2042,8 @@
         "ja": "ああ、なるほど！",
         "en": "Ah, gotcha!"
       }
-    ]
+    ],
+    "id": 116
   },
   {
     "word": "におい",
@@ -1945,7 +2061,8 @@
         "ja": "家においでよ。",
         "en": "Come over!"
       }
-    ]
+    ],
+    "id": 117
   },
   {
     "word": "ぬれる",
@@ -1959,7 +2076,8 @@
         "ja": "足がぬれると、風邪をひくよ。",
         "en": "If your feet get wet, you'll get a cold."
       }
-    ]
+    ],
+    "id": 118
   },
   {
     "word": "ねだん",
@@ -1967,7 +2085,8 @@
     "meanings": [
       "price"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 119
   },
   {
     "word": "ねっしん",
@@ -1975,7 +2094,8 @@
     "meanings": [
       "enthusiasm"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 120
   },
   {
     "word": "のど",
@@ -1993,7 +2113,8 @@
         "ja": "のどが痛いです。",
         "en": "I have a sore throat."
       }
-    ]
+    ],
+    "id": 121
   },
   {
     "word": "パート",
@@ -2011,7 +2132,8 @@
         "ja": "デパートで買った。",
         "en": "I bought it at a department store."
       }
-    ]
+    ],
+    "id": 122
   },
   {
     "word": "はず",
@@ -2029,7 +2151,8 @@
         "ja": "４０近いはずだ。",
         "en": "He must be nearly forty."
       }
-    ]
+    ],
+    "id": 123
   },
   {
     "word": "パソコン",
@@ -2047,7 +2170,8 @@
         "ja": "パソコンは使える？",
         "en": "Do you know how to use a computer?"
       }
-    ]
+    ],
+    "id": 124
   },
   {
     "word": "はっきり",
@@ -2065,7 +2189,8 @@
         "ja": "はっきり言ってよ。",
         "en": "Tell me what you mean."
       }
-    ]
+    ],
+    "id": 125
   },
   {
     "word": "ハンドバッグ",
@@ -2083,7 +2208,8 @@
         "ja": "彼女はハンドバッグを紛失した。",
         "en": "She lost her handbag."
       }
-    ]
+    ],
+    "id": 126
   },
   {
     "word": "ピアノ",
@@ -2101,7 +2227,8 @@
         "ja": "古いピアノだよ。",
         "en": "It's an old piano."
       }
-    ]
+    ],
+    "id": 127
   },
   {
     "word": "ひげ",
@@ -2119,7 +2246,8 @@
         "ja": "ひげがなくなった！",
         "en": "The beard's gone!"
       }
-    ]
+    ],
+    "id": 128
   },
   {
     "word": "びっくりする",
@@ -2137,7 +2265,8 @@
         "ja": "トムはびっくりするくらいに絵が下手だ。",
         "en": "Tom is incredibly bad at drawing."
       }
-    ]
+    ],
+    "id": 129
   },
   {
     "word": "ひどい",
@@ -2155,7 +2284,8 @@
         "ja": "ひどい天気だ。",
         "en": "The weather's terrible."
       }
-    ]
+    ],
+    "id": 130
   },
   {
     "word": "ビル",
@@ -2173,7 +2303,8 @@
         "ja": "やあ、ビル。元気？",
         "en": "Hi, Bill. How are you?"
       }
-    ]
+    ],
+    "id": 131
   },
   {
     "word": "ファックス",
@@ -2191,7 +2322,8 @@
         "ja": "ファックスって、何ですか？",
         "en": "What is a fax?"
       }
-    ]
+    ],
+    "id": 132
   },
   {
     "word": "ぶどう",
@@ -2209,7 +2341,8 @@
         "ja": "ぶどう酒を一瓶ください。",
         "en": "Give me a bottle of wine."
       }
-    ]
+    ],
+    "id": 133
   },
   {
     "word": "プレゼント",
@@ -2227,7 +2360,8 @@
         "ja": "プレゼントがあるんだ。",
         "en": "I have some gifts."
       }
-    ]
+    ],
+    "id": 134
   },
   {
     "word": "ベル",
@@ -2245,7 +2379,8 @@
         "ja": "ベルは正午に鳴る。",
         "en": "The bell rings at noon."
       }
-    ]
+    ],
+    "id": 135
   },
   {
     "word": "ほど",
@@ -2263,7 +2398,8 @@
         "ja": "ああ、なるほど！",
         "en": "Ah, gotcha!"
       }
-    ]
+    ],
+    "id": 136
   },
   {
     "word": "ほとんど",
@@ -2281,7 +2417,8 @@
         "ja": "ほとんど話せない。",
         "en": "She can hardly speak."
       }
-    ]
+    ],
+    "id": 137
   },
   {
     "word": "ほめる",
@@ -2299,7 +2436,8 @@
         "ja": "みんないつもトニーをほめる。",
         "en": "Everyone always speaks well of Tony."
       }
-    ]
+    ],
+    "id": 138
   },
   {
     "word": "まじめ",
@@ -2317,7 +2455,8 @@
         "ja": "まじめに受け取るな。",
         "en": "Don't take it seriously."
       }
-    ]
+    ],
+    "id": 139
   },
   {
     "word": "まず",
@@ -2335,7 +2474,8 @@
         "ja": "まずその辺です。",
         "en": "That's about it."
       }
-    ]
+    ],
+    "id": 140
   },
   {
     "word": "または",
@@ -2344,7 +2484,8 @@
       "or",
       "otherwise"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 141
   },
   {
     "word": "もうすぐ",
@@ -2362,7 +2503,8 @@
         "ja": "もうすぐ春だ。",
         "en": "It'll soon be spring."
       }
-    ]
+    ],
+    "id": 142
   },
   {
     "word": "もし",
@@ -2380,7 +2522,8 @@
         "ja": "何もしなかった。",
         "en": "I didn't do anything."
       }
-    ]
+    ],
+    "id": 143
   },
   {
     "word": "もちろん",
@@ -2398,7 +2541,8 @@
         "ja": "もちろんだよ！",
         "en": "Definitely!"
       }
-    ]
+    ],
+    "id": 144
   },
   {
     "word": "もっとも",
@@ -2416,7 +2560,8 @@
         "ja": "そう言うのももっともだ。",
         "en": "You have every reason to say so."
       }
-    ]
+    ],
+    "id": 145
   },
   {
     "word": "もらう",
@@ -2434,7 +2579,8 @@
         "ja": "調べてもらう必要がある。",
         "en": "It wants looking into."
       }
-    ]
+    ],
+    "id": 146
   },
   {
     "word": "やっと",
@@ -2452,7 +2598,8 @@
         "ja": "やっといたよ。",
         "en": "I did that for you."
       }
-    ]
+    ],
+    "id": 147
   },
   {
     "word": "やはり/やっぱり",
@@ -2461,7 +2608,8 @@
       "as I thought",
       "absolutely"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 148
   },
   {
     "word": "よろしい",
@@ -2480,7 +2628,8 @@
         "ja": "それでよろしい。",
         "en": "That will do."
       }
-    ]
+    ],
+    "id": 149
   },
   {
     "word": "レジ",
@@ -2498,7 +2647,8 @@
         "ja": "レジはどこですか。",
         "en": "Where's the checkout counter?"
       }
-    ]
+    ],
+    "id": 150
   },
   {
     "word": "レポート/リポート",
@@ -2506,7 +2656,8 @@
     "meanings": [
       "report"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 151
   },
   {
     "word": "ワープロ",
@@ -2524,7 +2675,8 @@
         "ja": "このワープロは大変便利だ。",
         "en": "This word-processor is very convenient."
       }
-    ]
+    ],
+    "id": 152
   },
   {
     "word": "安心",
@@ -2542,7 +2694,8 @@
         "ja": "安心しなさい。",
         "en": "Put your mind at ease."
       }
-    ]
+    ],
+    "id": 153
   },
   {
     "word": "安全",
@@ -2560,7 +2713,8 @@
         "ja": "安全運転してね。",
         "en": "Drive safely."
       }
-    ]
+    ],
+    "id": 154
   },
   {
     "word": "案内",
@@ -2578,7 +2732,8 @@
         "ja": "街を案内した。",
         "en": "I showed them the city."
       }
-    ]
+    ],
+    "id": 155
   },
   {
     "word": "以下",
@@ -2596,7 +2751,8 @@
         "ja": "彼はまだ４０歳以下だ。",
         "en": "He is still on the right side of forty."
       }
-    ]
+    ],
+    "id": 156
   },
   {
     "word": "以外",
@@ -2614,7 +2770,8 @@
         "ja": "水以外何も見えない。",
         "en": "Nothing is to be seen but water."
       }
-    ]
+    ],
+    "id": 157
   },
   {
     "word": "以上",
@@ -2633,7 +2790,8 @@
         "ja": "診察は以上です。",
         "en": "That's it for your medical exam."
       }
-    ]
+    ],
+    "id": 158
   },
   {
     "word": "以内",
@@ -2651,7 +2809,8 @@
         "ja": "３日以内に返事します。",
         "en": "I will answer within three days."
       }
-    ]
+    ],
+    "id": 159
   },
   {
     "word": "意見",
@@ -2669,7 +2828,8 @@
         "ja": "同じ意見です。",
         "en": "I agree."
       }
-    ]
+    ],
+    "id": 160
   },
   {
     "word": "為",
@@ -2687,7 +2847,8 @@
         "ja": "それは越権行為だ。",
         "en": "You are acting beyond your position."
       }
-    ]
+    ],
+    "id": 161
   },
   {
     "word": "移る",
@@ -2705,7 +2866,8 @@
         "ja": "笑いは移る。",
         "en": "Laughter is infectious."
       }
-    ]
+    ],
+    "id": 162
   },
   {
     "word": "医学",
@@ -2723,7 +2885,8 @@
         "ja": "彼女は医学生でした。",
         "en": "She was a medical student."
       }
-    ]
+    ],
+    "id": 163
   },
   {
     "word": "育てる",
@@ -2742,7 +2905,8 @@
         "ja": "ミルクは赤ん坊を育てる",
         "en": "Milk makes kids grow."
       }
-    ]
+    ],
+    "id": 164
   },
   {
     "word": "一生懸命",
@@ -2760,7 +2924,8 @@
         "ja": "一生懸命走った。",
         "en": "I ran as fast as I could."
       }
-    ]
+    ],
+    "id": 165
   },
   {
     "word": "一度",
@@ -2778,7 +2943,8 @@
         "ja": "もう一度おやり。",
         "en": "Do it again!"
       }
-    ]
+    ],
+    "id": 166
   },
   {
     "word": "引き出し",
@@ -2797,7 +2963,8 @@
         "ja": "引き出しにペンも収めたよ。",
         "en": "I also put my pens in the drawer."
       }
-    ]
+    ],
+    "id": 167
   },
   {
     "word": "引き出す",
@@ -2815,7 +2982,8 @@
         "ja": "彼のいいところを引き出すようにしなさい。",
         "en": "Try to bring out the best in him."
       }
-    ]
+    ],
+    "id": 168
   },
   {
     "word": "引っ越す",
@@ -2833,7 +3001,8 @@
         "ja": "どこに引っ越すの？",
         "en": "Where are you moving to?"
       }
-    ]
+    ],
+    "id": 169
   },
   {
     "word": "運ぶ",
@@ -2851,7 +3020,8 @@
         "ja": "ねずみはペスト菌を運ぶ。",
         "en": "Rats carry the plague."
       }
-    ]
+    ],
+    "id": 170
   },
   {
     "word": "運転",
@@ -2869,7 +3039,8 @@
         "ja": "君が運転して。",
         "en": "You drive."
       }
-    ]
+    ],
+    "id": 171
   },
   {
     "word": "運転手",
@@ -2887,7 +3058,8 @@
         "ja": "トムはバスの運転手だ。",
         "en": "Tom is a bus driver."
       }
-    ]
+    ],
+    "id": 172
   },
   {
     "word": "運動",
@@ -2905,7 +3077,8 @@
         "ja": "運動は体にいい。",
         "en": "Exercise is good for you."
       }
-    ]
+    ],
+    "id": 173
   },
   {
     "word": "雲",
@@ -2923,7 +3096,8 @@
         "ja": "空には雲がない。",
         "en": "There are no clouds in the sky."
       }
-    ]
+    ],
+    "id": 174
   },
   {
     "word": "泳ぎ方",
@@ -2941,7 +3115,8 @@
         "ja": "彼に泳ぎ方を教えた。",
         "en": "I taught him how to swim."
       }
-    ]
+    ],
+    "id": 175
   },
   {
     "word": "遠く",
@@ -2959,7 +3134,8 @@
         "ja": "遠くは見える？",
         "en": "Can you see far?"
       }
-    ]
+    ],
+    "id": 176
   },
   {
     "word": "遠慮",
@@ -2978,7 +3154,8 @@
         "ja": "遠慮無く話せよ。",
         "en": "Go ahead and talk."
       }
-    ]
+    ],
+    "id": 177
   },
   {
     "word": "汚れる",
@@ -2996,7 +3173,8 @@
         "ja": "服が汚れるのは嫌だな。",
         "en": "I don't want to get my clothes dirty."
       }
-    ]
+    ],
+    "id": 178
   },
   {
     "word": "押し入れ",
@@ -3014,7 +3192,8 @@
         "ja": "強盗はその子供を押し入れに閉じ込めた。",
         "en": "The burglar shut the child in the closet."
       }
-    ]
+    ],
+    "id": 179
   },
   {
     "word": "億",
@@ -3032,7 +3211,8 @@
         "ja": "出来高は５億株だった。",
         "en": "The turnover was 500 million shares."
       }
-    ]
+    ],
+    "id": 180
   },
   {
     "word": "屋上",
@@ -3050,7 +3230,8 @@
         "ja": "昨夜、屋上から星を観察した。",
         "en": "Last night, we watched the stars from the rooftop."
       }
-    ]
+    ],
+    "id": 181
   },
   {
     "word": "音",
@@ -3069,7 +3250,8 @@
         "ja": "今の何の音？",
         "en": "What was that sound?"
       }
-    ]
+    ],
+    "id": 182
   },
   {
     "word": "下げる",
@@ -3089,7 +3271,8 @@
         "ja": "彼に頭を下げるのはいやだ。",
         "en": "I don't want to bow down to him."
       }
-    ]
+    ],
+    "id": 183
   },
   {
     "word": "下りる",
@@ -3107,7 +3290,8 @@
         "ja": "そんなに騒々しく階段を駆け下りるな。",
         "en": "Don't run down the stairs so noisily."
       }
-    ]
+    ],
+    "id": 184
   },
   {
     "word": "下る",
@@ -3126,7 +3310,8 @@
         "ja": "彼らは敵の上に天罰が下ることを祈った。",
         "en": "They called down the wrath of God upon the heads of their enemies."
       }
-    ]
+    ],
+    "id": 185
   },
   {
     "word": "下宿",
@@ -3144,7 +3329,8 @@
         "ja": "私は下宿を探していました。",
         "en": "I was on the hunt for lodgings."
       }
-    ]
+    ],
+    "id": 186
   },
   {
     "word": "下着",
@@ -3162,7 +3348,8 @@
         "ja": "汚い下着を人前で洗うな。",
         "en": "Don't wash your dirty linen in public."
       }
-    ]
+    ],
+    "id": 187
   },
   {
     "word": "家内",
@@ -3180,7 +3367,8 @@
         "ja": "家内は今、夕食の支度をしている。",
         "en": "My wife is preparing dinner right now."
       }
-    ]
+    ],
+    "id": 188
   },
   {
     "word": "科学",
@@ -3198,7 +3386,8 @@
         "ja": "彼は科学に熱心だ。",
         "en": "He is keen on science."
       }
-    ]
+    ],
+    "id": 189
   },
   {
     "word": "火",
@@ -3216,7 +3405,8 @@
         "ja": "火は消えた。",
         "en": "The fire went out."
       }
-    ]
+    ],
+    "id": 190
   },
   {
     "word": "火事",
@@ -3234,7 +3424,8 @@
         "ja": "冬は火事が多い。",
         "en": "We often have fires in winter."
       }
-    ]
+    ],
+    "id": 191
   },
   {
     "word": "花見",
@@ -3252,7 +3443,8 @@
         "ja": "お花見に行こうよ。",
         "en": "Why don't we go and see the cherry blossoms?"
       }
-    ]
+    ],
+    "id": 192
   },
   {
     "word": "課長",
@@ -3270,7 +3462,8 @@
         "ja": "私は課長に任命された。",
         "en": "I was appointed to section chief."
       }
-    ]
+    ],
+    "id": 193
   },
   {
     "word": "過ぎる",
@@ -3288,7 +3481,8 @@
         "ja": "食べ過ぎるな。",
         "en": "Don't eat to excess."
       }
-    ]
+    ],
+    "id": 194
   },
   {
     "word": "会議",
@@ -3306,7 +3500,8 @@
         "ja": "会議に出席する。",
         "en": "Attend the meeting."
       }
-    ]
+    ],
+    "id": 195
   },
   {
     "word": "会議室",
@@ -3324,7 +3519,8 @@
         "ja": "会議室はどこですか？",
         "en": "Where's the conference room?"
       }
-    ]
+    ],
+    "id": 196
   },
   {
     "word": "会場",
@@ -3342,7 +3538,8 @@
         "ja": "会場は聴衆でいっぱいだった。",
         "en": "This hall was full of people."
       }
-    ]
+    ],
+    "id": 197
   },
   {
     "word": "会話",
@@ -3360,7 +3557,8 @@
         "ja": "彼らの会話は続いた。",
         "en": "Their conversation went on."
       }
-    ]
+    ],
+    "id": 198
   },
   {
     "word": "回る",
@@ -3378,7 +3576,8 @@
         "ja": "目が回るほど忙しいよ。",
         "en": "I'm frantic!"
       }
-    ]
+    ],
+    "id": 199
   },
   {
     "word": "壊す",
@@ -3396,7 +3595,8 @@
         "ja": "彼の政権はきっと崩壊する。",
         "en": "His regime is bound to collapse."
       }
-    ]
+    ],
+    "id": 200
   },
   {
     "word": "壊れる",
@@ -3414,7 +3614,8 @@
         "ja": "壊れる前に売ってしまわなきゃ。",
         "en": "I should sell it while it still runs."
       }
-    ]
+    ],
+    "id": 201
   },
   {
     "word": "海岸",
@@ -3432,7 +3633,8 @@
         "ja": "海岸に行こうよ。",
         "en": "Let's go to the beach."
       }
-    ]
+    ],
+    "id": 202
   },
   {
     "word": "皆",
@@ -3450,7 +3652,8 @@
         "ja": "皆満足だった。",
         "en": "All were satisfied."
       }
-    ]
+    ],
+    "id": 203
   },
   {
     "word": "開く",
@@ -3468,7 +3671,8 @@
         "ja": "心を開くんだ。",
         "en": "Open your hearts."
       }
-    ]
+    ],
+    "id": 204
   },
   {
     "word": "確か",
@@ -3486,7 +3690,8 @@
         "ja": "確かですか？",
         "en": "Are you certain?"
       }
-    ]
+    ],
+    "id": 205
   },
   {
     "word": "楽しみ",
@@ -3504,7 +3709,8 @@
         "ja": "夕食が楽しみだ。",
         "en": "I'm looking forward to our dinner."
       }
-    ]
+    ],
+    "id": 206
   },
   {
     "word": "楽む",
@@ -3512,7 +3718,8 @@
     "meanings": [
       "to enjoy oneself"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 207
   },
   {
     "word": "掛ける",
@@ -3530,7 +3737,8 @@
         "ja": "明日は出掛けるの？",
         "en": "Are you going out tomorrow?"
       }
-    ]
+    ],
+    "id": 208
   },
   {
     "word": "割れる",
@@ -3548,7 +3756,8 @@
         "ja": "ガラスはすぐ割れる。",
         "en": "Glass breaks easily."
       }
-    ]
+    ],
+    "id": 209
   },
   {
     "word": "割合",
@@ -3568,7 +3777,8 @@
         "ja": "針は中心を一時間に１０回転の割合で回る。",
         "en": "The hand on its axis turns at 10 revolutions per hour."
       }
-    ]
+    ],
+    "id": 210
   },
   {
     "word": "滑る",
@@ -3587,7 +3797,8 @@
         "ja": "あの子、上手に滑るねぇ！",
         "en": "How well that girl skis!"
       }
-    ]
+    ],
+    "id": 211
   },
   {
     "word": "噛む",
@@ -3606,7 +3817,8 @@
         "ja": "この犬は噛む。",
         "en": "This dog bites."
       }
-    ]
+    ],
+    "id": 212
   },
   {
     "word": "乾く",
@@ -3624,7 +3836,8 @@
         "ja": "君のＴシャツはすぐ乾くでしょう。",
         "en": "Your T-shirt will dry soon."
       }
-    ]
+    ],
+    "id": 213
   },
   {
     "word": "慣れる",
@@ -3642,7 +3855,8 @@
         "ja": "騒音にはすぐ慣れるよ。",
         "en": "You'll soon get used to the noise."
       }
-    ]
+    ],
+    "id": 214
   },
   {
     "word": "看護婦",
@@ -3660,7 +3874,8 @@
         "ja": "彼女は看護婦です。",
         "en": "She is a nurse."
       }
-    ]
+    ],
+    "id": 215
   },
   {
     "word": "簡単",
@@ -3678,7 +3893,8 @@
         "ja": "簡単だった。",
         "en": "It was easy."
       }
-    ]
+    ],
+    "id": 216
   },
   {
     "word": "間",
@@ -3696,7 +3912,8 @@
         "ja": "寝る時間よ。",
         "en": "Time for bed."
       }
-    ]
+    ],
+    "id": 217
   },
   {
     "word": "間に合う",
@@ -3714,7 +3931,8 @@
         "ja": "間に合うと思う。",
         "en": "I think I'll make it."
       }
-    ]
+    ],
+    "id": 218
   },
   {
     "word": "間違える",
@@ -3732,7 +3950,8 @@
         "ja": "間違えるのが嫌なの。",
         "en": "I'm scared to make a mistake."
       }
-    ]
+    ],
+    "id": 219
   },
   {
     "word": "関係",
@@ -3750,7 +3969,8 @@
         "ja": "私には関係ない。",
         "en": "This doesn't concern me."
       }
-    ]
+    ],
+    "id": 220
   },
   {
     "word": "危険",
@@ -3768,7 +3988,8 @@
         "ja": "火は常に危険だ。",
         "en": "Fire is always dangerous."
       }
-    ]
+    ],
+    "id": 221
   },
   {
     "word": "喜ぶ",
@@ -3786,7 +4007,8 @@
         "ja": "子供達は漫画本を喜ぶ。",
         "en": "Children delight in comic books."
       }
-    ]
+    ],
+    "id": 222
   },
   {
     "word": "寄る",
@@ -3804,7 +4026,8 @@
         "ja": "俺に近寄るな。",
         "en": "Don't come near me."
       }
-    ]
+    ],
+    "id": 223
   },
   {
     "word": "機会",
@@ -3822,7 +4045,8 @@
         "ja": "機会を逃しました。",
         "en": "I missed the opportunity."
       }
-    ]
+    ],
+    "id": 224
   },
   {
     "word": "帰り",
@@ -3840,7 +4064,8 @@
         "ja": "持ち帰ります。",
         "en": "I'll take it home with me."
       }
-    ]
+    ],
+    "id": 225
   },
   {
     "word": "気",
@@ -3859,7 +4084,8 @@
         "ja": "病は気から。",
         "en": "Care killed a cat."
       }
-    ]
+    ],
+    "id": 226
   },
   {
     "word": "気持ち",
@@ -3878,7 +4104,8 @@
         "ja": "気持ちが悪い。",
         "en": "I feel awful."
       }
-    ]
+    ],
+    "id": 227
   },
   {
     "word": "気分",
@@ -3896,7 +4123,8 @@
         "ja": "気分悪いの？",
         "en": "Are you feeling sick?"
       }
-    ]
+    ],
+    "id": 228
   },
   {
     "word": "汽車",
@@ -3914,7 +4142,8 @@
         "ja": "あ、汽車が来た。",
         "en": "Here comes the train."
       }
-    ]
+    ],
+    "id": 229
   },
   {
     "word": "祈る",
@@ -3932,7 +4161,8 @@
         "ja": "幸運を祈るよ。",
         "en": "Good luck!"
       }
-    ]
+    ],
+    "id": 230
   },
   {
     "word": "季節",
@@ -3950,7 +4180,8 @@
         "ja": "イチゴの季節です。",
         "en": "It's strawberry season."
       }
-    ]
+    ],
+    "id": 231
   },
   {
     "word": "規則",
@@ -3968,7 +4199,8 @@
         "ja": "生理が不規則です。",
         "en": "My menstrual cycle is irregular."
       }
-    ]
+    ],
+    "id": 232
   },
   {
     "word": "起す",
@@ -3986,7 +4218,8 @@
         "ja": "子宮内膜炎は、細菌が子宮内に入り、内膜に炎症を起す病気である。",
         "en": "Endometritis is a disease where bacteria enter the uterus and cause inflammation of the inner membrane."
       }
-    ]
+    ],
+    "id": 233
   },
   {
     "word": "技術",
@@ -4006,7 +4239,8 @@
         "ja": "誰もが彼の技術を認めた。",
         "en": "Everyone recognized his skill."
       }
-    ]
+    ],
+    "id": 234
   },
   {
     "word": "客",
@@ -4025,7 +4259,8 @@
         "ja": "客はみな帰った。",
         "en": "The guests are all gone."
       }
-    ]
+    ],
+    "id": 235
   },
   {
     "word": "久しぶり",
@@ -4043,7 +4278,8 @@
         "ja": "よう、久しぶり。",
         "en": "Hey, long time no see."
       }
-    ]
+    ],
+    "id": 236
   },
   {
     "word": "急",
@@ -4062,7 +4298,8 @@
         "ja": "急ぎなさい。",
         "en": "Hurry up."
       }
-    ]
+    ],
+    "id": 237
   },
   {
     "word": "急ぐ",
@@ -4080,7 +4317,8 @@
         "ja": "急ぐと無駄が出来る。",
         "en": "Haste makes waste."
       }
-    ]
+    ],
+    "id": 238
   },
   {
     "word": "急行",
@@ -4099,7 +4337,8 @@
         "ja": "急行はありますか？",
         "en": "Are there any express trains?"
       }
-    ]
+    ],
+    "id": 239
   },
   {
     "word": "泣く",
@@ -4117,7 +4356,8 @@
         "ja": "外で泣くな。",
         "en": "Don't cry in public."
       }
-    ]
+    ],
+    "id": 240
   },
   {
     "word": "競争",
@@ -4135,7 +4375,8 @@
         "ja": "競争は激しくなった。",
         "en": "The competition has become fierce."
       }
-    ]
+    ],
+    "id": 241
   },
   {
     "word": "教育",
@@ -4153,7 +4394,8 @@
         "ja": "彼は教育のある人だ。",
         "en": "He is a man of education."
       }
-    ]
+    ],
+    "id": 242
   },
   {
     "word": "教会",
@@ -4171,7 +4413,8 @@
         "ja": "今夜教会に行くよ。",
         "en": "Tonight we're going to church."
       }
-    ]
+    ],
+    "id": 243
   },
   {
     "word": "興味",
@@ -4189,7 +4432,8 @@
         "ja": "興味が失せた。",
         "en": "I've lost interest in it."
       }
-    ]
+    ],
+    "id": 244
   },
   {
     "word": "鏡",
@@ -4207,7 +4451,8 @@
         "ja": "鏡が壊れた。",
         "en": "My mirror broke."
       }
-    ]
+    ],
+    "id": 245
   },
   {
     "word": "驚く",
@@ -4225,7 +4470,8 @@
         "ja": "彼の博識には驚く。",
         "en": "His extensive knowledge surprises me."
       }
-    ]
+    ],
+    "id": 246
   },
   {
     "word": "近所",
@@ -4243,7 +4489,8 @@
         "ja": "近所の者なんですが。",
         "en": "We're your neighbors."
       }
-    ]
+    ],
+    "id": 247
   },
   {
     "word": "苦い",
@@ -4261,7 +4508,8 @@
         "ja": "恋の味は苦い。",
         "en": "The taste of love is bitter."
       }
-    ]
+    ],
+    "id": 248
   },
   {
     "word": "具合",
@@ -4280,7 +4528,8 @@
         "ja": "具合はどう？",
         "en": "How do you feel?"
       }
-    ]
+    ],
+    "id": 249
   },
   {
     "word": "空く",
@@ -4299,7 +4548,8 @@
         "ja": "ただいま満席です。席が空くまでこちらでお待ちください。",
         "en": "We are full now. Please wait here until there is a seat."
       }
-    ]
+    ],
+    "id": 250
   },
   {
     "word": "空気",
@@ -4318,7 +4568,8 @@
         "ja": "空気読みなよ。",
         "en": "You have to read between the lines."
       }
-    ]
+    ],
+    "id": 251
   },
   {
     "word": "空港",
@@ -4336,7 +4587,8 @@
         "ja": "空港まで送るよ。",
         "en": "I'll drive you to the airport."
       }
-    ]
+    ],
+    "id": 252
   },
   {
     "word": "隅",
@@ -4355,7 +4607,8 @@
         "ja": "隅から隅まで探したの？",
         "en": "Have you searched everywhere?"
       }
-    ]
+    ],
+    "id": 253
   },
   {
     "word": "君",
@@ -4373,7 +4626,8 @@
         "ja": "君の番だよ。",
         "en": "It's your move."
       }
-    ]
+    ],
+    "id": 254
   },
   {
     "word": "形",
@@ -4391,7 +4645,8 @@
         "ja": "林檎の形は丸い。",
         "en": "An apple is round in shape."
       }
-    ]
+    ],
+    "id": 255
   },
   {
     "word": "景色",
@@ -4410,7 +4665,8 @@
         "ja": "眼下の景色を見る。",
         "en": "Survey the landscape below."
       }
-    ]
+    ],
+    "id": 256
   },
   {
     "word": "経験",
@@ -4428,7 +4684,8 @@
         "ja": "凄い経験でした。",
         "en": "It was a terrific experience."
       }
-    ]
+    ],
+    "id": 257
   },
   {
     "word": "経済",
@@ -4447,7 +4704,8 @@
         "ja": "経済はやや不景気だ。",
         "en": "The economy is in a slight depression."
       }
-    ]
+    ],
+    "id": 258
   },
   {
     "word": "計画",
@@ -4465,7 +4723,8 @@
         "ja": "計画を続けなさい。",
         "en": "Carry on with your plan."
       }
-    ]
+    ],
+    "id": 259
   },
   {
     "word": "警察",
@@ -4483,7 +4742,8 @@
         "ja": "警察が来てる。",
         "en": "The police are coming."
       }
-    ]
+    ],
+    "id": 260
   },
   {
     "word": "迎える",
@@ -4501,7 +4761,8 @@
         "ja": "母方の祖父は明日還暦を迎える。",
         "en": "My grandfather on my mother's side is celebrating his 60th birthday tomorrow."
       }
-    ]
+    ],
+    "id": 261
   },
   {
     "word": "決して",
@@ -4519,7 +4780,8 @@
         "ja": "嘘は決してつくな！",
         "en": "Never tell a lie!"
       }
-    ]
+    ],
+    "id": 262
   },
   {
     "word": "決める",
@@ -4537,7 +4799,8 @@
         "ja": "条件を決める。",
         "en": "I fix the terms."
       }
-    ]
+    ],
+    "id": 263
   },
   {
     "word": "決る",
@@ -4551,7 +4814,8 @@
         "ja": "青春期がどのくらい長く続くかは生物学的要因によって決る。",
         "en": "How long adolescence continues is determined by biological factors."
       }
-    ]
+    ],
+    "id": 264
   },
   {
     "word": "血",
@@ -4569,7 +4833,8 @@
         "ja": "血液の循環。",
         "en": "The cycle of blood is not regular."
       }
-    ]
+    ],
+    "id": 265
   },
   {
     "word": "堅/硬/固い",
@@ -4577,7 +4842,8 @@
     "meanings": [
       "hard"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 266
   },
   {
     "word": "建てる",
@@ -4595,7 +4861,8 @@
         "ja": "彼らは自分たちで家を建てる。",
         "en": "They build their house for themselves."
       }
-    ]
+    ],
+    "id": 267
   },
   {
     "word": "研究",
@@ -4613,7 +4880,8 @@
         "ja": "彼女は研究に夢中だ。",
         "en": "She is absorbed in her study."
       }
-    ]
+    ],
+    "id": 268
   },
   {
     "word": "研究室",
@@ -4632,7 +4900,8 @@
         "ja": "私たちはその研究室を利用した。",
         "en": "We have made use of the laboratory."
       }
-    ]
+    ],
+    "id": 269
   },
   {
     "word": "絹",
@@ -4650,7 +4919,8 @@
         "ja": "絹は手触りが柔らかい。",
         "en": "Silk feels soft."
       }
-    ]
+    ],
+    "id": 270
   },
   {
     "word": "見える",
@@ -4668,7 +4938,8 @@
         "ja": "家が見える。",
         "en": "I see a house."
       }
-    ]
+    ],
+    "id": 271
   },
   {
     "word": "見つかる",
@@ -4686,7 +4957,8 @@
         "ja": "北斗七星は簡単に見つかる。",
         "en": "You can find the Big Dipper easily."
       }
-    ]
+    ],
+    "id": 272
   },
   {
     "word": "見つける",
@@ -4704,7 +4976,8 @@
         "ja": "私は私の道を見つける。",
         "en": "I will find my own way."
       }
-    ]
+    ],
+    "id": 273
   },
   {
     "word": "見物",
@@ -4722,7 +4995,8 @@
         "ja": "名所見物をしている。",
         "en": "I'm seeing all the sights."
       }
-    ]
+    ],
+    "id": 274
   },
   {
     "word": "原因",
@@ -4741,7 +5015,8 @@
         "ja": "原因を明らかにする。",
         "en": "Clear up the cause."
       }
-    ]
+    ],
+    "id": 275
   },
   {
     "word": "厳しい",
@@ -4759,7 +5034,8 @@
         "ja": "厳しい冬だった。",
         "en": "We had a difficult winter."
       }
-    ]
+    ],
+    "id": 276
   },
   {
     "word": "故障",
@@ -4777,7 +5053,8 @@
         "ja": "その車は故障した。",
         "en": "The car broke down."
       }
-    ]
+    ],
+    "id": 277
   },
   {
     "word": "湖",
@@ -4795,7 +5072,8 @@
         "ja": "湖は凍っていた。",
         "en": "The lake was frozen."
       }
-    ]
+    ],
+    "id": 278
   },
   {
     "word": "御主人",
@@ -4803,7 +5081,8 @@
     "meanings": [
       "(honorable) your husband"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 279
   },
   {
     "word": "交通",
@@ -4822,7 +5101,8 @@
         "ja": "ここは交通量が多い。",
         "en": "Traffic is busy here."
       }
-    ]
+    ],
+    "id": 280
   },
   {
     "word": "光",
@@ -4840,7 +5120,8 @@
         "ja": "光陰矢の如し。",
         "en": "Time flies like an arrow."
       }
-    ]
+    ],
+    "id": 281
   },
   {
     "word": "光る",
@@ -4859,7 +5140,8 @@
         "ja": "光るもの必ずしも金ならず。",
         "en": "All that glitters is not gold."
       }
-    ]
+    ],
+    "id": 282
   },
   {
     "word": "公務員",
@@ -4877,7 +5159,8 @@
         "ja": "彼女は地方公務員だ。",
         "en": "She is a local government officer."
       }
-    ]
+    ],
+    "id": 283
   },
   {
     "word": "向かう",
@@ -4895,7 +5178,8 @@
         "ja": "彼女は明日東京に向かう。",
         "en": "She's leaving for Tokyo tomorrow."
       }
-    ]
+    ],
+    "id": 284
   },
   {
     "word": "工業",
@@ -4913,7 +5197,8 @@
         "ja": "日本は工業国だ。",
         "en": "Japan is an industrial nation."
       }
-    ]
+    ],
+    "id": 285
   },
   {
     "word": "工場",
@@ -4931,7 +5216,8 @@
         "ja": "川崎には工場が多い。",
         "en": "There are a lot of factories in Kawasaki."
       }
-    ]
+    ],
+    "id": 286
   },
   {
     "word": "校長",
@@ -4949,7 +5235,8 @@
         "ja": "彼は校長に昇進した。",
         "en": "He was promoted to the position of head teacher."
       }
-    ]
+    ],
+    "id": 287
   },
   {
     "word": "港",
@@ -4967,7 +5254,8 @@
         "ja": "船は港に着いた。",
         "en": "The ships reached port."
       }
-    ]
+    ],
+    "id": 288
   },
   {
     "word": "考える",
@@ -4985,7 +5273,8 @@
         "ja": "その時に考えるよ。",
         "en": "I'll just cross that bridge when I come to it."
       }
-    ]
+    ],
+    "id": 289
   },
   {
     "word": "行う",
@@ -5003,7 +5292,8 @@
         "ja": "言うことと行うことは別である。",
         "en": "Saying and doing are two different things."
       }
-    ]
+    ],
+    "id": 290
   },
   {
     "word": "講義",
@@ -5021,7 +5311,8 @@
         "ja": "彼は講義を終わらせた。",
         "en": "He brought his speech to an end."
       }
-    ]
+    ],
+    "id": 291
   },
   {
     "word": "講堂",
@@ -5039,7 +5330,8 @@
         "ja": "この講堂は300人まで入れる。",
         "en": "This auditorium can seat up to 300 people."
       }
-    ]
+    ],
+    "id": 292
   },
   {
     "word": "郊外",
@@ -5057,7 +5349,8 @@
         "ja": "彼女の家は郊外にある。",
         "en": "Her home is in the suburbs."
       }
-    ]
+    ],
+    "id": 293
   },
   {
     "word": "降り出す",
@@ -5075,7 +5368,8 @@
         "ja": "私は雨が降り出す前に学校に着いた。",
         "en": "I reached school before the rain started."
       }
-    ]
+    ],
+    "id": 294
   },
   {
     "word": "高校",
@@ -5093,7 +5387,8 @@
         "ja": "高校生ですか？",
         "en": "Are you a senior high school student?"
       }
-    ]
+    ],
+    "id": 295
   },
   {
     "word": "高校生",
@@ -5111,7 +5406,8 @@
         "ja": "高校生ですか？",
         "en": "Are you a senior high school student?"
       }
-    ]
+    ],
+    "id": 296
   },
   {
     "word": "高等学校",
@@ -5129,7 +5425,8 @@
         "ja": "高等学校では英語と数学が重視されている。",
         "en": "English and mathematics are made much of in senior high schools."
       }
-    ]
+    ],
+    "id": 297
   },
   {
     "word": "合う",
@@ -5147,7 +5444,8 @@
         "ja": "まだ間に合う。",
         "en": "I can still make it."
       }
-    ]
+    ],
+    "id": 298
   },
   {
     "word": "国際",
@@ -5165,7 +5463,8 @@
         "ja": "英語は国際語になった。",
         "en": "English has become an international language."
       }
-    ]
+    ],
+    "id": 299
   },
   {
     "word": "込む",
@@ -5183,7 +5482,8 @@
         "ja": "そう落ち込むなよ。",
         "en": "Keep your chin up."
       }
-    ]
+    ],
+    "id": 300
   },
   {
     "word": "今度",
@@ -5202,7 +5502,8 @@
         "ja": "今度また誘ってよ。",
         "en": "How about a rain check?"
       }
-    ]
+    ],
+    "id": 301
   },
   {
     "word": "今夜",
@@ -5220,7 +5521,8 @@
         "ja": "今夜は外食だ。",
         "en": "I'm eating out this evening."
       }
-    ]
+    ],
+    "id": 302
   },
   {
     "word": "差し上げる",
@@ -5234,7 +5536,8 @@
         "ja": "突然にかような奇怪な手紙を差し上げる非礼をお許し下さい。",
         "en": "Please forgive my impoliteness in sending you suddenly such a strange letter."
       }
-    ]
+    ],
+    "id": 303
   },
   {
     "word": "砂",
@@ -5252,7 +5555,8 @@
         "ja": "土砂降りです。",
         "en": "It's raining hard."
       }
-    ]
+    ],
+    "id": 304
   },
   {
     "word": "最近",
@@ -5271,7 +5575,8 @@
         "ja": "最近食欲が無い。",
         "en": "I have a poor appetite these days."
       }
-    ]
+    ],
+    "id": 305
   },
   {
     "word": "最後",
@@ -5290,7 +5595,8 @@
         "ja": "これで最後だ。",
         "en": "This is it."
       }
-    ]
+    ],
+    "id": 306
   },
   {
     "word": "最初",
@@ -5309,7 +5615,8 @@
         "ja": "最初から始めよう。",
         "en": "Let's begin at the beginning."
       }
-    ]
+    ],
+    "id": 307
   },
   {
     "word": "妻",
@@ -5327,7 +5634,8 @@
         "ja": "稲妻が光った。",
         "en": "The lightning flashed."
       }
-    ]
+    ],
+    "id": 308
   },
   {
     "word": "済む",
@@ -5345,7 +5653,8 @@
         "ja": "ただで済むと思ってんのか。",
         "en": "You'd better not be thinking it's just gonna finish like this?!"
       }
-    ]
+    ],
+    "id": 309
   },
   {
     "word": "細かい",
@@ -5364,7 +5673,8 @@
         "ja": "細かい雨が降っていた。",
         "en": "A fine rain was falling."
       }
-    ]
+    ],
+    "id": 310
   },
   {
     "word": "坂",
@@ -5383,7 +5693,8 @@
         "ja": "彼はもう下り坂だね。",
         "en": "He is over the hill, you know."
       }
-    ]
+    ],
+    "id": 311
   },
   {
     "word": "参る",
@@ -5402,7 +5713,8 @@
         "ja": "トムには参るよ。",
         "en": "I'm at a loss with Tom."
       }
-    ]
+    ],
+    "id": 312
   },
   {
     "word": "産業",
@@ -5420,7 +5732,8 @@
         "ja": "彼女は不動産業者です。",
         "en": "She is an estate agent."
       }
-    ]
+    ],
+    "id": 313
   },
   {
     "word": "残る",
@@ -5438,7 +5751,8 @@
         "ja": "君と一緒にここに残るよ。",
         "en": "I'll stay here with you."
       }
-    ]
+    ],
+    "id": 314
   },
   {
     "word": "残念",
@@ -5456,7 +5770,8 @@
         "ja": "残念・・・。",
         "en": "What a pity!"
       }
-    ]
+    ],
+    "id": 315
   },
   {
     "word": "仕方",
@@ -5474,7 +5789,8 @@
         "ja": "暑くて仕方ない。",
         "en": "It's too hot."
       }
-    ]
+    ],
+    "id": 316
   },
   {
     "word": "始める",
@@ -5492,7 +5808,8 @@
         "ja": "問題はいつ始めるかだ。",
         "en": "The question is when to start."
       }
-    ]
+    ],
+    "id": 317
   },
   {
     "word": "子",
@@ -5510,7 +5827,8 @@
         "ja": "その調子だ。",
         "en": "That's the spirit."
       }
-    ]
+    ],
+    "id": 318
   },
   {
     "word": "市",
@@ -5528,7 +5846,8 @@
         "ja": "工業都市です。",
         "en": "It's an industrial city."
       }
-    ]
+    ],
+    "id": 319
   },
   {
     "word": "市民",
@@ -5546,7 +5865,8 @@
         "ja": "私は世界市民である。",
         "en": "I'm a citizen of the world."
       }
-    ]
+    ],
+    "id": 320
   },
   {
     "word": "思い出す",
@@ -5564,7 +5884,8 @@
         "ja": "学生時代を思い出すわ。",
         "en": "I remember my student days."
       }
-    ]
+    ],
+    "id": 321
   },
   {
     "word": "思う",
@@ -5583,7 +5904,8 @@
         "ja": "勝つと思う？",
         "en": "Do you think we'll win?"
       }
-    ]
+    ],
+    "id": 322
   },
   {
     "word": "指",
@@ -5601,7 +5923,8 @@
         "ja": "指輪がない。",
         "en": "My ring is gone."
       }
-    ]
+    ],
+    "id": 323
   },
   {
     "word": "指輪",
@@ -5619,7 +5942,8 @@
         "ja": "これは指輪。",
         "en": "This is a ring."
       }
-    ]
+    ],
+    "id": 324
   },
   {
     "word": "支度",
@@ -5637,7 +5961,8 @@
         "ja": "冬支度は万端ですか？",
         "en": "Are preparations for winter complete?"
       }
-    ]
+    ],
+    "id": 325
   },
   {
     "word": "枝",
@@ -5656,7 +5981,8 @@
         "ja": "鳥は枝に止まった。",
         "en": "The birds settled on the branches."
       }
-    ]
+    ],
+    "id": 326
   },
   {
     "word": "止む",
@@ -5674,7 +6000,8 @@
         "ja": "雨が止むのを待とう！",
         "en": "Let's wait for the rain to end!"
       }
-    ]
+    ],
+    "id": 327
   },
   {
     "word": "止める",
@@ -5692,7 +6019,8 @@
         "ja": "トムを止めるんだ。",
         "en": "Stop Tom."
       }
-    ]
+    ],
+    "id": 328
   },
   {
     "word": "糸",
@@ -5710,7 +6038,8 @@
         "ja": "この糸は丈夫だよ。",
         "en": "This string is strong."
       }
-    ]
+    ],
+    "id": 329
   },
   {
     "word": "試験",
@@ -5728,7 +6057,8 @@
         "ja": "試験に失敗した。",
         "en": "He failed the exam."
       }
-    ]
+    ],
+    "id": 330
   },
   {
     "word": "試合",
@@ -5747,7 +6077,8 @@
         "ja": "試合に負けた。",
         "en": "I lost the game."
       }
-    ]
+    ],
+    "id": 331
   },
   {
     "word": "歯医者",
@@ -5765,7 +6096,8 @@
         "ja": "歯医者さんが怖くて。",
         "en": "I'm afraid of dentists."
       }
-    ]
+    ],
+    "id": 332
   },
   {
     "word": "事故",
@@ -5783,7 +6115,8 @@
         "ja": "彼は事故にあった。",
         "en": "He met with an accident."
       }
-    ]
+    ],
+    "id": 333
   },
   {
     "word": "事務所",
@@ -5801,7 +6134,8 @@
         "ja": "彼は事務所にいない。",
         "en": "He is out of the office."
       }
-    ]
+    ],
+    "id": 334
   },
   {
     "word": "似る",
@@ -5819,7 +6153,8 @@
         "ja": "たいていの男の子は父親に似る。",
         "en": "Most boys take after their fathers."
       }
-    ]
+    ],
+    "id": 335
   },
   {
     "word": "字",
@@ -5837,7 +6172,8 @@
         "ja": "彼は字が下手だ。",
         "en": "His handwriting is poor."
       }
-    ]
+    ],
+    "id": 336
   },
   {
     "word": "寺",
@@ -5855,7 +6191,8 @@
         "ja": "寺院はどこですか？",
         "en": "Where's the temple?"
       }
-    ]
+    ],
+    "id": 337
   },
   {
     "word": "時代",
@@ -5873,7 +6210,8 @@
         "ja": "あれはもう時代遅れ。",
         "en": "It is out of fashion."
       }
-    ]
+    ],
+    "id": 338
   },
   {
     "word": "治る",
@@ -5892,7 +6230,8 @@
         "ja": "風邪早く治るといいね。",
         "en": "I hope you'll get over your cold soon."
       }
-    ]
+    ],
+    "id": 339
   },
   {
     "word": "自由",
@@ -5910,7 +6249,8 @@
         "ja": "思想は自由だ。",
         "en": "Thought is free."
       }
-    ]
+    ],
+    "id": 340
   },
   {
     "word": "辞典",
@@ -5928,7 +6268,8 @@
         "ja": "トムは日中辞典を買った。",
         "en": "Tom bought a Japanese-Chinese dictionary."
       }
-    ]
+    ],
+    "id": 341
   },
   {
     "word": "失敗",
@@ -5947,7 +6288,8 @@
         "ja": "大失敗だね。",
         "en": "That's a big mistake."
       }
-    ]
+    ],
+    "id": 342
   },
   {
     "word": "写す",
@@ -5965,7 +6307,8 @@
         "ja": "彼は友達のノートを写すのに忙しかった。",
         "en": "He was busy copying his friend's notebook."
       }
-    ]
+    ],
+    "id": 343
   },
   {
     "word": "捨てる",
@@ -5983,7 +6326,8 @@
         "ja": "乗り捨てる事ができますか。",
         "en": "Can I drop off the car?"
       }
-    ]
+    ],
+    "id": 344
   },
   {
     "word": "社会",
@@ -6002,7 +6346,8 @@
         "ja": "男は社会を形成する。",
         "en": "The men form a society."
       }
-    ]
+    ],
+    "id": 345
   },
   {
     "word": "社長",
@@ -6020,7 +6365,8 @@
         "ja": "社長はどこですか。",
         "en": "Where's the president?"
       }
-    ]
+    ],
+    "id": 346
   },
   {
     "word": "謝る",
@@ -6038,7 +6384,8 @@
         "ja": "謝ることないよ。",
         "en": "You don't need to apologize for that."
       }
-    ]
+    ],
+    "id": 347
   },
   {
     "word": "寂しい",
@@ -6056,7 +6403,8 @@
         "ja": "私はとても寂しい。",
         "en": "I'm really lonely."
       }
-    ]
+    ],
+    "id": 348
   },
   {
     "word": "取り替える",
@@ -6074,7 +6422,8 @@
         "ja": "流れを渡っている間に馬を取り替えるな。",
         "en": "Never swap horses while crossing a stream."
       }
-    ]
+    ],
+    "id": 349
   },
   {
     "word": "手袋",
@@ -6092,7 +6441,8 @@
         "ja": "私の手袋どこ？",
         "en": "Where are my gloves?"
       }
-    ]
+    ],
+    "id": 350
   },
   {
     "word": "手伝う",
@@ -6110,7 +6460,8 @@
         "ja": "私も手伝うわ。",
         "en": "I'll help you, too."
       }
-    ]
+    ],
+    "id": 351
   },
   {
     "word": "趣味",
@@ -6128,7 +6479,8 @@
         "ja": "趣味は異なる。",
         "en": "Tastes differ."
       }
-    ]
+    ],
+    "id": 352
   },
   {
     "word": "首",
@@ -6146,7 +6498,8 @@
         "ja": "足首をひねった。",
         "en": "I twisted my ankle."
       }
-    ]
+    ],
+    "id": 353
   },
   {
     "word": "受ける",
@@ -6164,7 +6517,8 @@
         "ja": "噂話を真に受けるな。",
         "en": "Don't believe the rumors."
       }
-    ]
+    ],
+    "id": 354
   },
   {
     "word": "受付",
@@ -6182,7 +6536,8 @@
         "ja": "受付で聞いてご覧なさい。",
         "en": "Please ask at the information desk."
       }
-    ]
+    ],
+    "id": 355
   },
   {
     "word": "周り",
@@ -6200,7 +6555,8 @@
         "ja": "彼は周りを見渡した。",
         "en": "He looked around."
       }
-    ]
+    ],
+    "id": 356
   },
   {
     "word": "拾う",
@@ -6219,7 +6575,8 @@
         "ja": "タクシーを拾うのに苦労した。",
         "en": "I had trouble getting a taxi."
       }
-    ]
+    ],
+    "id": 357
   },
   {
     "word": "終わり",
@@ -6237,7 +6594,8 @@
         "ja": "遊びは終わりだ。",
         "en": "Fun and games are over."
       }
-    ]
+    ],
+    "id": 358
   },
   {
     "word": "習慣",
@@ -6256,7 +6614,8 @@
         "ja": "習慣になりました。",
         "en": "It has become habit."
       }
-    ]
+    ],
+    "id": 359
   },
   {
     "word": "舟",
@@ -6274,7 +6633,8 @@
         "ja": "小舟は荒波で激しく揺れた。",
         "en": "The little boat bobbed on the rough sea."
       }
-    ]
+    ],
+    "id": 360
   },
   {
     "word": "集める",
@@ -6292,7 +6652,8 @@
         "ja": "彼は古銭を集めるのが好きだ。",
         "en": "He likes collecting old coins."
       }
-    ]
+    ],
+    "id": 361
   },
   {
     "word": "集る",
@@ -6300,7 +6661,8 @@
     "meanings": [
       "to gather"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 362
   },
   {
     "word": "住所",
@@ -6319,7 +6681,8 @@
         "ja": "住所はどこなの？",
         "en": "What's your address?"
       }
-    ]
+    ],
+    "id": 363
   },
   {
     "word": "十分",
@@ -6337,7 +6700,8 @@
         "ja": "それで十分？",
         "en": "Is it enough?"
       }
-    ]
+    ],
+    "id": 364
   },
   {
     "word": "柔らかい",
@@ -6355,7 +6719,8 @@
         "ja": "柔らかい便が出ます。",
         "en": "I have soft stools."
       }
-    ]
+    ],
+    "id": 365
   },
   {
     "word": "柔道",
@@ -6373,7 +6738,8 @@
         "ja": "私に柔道を教えてください。",
         "en": "Teach judo to me."
       }
-    ]
+    ],
+    "id": 366
   },
   {
     "word": "出席",
@@ -6391,7 +6757,8 @@
         "ja": "出席したい。",
         "en": "I want to attend."
       }
-    ]
+    ],
+    "id": 367
   },
   {
     "word": "出発",
@@ -6409,7 +6776,8 @@
         "ja": "出発する時間だ。",
         "en": "It is really time for us to go."
       }
-    ]
+    ],
+    "id": 368
   },
   {
     "word": "準備",
@@ -6427,7 +6795,8 @@
         "ja": "すべて準備完了。",
         "en": "All systems are go."
       }
-    ]
+    ],
+    "id": 369
   },
   {
     "word": "女性",
@@ -6445,7 +6814,8 @@
         "ja": "私は女性です。",
         "en": "I am a woman."
       }
-    ]
+    ],
+    "id": 370
   },
   {
     "word": "勝つ",
@@ -6463,7 +6833,8 @@
         "ja": "真実が勝つ。",
         "en": "Truth prevails."
       }
-    ]
+    ],
+    "id": 371
   },
   {
     "word": "召し上がる",
@@ -6481,7 +6852,8 @@
         "ja": "母は無邪気にも「もっとビールを召し上がるの」と尋ねた。",
         "en": "Mom was innocent enough to ask him: \"Would you like any more beer?\""
       }
-    ]
+    ],
+    "id": 372
   },
   {
     "word": "将来",
@@ -6500,7 +6872,8 @@
         "ja": "将来が心配で。",
         "en": "I worry about my future."
       }
-    ]
+    ],
+    "id": 373
   },
   {
     "word": "小学校",
@@ -6518,7 +6891,8 @@
         "ja": "弟は小学校へ通っています。",
         "en": "My little brother goes to an elementary school."
       }
-    ]
+    ],
+    "id": 374
   },
   {
     "word": "小説",
@@ -6536,7 +6910,8 @@
         "ja": "この小説は難解だ。",
         "en": "This novel is difficult to understand."
       }
-    ]
+    ],
+    "id": 375
   },
   {
     "word": "小鳥",
@@ -6554,7 +6929,8 @@
         "ja": "猫は小鳥に忍び寄った。",
         "en": "The cat crept toward the bird."
       }
-    ]
+    ],
+    "id": 376
   },
   {
     "word": "承知",
@@ -6572,7 +6948,8 @@
         "ja": "百も承知です。",
         "en": "You're telling me."
       }
-    ]
+    ],
+    "id": 377
   },
   {
     "word": "招待",
@@ -6590,7 +6967,8 @@
         "ja": "彼を招待したの？",
         "en": "Did you invite him?"
       }
-    ]
+    ],
+    "id": 378
   },
   {
     "word": "消しゴム",
@@ -6608,7 +6986,8 @@
         "ja": "消しゴム借りていい？",
         "en": "May I borrow your eraser?"
       }
-    ]
+    ],
+    "id": 379
   },
   {
     "word": "焼く",
@@ -6627,7 +7006,8 @@
         "ja": "私の母は毎朝パンを焼く。",
         "en": "My mother bakes bread every morning."
       }
-    ]
+    ],
+    "id": 380
   },
   {
     "word": "焼ける",
@@ -6646,7 +7026,8 @@
         "ja": "目が焼けるように痛い。",
         "en": "My eyes are burning."
       }
-    ]
+    ],
+    "id": 381
   },
   {
     "word": "笑う",
@@ -6665,7 +7046,8 @@
         "ja": "どうして笑うの？",
         "en": "What makes you laugh?"
       }
-    ]
+    ],
+    "id": 382
   },
   {
     "word": "紹介",
@@ -6683,7 +7065,8 @@
         "ja": "兄を紹介します。",
         "en": "I'll introduce you to my brother."
       }
-    ]
+    ],
+    "id": 383
   },
   {
     "word": "上る",
@@ -6701,7 +7084,8 @@
         "ja": "口あれば京へ上る。",
         "en": "If you are up for it, let's go!"
       }
-    ]
+    ],
+    "id": 384
   },
   {
     "word": "乗り換える",
@@ -6719,7 +7103,8 @@
         "ja": "東京駅で乗り換えるんだよ。",
         "en": "Change trains at Tokyo Station."
       }
-    ]
+    ],
+    "id": 385
   },
   {
     "word": "乗り物",
@@ -6737,7 +7122,8 @@
         "ja": "乗り物酔いの薬をください。",
         "en": "Please give me some airsickness medicine."
       }
-    ]
+    ],
+    "id": 386
   },
   {
     "word": "場合",
@@ -6755,7 +7141,8 @@
         "ja": "この場合は君が悪い。",
         "en": "You're wrong in this case."
       }
-    ]
+    ],
+    "id": 387
   },
   {
     "word": "場所",
@@ -6773,7 +7160,8 @@
         "ja": "場所教えて。",
         "en": "Tell me where it is."
       }
-    ]
+    ],
+    "id": 388
   },
   {
     "word": "畳",
@@ -6791,7 +7179,8 @@
         "ja": "トムは傘を畳んだ。",
         "en": "Tom folded up his umbrella."
       }
-    ]
+    ],
+    "id": 389
   },
   {
     "word": "飾る",
@@ -6809,7 +7198,8 @@
         "ja": "アメリカ人は一般に着飾ることを好まない。",
         "en": "Americans, in general, don't like to dress up."
       }
-    ]
+    ],
+    "id": 390
   },
   {
     "word": "植える",
@@ -6828,7 +7218,8 @@
         "ja": "母は庭に花を植えるのに忙しい。",
         "en": "My mother is busy planting flowers in the garden."
       }
-    ]
+    ],
+    "id": 391
   },
   {
     "word": "触る",
@@ -6846,7 +7237,8 @@
         "ja": "これに触るな。",
         "en": "Don't touch this."
       }
-    ]
+    ],
+    "id": 392
   },
   {
     "word": "食事",
@@ -6864,7 +7256,8 @@
         "ja": "彼は食事中だ。",
         "en": "He is eating."
       }
-    ]
+    ],
+    "id": 393
   },
   {
     "word": "食料品",
@@ -6882,7 +7275,8 @@
         "ja": "食料品商をやっている。",
         "en": "I am in the grocery line."
       }
-    ]
+    ],
+    "id": 394
   },
   {
     "word": "寝坊",
@@ -6900,7 +7294,8 @@
         "ja": "彼女は朝寝坊だ。",
         "en": "She is a late riser."
       }
-    ]
+    ],
+    "id": 395
   },
   {
     "word": "心",
@@ -6919,7 +7314,8 @@
         "ja": "心配するな。",
         "en": "Don't worry about it!"
       }
-    ]
+    ],
+    "id": 396
   },
   {
     "word": "心配",
@@ -6937,7 +7333,8 @@
         "ja": "心配ないよ。",
         "en": "No need to worry."
       }
-    ]
+    ],
+    "id": 397
   },
   {
     "word": "新聞社",
@@ -6955,7 +7352,8 @@
         "ja": "私はこの新聞社に勤めて４年になります。",
         "en": "I have been working for this newspaper for 4 years."
       }
-    ]
+    ],
+    "id": 398
   },
   {
     "word": "森",
@@ -6973,7 +7371,8 @@
         "ja": "月には森も無い。",
         "en": "Nor are there any woods on the moon."
       }
-    ]
+    ],
+    "id": 399
   },
   {
     "word": "深い",
@@ -6991,7 +7390,8 @@
         "ja": "深い闇だった。",
         "en": "It was a deep darkness."
       }
-    ]
+    ],
+    "id": 400
   },
   {
     "word": "申し上げる",
@@ -7010,7 +7410,8 @@
         "ja": "私に関する限り申し上げることはありません。",
         "en": "As far as I am concerned, I have nothing to say."
       }
-    ]
+    ],
+    "id": 401
   },
   {
     "word": "申す",
@@ -7019,7 +7420,8 @@
       "(humble) to be called",
       "to say"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 402
   },
   {
     "word": "真中",
@@ -7037,7 +7439,8 @@
         "ja": "交差点の真中でガス欠になった。",
         "en": "We ran out of gas in the middle of the intersection."
       }
-    ]
+    ],
+    "id": 403
   },
   {
     "word": "神社",
@@ -7055,7 +7458,8 @@
         "ja": "京都には多くの神社がある。",
         "en": "There are many shrines in Kyoto."
       }
-    ]
+    ],
+    "id": 404
   },
   {
     "word": "親",
@@ -7073,7 +7477,8 @@
         "ja": "彼女は親切だ。",
         "en": "She is kind."
       }
-    ]
+    ],
+    "id": 405
   },
   {
     "word": "親切",
@@ -7091,7 +7496,8 @@
         "ja": "トムは親切だ。",
         "en": "Tom is kind."
       }
-    ]
+    ],
+    "id": 406
   },
   {
     "word": "進む",
@@ -7109,7 +7515,8 @@
         "ja": "光は音よりも速く進む。",
         "en": "Light travels faster than sound."
       }
-    ]
+    ],
+    "id": 407
   },
   {
     "word": "人形",
@@ -7128,7 +7535,8 @@
         "ja": "日本の人形です。",
         "en": "This is a Japanese doll."
       }
-    ]
+    ],
+    "id": 408
   },
   {
     "word": "人口",
@@ -7146,7 +7554,8 @@
         "ja": "インドは人口が多い。",
         "en": "India is populous."
       }
-    ]
+    ],
+    "id": 409
   },
   {
     "word": "尋ねる",
@@ -7164,7 +7573,8 @@
         "ja": "彼女に尋ねる勇気がありますか。",
         "en": "Dare you ask her?"
       }
-    ]
+    ],
+    "id": 410
   },
   {
     "word": "水泳",
@@ -7182,7 +7592,8 @@
         "ja": "彼は水泳の達人だ。",
         "en": "He is adept in swimming."
       }
-    ]
+    ],
+    "id": 411
   },
   {
     "word": "水道",
@@ -7200,7 +7611,8 @@
         "ja": "水道の水は危険だ。",
         "en": "The water of the water supply is dangerous."
       }
-    ]
+    ],
+    "id": 412
   },
   {
     "word": "数学",
@@ -7219,7 +7631,8 @@
         "ja": "数学が得意です。",
         "en": "I am good at math."
       }
-    ]
+    ],
+    "id": 413
   },
   {
     "word": "世界",
@@ -7237,7 +7650,8 @@
         "ja": "新世界だからな。",
         "en": "It's a whole new ball of wax."
       }
-    ]
+    ],
+    "id": 414
   },
   {
     "word": "世話",
@@ -7255,7 +7669,8 @@
         "ja": "いらぬお世話だ。",
         "en": "It's none of your business."
       }
-    ]
+    ],
+    "id": 415
   },
   {
     "word": "凄い",
@@ -7273,7 +7688,8 @@
         "ja": "凄い経験でした。",
         "en": "It was a terrific experience."
       }
-    ]
+    ],
+    "id": 416
   },
   {
     "word": "政治",
@@ -7292,7 +7708,8 @@
         "ja": "トムは政治家です。",
         "en": "Tom is a politician."
       }
-    ]
+    ],
+    "id": 417
   },
   {
     "word": "星",
@@ -7310,7 +7727,8 @@
         "ja": "図星ですか？",
         "en": "Is that it?"
       }
-    ]
+    ],
+    "id": 418
   },
   {
     "word": "正しい",
@@ -7328,7 +7746,8 @@
         "ja": "私、正しい？",
         "en": "Am I right?"
       }
-    ]
+    ],
+    "id": 419
   },
   {
     "word": "生きる",
@@ -7346,7 +7765,8 @@
         "ja": "生きる意味を教えてくれ。",
         "en": "Tell me the meaning of life."
       }
-    ]
+    ],
+    "id": 420
   },
   {
     "word": "生活",
@@ -7364,7 +7784,8 @@
         "ja": "多忙な生活を送る。",
         "en": "I lead a busy life."
       }
-    ]
+    ],
+    "id": 421
   },
   {
     "word": "生産",
@@ -7382,7 +7803,8 @@
         "ja": "米の生産高は減ってきた。",
         "en": "Production of rice has decreased."
       }
-    ]
+    ],
+    "id": 422
   },
   {
     "word": "盛ん",
@@ -7401,7 +7823,8 @@
         "ja": "彼はまだ元気盛んだ。",
         "en": "He is still full of energy."
       }
-    ]
+    ],
+    "id": 423
   },
   {
     "word": "西洋",
@@ -7419,7 +7842,8 @@
         "ja": "彼らは大西洋を横断した。",
         "en": "They crossed the Atlantic Ocean."
       }
-    ]
+    ],
+    "id": 424
   },
   {
     "word": "席",
@@ -7437,7 +7861,8 @@
         "ja": "出席したい。",
         "en": "I want to attend."
       }
-    ]
+    ],
+    "id": 425
   },
   {
     "word": "昔",
@@ -7456,7 +7881,8 @@
         "ja": "昔はよかった。",
         "en": "I've seen better days."
       }
-    ]
+    ],
+    "id": 426
   },
   {
     "word": "石",
@@ -7474,7 +7900,8 @@
         "ja": "転石苔むさず。",
         "en": "A rolling stone gathers no moss."
       }
-    ]
+    ],
+    "id": 427
   },
   {
     "word": "赤ん坊",
@@ -7492,7 +7919,8 @@
         "ja": "赤ん坊は寝入った。",
         "en": "The baby has fallen asleep."
       }
-    ]
+    ],
+    "id": 428
   },
   {
     "word": "折る",
@@ -7510,7 +7938,8 @@
         "ja": "無駄骨を折るだけだ。",
         "en": "It is like looking for a needle in a haystack."
       }
-    ]
+    ],
+    "id": 429
   },
   {
     "word": "折れる",
@@ -7528,7 +7957,8 @@
         "ja": "英語を学ぶのは骨が折れる。",
         "en": "Learning English is hard work."
       }
-    ]
+    ],
+    "id": 430
   },
   {
     "word": "説明",
@@ -7546,7 +7976,8 @@
         "ja": "説明してみて。",
         "en": "Try to explain."
       }
-    ]
+    ],
+    "id": 431
   },
   {
     "word": "先輩",
@@ -7564,7 +7995,8 @@
         "ja": "彼は仕事の上では私の先輩だ。",
         "en": "He has more experience on the job than I."
       }
-    ]
+    ],
+    "id": 432
   },
   {
     "word": "戦争",
@@ -7582,7 +8014,8 @@
         "ja": "戦争はよくない。",
         "en": "War isn't good."
       }
-    ]
+    ],
+    "id": 433
   },
   {
     "word": "浅い",
@@ -7601,7 +8034,8 @@
         "ja": "この湖は浅いのよ。",
         "en": "This lake is shallow."
       }
-    ]
+    ],
+    "id": 434
   },
   {
     "word": "線",
@@ -7619,7 +8053,8 @@
         "ja": "下線部を訳せ。",
         "en": "Translate the underlined part."
       }
-    ]
+    ],
+    "id": 435
   },
   {
     "word": "選ぶ",
@@ -7637,7 +8072,8 @@
         "ja": "君は選ぶ必要がある。",
         "en": "You have to choose."
       }
-    ]
+    ],
+    "id": 436
   },
   {
     "word": "祖父",
@@ -7655,7 +8091,8 @@
         "ja": "私の祖父です。",
         "en": "This is my grandfather."
       }
-    ]
+    ],
+    "id": 437
   },
   {
     "word": "祖母",
@@ -7673,7 +8110,8 @@
         "ja": "私は祖母に養育された。",
         "en": "I was brought up by my grandmother."
       }
-    ]
+    ],
+    "id": 438
   },
   {
     "word": "痩せる",
@@ -7691,7 +8129,8 @@
         "ja": "食べすぎさえしなければ、必ず痩せると思います。",
         "en": "I think that as long as I don't overeat, I will certainly lose weight."
       }
-    ]
+    ],
+    "id": 439
   },
   {
     "word": "相談",
@@ -7709,7 +8148,8 @@
         "ja": "ものは相談だけど。",
         "en": "I have something to ask of you."
       }
-    ]
+    ],
+    "id": 440
   },
   {
     "word": "草",
@@ -7727,7 +8167,8 @@
         "ja": "草履、忘れた。",
         "en": "I forgot my sandals."
       }
-    ]
+    ],
+    "id": 441
   },
   {
     "word": "送る",
@@ -7745,7 +8186,8 @@
         "ja": "家まで送るよ。",
         "en": "I will take you home."
       }
-    ]
+    ],
+    "id": 442
   },
   {
     "word": "騒ぐ",
@@ -7764,7 +8206,8 @@
         "ja": "声を立てて騒ぐな。",
         "en": "Don't make a scene."
       }
-    ]
+    ],
+    "id": 443
   },
   {
     "word": "増える",
@@ -7782,7 +8225,8 @@
         "ja": "このために費用が増える。",
         "en": "This adds to the expense."
       }
-    ]
+    ],
+    "id": 444
   },
   {
     "word": "贈り物",
@@ -7800,7 +8244,8 @@
         "ja": "贈り物をありがとう。",
         "en": "Thank you for the present."
       }
-    ]
+    ],
+    "id": 445
   },
   {
     "word": "息子",
@@ -7818,7 +8263,8 @@
         "ja": "息子は十歳です。",
         "en": "My son is ten years old."
       }
-    ]
+    ],
+    "id": 446
   },
   {
     "word": "足す",
@@ -7836,7 +8282,8 @@
         "ja": "三に二を足すと五になる。",
         "en": "Add two to three, and you get five."
       }
-    ]
+    ],
+    "id": 447
   },
   {
     "word": "足りる",
@@ -7854,7 +8301,8 @@
         "ja": "千円で足りる？",
         "en": "Is a thousand yen enough?"
       }
-    ]
+    ],
+    "id": 448
   },
   {
     "word": "続く",
@@ -7872,7 +8320,8 @@
         "ja": "ホテルに続く道は狭い。",
         "en": "The road which leads to the hotel is narrow."
       }
-    ]
+    ],
+    "id": 449
   },
   {
     "word": "続ける",
@@ -7890,7 +8339,8 @@
         "ja": "彼は手紙を書き続ける。",
         "en": "He has been writing a letter."
       }
-    ]
+    ],
+    "id": 450
   },
   {
     "word": "卒業",
@@ -7908,7 +8358,8 @@
         "ja": "トムは卒業した。",
         "en": "Tom graduated."
       }
-    ]
+    ],
+    "id": 451
   },
   {
     "word": "太る",
@@ -7926,7 +8377,8 @@
         "ja": "そんなに食べると太るよ。",
         "en": "You'll fatten up if you eat that much."
       }
-    ]
+    ],
+    "id": 452
   },
   {
     "word": "打つ",
@@ -7944,7 +8396,8 @@
         "ja": "牡丹餅で腰打つ。",
         "en": "His bread is buttered on both sides."
       }
-    ]
+    ],
+    "id": 453
   },
   {
     "word": "退院",
@@ -7962,7 +8415,8 @@
         "ja": "トムは３日前に退院したよ。",
         "en": "Tom got out of the hospital three days ago."
       }
-    ]
+    ],
+    "id": 454
   },
   {
     "word": "代わり",
@@ -7981,7 +8435,8 @@
         "ja": "水のお代わりを下さい。",
         "en": "I would like some more water."
       }
-    ]
+    ],
+    "id": 455
   },
   {
     "word": "台風",
@@ -7999,7 +8454,8 @@
         "ja": "台風が来てます。",
         "en": "A typhoon's coming."
       }
-    ]
+    ],
+    "id": 456
   },
   {
     "word": "大学生",
@@ -8017,7 +8473,8 @@
         "ja": "大学生ですか。",
         "en": "Are you a college student?"
       }
-    ]
+    ],
+    "id": 457
   },
   {
     "word": "大事",
@@ -8037,7 +8494,8 @@
         "ja": "どうぞお大事に。",
         "en": "Please take care of yourself."
       }
-    ]
+    ],
+    "id": 458
   },
   {
     "word": "大体",
@@ -8055,7 +8513,8 @@
         "ja": "大体終わった？",
         "en": "Are you about done?"
       }
-    ]
+    ],
+    "id": 459
   },
   {
     "word": "大分",
@@ -8073,7 +8532,8 @@
         "ja": "彼女は大分に行く予定です。",
         "en": "She's going to Ooita."
       }
-    ]
+    ],
+    "id": 460
   },
   {
     "word": "棚",
@@ -8091,7 +8551,8 @@
         "ja": "私は戸棚を覗いた。",
         "en": "I looked in the cupboard."
       }
-    ]
+    ],
+    "id": 461
   },
   {
     "word": "探す",
@@ -8109,7 +8570,8 @@
         "ja": "探す人が、見つけるのだ。",
         "en": "Who searches, finds."
       }
-    ]
+    ],
+    "id": 462
   },
   {
     "word": "暖房",
@@ -8127,7 +8589,8 @@
         "ja": "暖房が壊れています。",
         "en": "The heater is broken."
       }
-    ]
+    ],
+    "id": 463
   },
   {
     "word": "男性",
@@ -8145,7 +8608,8 @@
         "ja": "３人の男性がいた。",
         "en": "There were three men."
       }
-    ]
+    ],
+    "id": 464
   },
   {
     "word": "知らせる",
@@ -8163,7 +8627,8 @@
         "ja": "彼らに知らせる。",
         "en": "I'll notify them."
       }
-    ]
+    ],
+    "id": 465
   },
   {
     "word": "地震",
@@ -8181,7 +8646,8 @@
         "ja": "私は地震が怖い。",
         "en": "I'm afraid of earthquakes."
       }
-    ]
+    ],
+    "id": 466
   },
   {
     "word": "地理",
@@ -8199,7 +8665,8 @@
         "ja": "トムは地理の先生です。",
         "en": "Tom is a geography teacher."
       }
-    ]
+    ],
+    "id": 467
   },
   {
     "word": "恥ずかしい",
@@ -8217,7 +8684,8 @@
         "ja": "恥ずかしいです。",
         "en": "I am embarrassed."
       }
-    ]
+    ],
+    "id": 468
   },
   {
     "word": "致す",
@@ -8235,7 +8703,8 @@
         "ja": "その話は証拠と一致する。",
         "en": "The story is consistent with the evidence."
       }
-    ]
+    ],
+    "id": 469
   },
   {
     "word": "遅れる",
@@ -8253,7 +8722,8 @@
         "ja": "たぶん遅れる。",
         "en": "I may be late."
       }
-    ]
+    ],
+    "id": 470
   },
   {
     "word": "着物",
@@ -8271,7 +8741,8 @@
         "ja": "着物姿、素敵ね。",
         "en": "You look lovely in a kimono."
       }
-    ]
+    ],
+    "id": 471
   },
   {
     "word": "中々",
@@ -8279,7 +8750,8 @@
     "meanings": [
       "considerably"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 472
   },
   {
     "word": "中学校",
@@ -8298,7 +8770,8 @@
         "ja": "中学校は家から遠かった？",
         "en": "Was your junior high school far from your home?"
       }
-    ]
+    ],
+    "id": 473
   },
   {
     "word": "昼間",
@@ -8317,7 +8790,8 @@
         "ja": "昼間は働いてます。",
         "en": "I work during the day."
       }
-    ]
+    ],
+    "id": 474
   },
   {
     "word": "昼休み",
@@ -8335,7 +8809,8 @@
         "ja": "お昼休みは、１時間です。",
         "en": "Lunch break is an hour long."
       }
-    ]
+    ],
+    "id": 475
   },
   {
     "word": "注意",
@@ -8353,7 +8828,8 @@
         "ja": "スリに注意。",
         "en": "Beware of pickpockets."
       }
-    ]
+    ],
+    "id": 476
   },
   {
     "word": "注射",
@@ -8371,7 +8847,8 @@
         "ja": "注射の時間ですよ。",
         "en": "It's time for your shot."
       }
-    ]
+    ],
+    "id": 477
   },
   {
     "word": "虫",
@@ -8389,7 +8866,8 @@
         "ja": "僕は弱虫さ。",
         "en": "I'm a weakling."
       }
-    ]
+    ],
+    "id": 478
   },
   {
     "word": "駐車場",
@@ -8407,7 +8885,8 @@
         "ja": "駐車場は満車です。",
         "en": "There are no parking spaces left."
       }
-    ]
+    ],
+    "id": 479
   },
   {
     "word": "丁寧",
@@ -8425,7 +8904,8 @@
         "ja": "丁寧におじぎをしました。",
         "en": "I bowed politely."
       }
-    ]
+    ],
+    "id": 480
   },
   {
     "word": "調べる",
@@ -8443,7 +8923,8 @@
         "ja": "この単語は辞書で調べるよ。",
         "en": "I'll look up this word in the dictionary."
       }
-    ]
+    ],
+    "id": 481
   },
   {
     "word": "直す",
@@ -8462,7 +8943,8 @@
         "ja": "後で掛け直す。",
         "en": "I'm gonna have to call you back."
       }
-    ]
+    ],
+    "id": 482
   },
   {
     "word": "直る",
@@ -8481,7 +8963,8 @@
         "ja": "離婚から立ち直るには時間がかかる。",
         "en": "It takes time to heal from a divorce."
       }
-    ]
+    ],
+    "id": 483
   },
   {
     "word": "珍しい",
@@ -8499,7 +8982,8 @@
         "ja": "彼が怒るのは珍しい。",
         "en": "It is rare for him to get angry."
       }
-    ]
+    ],
+    "id": 484
   },
   {
     "word": "通う",
@@ -8517,7 +9001,8 @@
         "ja": "小学生は６年間学校に通う。",
         "en": "Elementary school children go to school for a term of six years."
       }
-    ]
+    ],
+    "id": 485
   },
   {
     "word": "通る",
@@ -8535,7 +9020,8 @@
         "ja": "彼の声はよく通る。",
         "en": "His voice carries very well."
       }
-    ]
+    ],
+    "id": 486
   },
   {
     "word": "漬ける",
@@ -8550,7 +9036,8 @@
         "ja": "靴下の臭いが気になる時は、クエン酸水に漬けるといいそうよ。",
         "en": "If you're worried about your socks smelling, dipping them in citric acid solution might do the trick."
       }
-    ]
+    ],
+    "id": 487
   },
   {
     "word": "釣る",
@@ -8564,7 +9051,8 @@
         "ja": "海老で鯛を釣る。",
         "en": "Throw a sprat to catch a whale."
       }
-    ]
+    ],
+    "id": 488
   },
   {
     "word": "泥棒",
@@ -8582,7 +9070,8 @@
         "ja": "泥棒が逃げた。",
         "en": "The thief ran away."
       }
-    ]
+    ],
+    "id": 489
   },
   {
     "word": "適当",
@@ -8600,7 +9089,8 @@
         "ja": "それはとても不適当だ。",
         "en": "That's so inappropriate."
       }
-    ]
+    ],
+    "id": 490
   },
   {
     "word": "天気予報",
@@ -8618,7 +9108,8 @@
         "ja": "天気予報はどうですか？",
         "en": "What is the weather forecast?"
       }
-    ]
+    ],
+    "id": 491
   },
   {
     "word": "展覧会",
@@ -8636,7 +9127,8 @@
         "ja": "美術展覧会に行きましたか。",
         "en": "Did you go to the art exhibition?"
       }
-    ]
+    ],
+    "id": 492
   },
   {
     "word": "店員",
@@ -8654,7 +9146,8 @@
         "ja": "強盗は店員に銃を向けた。",
         "en": "The robber aimed his gun at the clerk."
       }
-    ]
+    ],
+    "id": 493
   },
   {
     "word": "点",
@@ -8673,7 +9166,8 @@
         "ja": "灯りが点いた。",
         "en": "The light went on."
       }
-    ]
+    ],
+    "id": 494
   },
   {
     "word": "伝える",
@@ -8691,7 +9185,8 @@
         "ja": "針金は電気を伝える。",
         "en": "Wires transmit electricity."
       }
-    ]
+    ],
+    "id": 495
   },
   {
     "word": "田舎",
@@ -8709,7 +9204,8 @@
         "ja": "田舎が好きかね。",
         "en": "Do you like the country?"
       }
-    ]
+    ],
+    "id": 496
   },
   {
     "word": "電灯",
@@ -8727,7 +9223,8 @@
         "ja": "彼は電灯を消し忘れた。",
         "en": "He forgot to turn off the light."
       }
-    ]
+    ],
+    "id": 497
   },
   {
     "word": "電報",
@@ -8745,7 +9242,8 @@
         "ja": "電報でご返事下さい。",
         "en": "Please answer me by telegram."
       }
-    ]
+    ],
+    "id": 498
   },
   {
     "word": "塗る",
@@ -8764,7 +9262,8 @@
         "ja": "ペンキを塗るからいいわ。",
         "en": "We'll paint it."
       }
-    ]
+    ],
+    "id": 499
   },
   {
     "word": "途中",
@@ -8782,7 +9281,8 @@
         "ja": "駅に行く途中なの。",
         "en": "I'm on my way to the station."
       }
-    ]
+    ],
+    "id": 500
   },
   {
     "word": "都",
@@ -8800,7 +9300,8 @@
         "ja": "まず京都にいく。",
         "en": "First we'll hit Kyoto."
       }
-    ]
+    ],
+    "id": 501
   },
   {
     "word": "都合",
@@ -8819,7 +9320,8 @@
         "ja": "どこが都合がいい？",
         "en": "Where's convenient for you?"
       }
-    ]
+    ],
+    "id": 502
   },
   {
     "word": "怒る",
@@ -8838,7 +9340,8 @@
         "ja": "怒るのは損だ。",
         "en": "It doesn't pay to lose your temper."
       }
-    ]
+    ],
+    "id": 503
   },
   {
     "word": "倒れる",
@@ -8856,7 +9359,8 @@
         "ja": "ケリーはぶっ倒れるまで働いた。",
         "en": "Kelly worked until he dropped."
       }
-    ]
+    ],
+    "id": 504
   },
   {
     "word": "島",
@@ -8874,7 +9378,8 @@
         "ja": "島が見えてきた。",
         "en": "An island came in sight."
       }
-    ]
+    ],
+    "id": 505
   },
   {
     "word": "投げる",
@@ -8892,7 +9397,8 @@
         "ja": "猫に石を投げるな。",
         "en": "Don't throw a stone at a cat."
       }
-    ]
+    ],
+    "id": 506
   },
   {
     "word": "盗む",
@@ -8910,7 +9416,8 @@
         "ja": "卵を盗む奴は牛も盗む。",
         "en": "He that will steal an egg will steal an ox."
       }
-    ]
+    ],
+    "id": 507
   },
   {
     "word": "湯",
@@ -8928,7 +9435,8 @@
         "ja": "お湯が出ません。",
         "en": "The hot water isn't running."
       }
-    ]
+    ],
+    "id": 508
   },
   {
     "word": "答",
@@ -8946,7 +9454,8 @@
         "ja": "即答でした。",
         "en": "He responded immediately."
       }
-    ]
+    ],
+    "id": 509
   },
   {
     "word": "踏む",
@@ -8964,7 +9473,8 @@
         "ja": "私が足を踏むと犬は鳴いた。",
         "en": "The dog gave a yelp when I trod on its paw."
       }
-    ]
+    ],
+    "id": 510
   },
   {
     "word": "逃げる",
@@ -8982,7 +9492,8 @@
         "ja": "逃げるすきはなかった。",
         "en": "I had no chance to escape."
       }
-    ]
+    ],
+    "id": 511
   },
   {
     "word": "動く",
@@ -9000,7 +9511,8 @@
         "ja": "動くな撃つぞ。",
         "en": "Don't move, or I'll shoot you."
       }
-    ]
+    ],
+    "id": 512
   },
   {
     "word": "動物園",
@@ -9018,7 +9530,8 @@
         "ja": "昨日動物園に行った。",
         "en": "I went to the zoo yesterday."
       }
-    ]
+    ],
+    "id": 513
   },
   {
     "word": "道具",
@@ -9037,7 +9550,8 @@
         "ja": "道具を乱暴に扱うな。",
         "en": "Don't handle the tools roughly."
       }
-    ]
+    ],
+    "id": 514
   },
   {
     "word": "特に",
@@ -9056,7 +9570,8 @@
         "ja": "今朝は特に寒い。",
         "en": "It is especially cold this morning."
       }
-    ]
+    ],
+    "id": 515
   },
   {
     "word": "特急",
@@ -9074,7 +9589,8 @@
         "ja": "最近、特急に乗りましたか。",
         "en": "Have you ridden on an express train lately?"
       }
-    ]
+    ],
+    "id": 516
   },
   {
     "word": "特別",
@@ -9092,7 +9608,8 @@
         "ja": "特別いい気分だ。",
         "en": "I feel just fine."
       }
-    ]
+    ],
+    "id": 517
   },
   {
     "word": "届ける",
@@ -9110,7 +9627,8 @@
         "ja": "多くの方々に届けることができた。",
         "en": "I was able to reach a lot of people."
       }
-    ]
+    ],
+    "id": 518
   },
   {
     "word": "二階建て",
@@ -9118,7 +9636,8 @@
     "meanings": [
       "two storied"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 519
   },
   {
     "word": "日",
@@ -9137,7 +9656,8 @@
         "ja": "土曜日だよ。",
         "en": "It is Saturday."
       }
-    ]
+    ],
+    "id": 520
   },
   {
     "word": "日記",
@@ -9155,7 +9675,8 @@
         "ja": "俺の日記を読むな！",
         "en": "Don't read my diary!"
       }
-    ]
+    ],
+    "id": 521
   },
   {
     "word": "入院",
@@ -9173,7 +9694,8 @@
         "ja": "入院してました。",
         "en": "I was in hospital."
       }
-    ]
+    ],
+    "id": 522
   },
   {
     "word": "入学",
@@ -9191,7 +9713,8 @@
         "ja": "彼女は入学を申し込んだ。",
         "en": "She made out the application for admission."
       }
-    ]
+    ],
+    "id": 523
   },
   {
     "word": "熱",
@@ -9209,7 +9732,8 @@
         "ja": "熱はないよ。",
         "en": "You don't have a fever."
       }
-    ]
+    ],
+    "id": 524
   },
   {
     "word": "拝見",
@@ -9227,7 +9751,8 @@
         "ja": "切符を拝見いたします。",
         "en": "Ticket, please."
       }
-    ]
+    ],
+    "id": 525
   },
   {
     "word": "背中",
@@ -9245,7 +9770,8 @@
         "ja": "背中かいて。",
         "en": "Scratch my back."
       }
-    ]
+    ],
+    "id": 526
   },
   {
     "word": "倍",
@@ -9263,7 +9789,8 @@
         "ja": "彼は私の倍食べた。",
         "en": "He ate twice as much as I did."
       }
-    ]
+    ],
+    "id": 527
   },
   {
     "word": "売り場",
@@ -9281,7 +9808,8 @@
         "ja": "切符売り場はどこですか？",
         "en": "Where's the ticket counter?"
       }
-    ]
+    ],
+    "id": 528
   },
   {
     "word": "泊まる",
@@ -9299,7 +9827,8 @@
         "ja": "週末は実家に泊まる。",
         "en": "On weekends, I stay at my parents' house."
       }
-    ]
+    ],
+    "id": 529
   },
   {
     "word": "発音",
@@ -9317,7 +9846,8 @@
         "ja": "発音悪くてごめん。",
         "en": "I'm sorry my pronunciation isn't very good."
       }
-    ]
+    ],
+    "id": 530
   },
   {
     "word": "髪",
@@ -9335,7 +9865,8 @@
         "ja": "彼は金髪だ。",
         "en": "He has blond hair."
       }
-    ]
+    ],
+    "id": 531
   },
   {
     "word": "反対",
@@ -9353,7 +9884,8 @@
         "ja": "私は反対です。",
         "en": "I'm against it."
       }
-    ]
+    ],
+    "id": 532
   },
   {
     "word": "番組",
@@ -9371,7 +9903,8 @@
         "ja": "いい番組でした。",
         "en": "That was a good show."
       }
-    ]
+    ],
+    "id": 533
   },
   {
     "word": "彼",
@@ -9390,7 +9923,8 @@
         "ja": "彼を見張れ。",
         "en": "Keep watch on him."
       }
-    ]
+    ],
+    "id": 534
   },
   {
     "word": "彼ら",
@@ -9408,7 +9942,8 @@
         "ja": "彼らは勝った。",
         "en": "They won the day."
       }
-    ]
+    ],
+    "id": 535
   },
   {
     "word": "彼女",
@@ -9427,7 +9962,8 @@
         "ja": "彼女は元気？",
         "en": "Is she healthy?"
       }
-    ]
+    ],
+    "id": 536
   },
   {
     "word": "悲しい",
@@ -9445,7 +9981,8 @@
         "ja": "ああ悲しい。",
         "en": "Ah, me!"
       }
-    ]
+    ],
+    "id": 537
   },
   {
     "word": "比べる",
@@ -9463,7 +10000,8 @@
         "ja": "太陽に比べると地球は小さい。",
         "en": "The earth is small compared with the sun."
       }
-    ]
+    ],
+    "id": 538
   },
   {
     "word": "非常に",
@@ -9481,7 +10019,8 @@
         "ja": "今日は非常に暑い。",
         "en": "Today is extremely hot."
       }
-    ]
+    ],
+    "id": 539
   },
   {
     "word": "飛行場",
@@ -9499,7 +10038,8 @@
         "ja": "飛行機はすでに飛行場を立っていた。",
         "en": "The plane had already left the airport."
       }
-    ]
+    ],
+    "id": 540
   },
   {
     "word": "美しい",
@@ -9517,7 +10057,8 @@
         "ja": "人生は美しい。",
         "en": "Life is beautiful."
       }
-    ]
+    ],
+    "id": 541
   },
   {
     "word": "美術館",
@@ -9535,7 +10076,8 @@
         "ja": "今日は美術館に行くんだ。",
         "en": "I'll go to a museum today."
       }
-    ]
+    ],
+    "id": 542
   },
   {
     "word": "必ず",
@@ -9554,7 +10096,8 @@
         "ja": "人は必ず死ぬ。",
         "en": "Man is mortal."
       }
-    ]
+    ],
+    "id": 543
   },
   {
     "word": "必要",
@@ -9572,7 +10115,8 @@
         "ja": "紙が必要だ。",
         "en": "I need some paper."
       }
-    ]
+    ],
+    "id": 544
   },
   {
     "word": "表",
@@ -9590,7 +10134,8 @@
         "ja": "表に出ようか。",
         "en": "Shall we take this outside?"
       }
-    ]
+    ],
+    "id": 545
   },
   {
     "word": "品物",
@@ -9608,7 +10153,8 @@
         "ja": "その品物は本物だ。",
         "en": "The article is genuine."
       }
-    ]
+    ],
+    "id": 546
   },
   {
     "word": "不便",
@@ -9626,7 +10172,8 @@
         "ja": "ここは公共の乗り物が不便だ。",
         "en": "This place isn't convenient to public transportation."
       }
-    ]
+    ],
+    "id": 547
   },
   {
     "word": "付く",
@@ -9644,7 +10191,8 @@
         "ja": "このテープはよく付く。",
         "en": "This tape sticks well."
       }
-    ]
+    ],
+    "id": 548
   },
   {
     "word": "夫",
@@ -9662,7 +10210,8 @@
         "ja": "大丈夫だよ。",
         "en": "You'll be OK."
       }
-    ]
+    ],
+    "id": 549
   },
   {
     "word": "布団",
@@ -9681,7 +10230,8 @@
         "ja": "布団をはがされた。",
         "en": "My futon was peeled away."
       }
-    ]
+    ],
+    "id": 550
   },
   {
     "word": "怖い",
@@ -9699,7 +10249,8 @@
         "ja": "怖いですか。",
         "en": "Are you afraid?"
       }
-    ]
+    ],
+    "id": 551
   },
   {
     "word": "普通",
@@ -9718,7 +10269,8 @@
         "ja": "普通に呼吸して。",
         "en": "Breathe normally."
       }
-    ]
+    ],
+    "id": 552
   },
   {
     "word": "負ける",
@@ -9736,7 +10288,8 @@
         "ja": "弱者は負ける。",
         "en": "The weakest go to the wall."
       }
-    ]
+    ],
+    "id": 553
   },
   {
     "word": "部長",
@@ -9754,7 +10307,8 @@
         "ja": "トムは宴会部長だった。",
         "en": "Tom was the life of the party."
       }
-    ]
+    ],
+    "id": 554
   },
   {
     "word": "復習",
@@ -9772,7 +10326,8 @@
         "ja": "その課の復習をしましたか。",
         "en": "Have you gone over the lesson?"
       }
-    ]
+    ],
+    "id": 555
   },
   {
     "word": "複雑",
@@ -9791,7 +10346,8 @@
         "ja": "複雑すぎます！",
         "en": "That's too complicated!"
       }
-    ]
+    ],
+    "id": 556
   },
   {
     "word": "払う",
@@ -9809,7 +10365,8 @@
         "ja": "私が払う番？",
         "en": "Is it my turn to pay?"
       }
-    ]
+    ],
+    "id": 557
   },
   {
     "word": "沸かす",
@@ -9818,7 +10375,8 @@
       "to boil",
       "to heat"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 558
   },
   {
     "word": "沸く",
@@ -9838,7 +10396,8 @@
         "ja": "彼女はお茶を入れる前にお湯が沸くまで待った。",
         "en": "She waited until the water boiled before making the tea with it."
       }
-    ]
+    ],
+    "id": 559
   },
   {
     "word": "文化",
@@ -9856,7 +10415,8 @@
         "ja": "僕は文化祭で女装した。",
         "en": "I dressed up as a girl for the school festival."
       }
-    ]
+    ],
+    "id": 560
   },
   {
     "word": "文学",
@@ -9874,7 +10434,8 @@
         "ja": "文学の講義をする。",
         "en": "I will lecture on literature."
       }
-    ]
+    ],
+    "id": 561
   },
   {
     "word": "文法",
@@ -9892,7 +10453,8 @@
         "ja": "文法は非常に煩雑だ。",
         "en": "Grammar is very complicated."
       }
-    ]
+    ],
+    "id": 562
   },
   {
     "word": "聞こえる",
@@ -9910,7 +10472,8 @@
         "ja": "歌が聞こえる？",
         "en": "Can you hear the song?"
       }
-    ]
+    ],
+    "id": 563
   },
   {
     "word": "米",
@@ -9928,7 +10491,8 @@
         "ja": "お米はあるの？",
         "en": "Do you have rice?"
       }
-    ]
+    ],
+    "id": 564
   },
   {
     "word": "壁",
@@ -9946,7 +10510,8 @@
         "ja": "壁に登るな。",
         "en": "Don't climb on the wall."
       }
-    ]
+    ],
+    "id": 565
   },
   {
     "word": "別",
@@ -9964,7 +10529,8 @@
         "ja": "別のが欲しい。",
         "en": "I want another."
       }
-    ]
+    ],
+    "id": 566
   },
   {
     "word": "別れる",
@@ -9982,7 +10548,8 @@
         "ja": "別れる時がやって来た。",
         "en": "The time has come when we must part."
       }
-    ]
+    ],
+    "id": 567
   },
   {
     "word": "変",
@@ -10000,7 +10567,8 @@
         "ja": "大変疲れた。",
         "en": "I'm exhausted."
       }
-    ]
+    ],
+    "id": 568
   },
   {
     "word": "変える",
@@ -10018,7 +10586,8 @@
         "ja": "気持ちを変えるなよ。",
         "en": "Don't change your mind."
       }
-    ]
+    ],
+    "id": 569
   },
   {
     "word": "変わる",
@@ -10036,7 +10605,8 @@
         "ja": "天気は刻々と変わる。",
         "en": "The weather varies from hour to hour."
       }
-    ]
+    ],
+    "id": 570
   },
   {
     "word": "片付ける",
@@ -10054,7 +10624,8 @@
         "ja": "母は私にお皿を片付けるようにと言った。",
         "en": "Mother told me to put away the dishes."
       }
-    ]
+    ],
+    "id": 571
   },
   {
     "word": "返事",
@@ -10072,7 +10643,8 @@
         "ja": "返事もらった？",
         "en": "Have you had a reply?"
       }
-    ]
+    ],
+    "id": 572
   },
   {
     "word": "捕まえる",
@@ -10090,7 +10662,8 @@
         "ja": "ネコはネズミを捕まえる。",
         "en": "Cats catch mice."
       }
-    ]
+    ],
+    "id": 573
   },
   {
     "word": "暮れる",
@@ -10109,7 +10682,8 @@
         "ja": "もうすぐ日が暮れるよ。",
         "en": "The sun will set soon."
       }
-    ]
+    ],
+    "id": 574
   },
   {
     "word": "包む",
@@ -10127,7 +10701,8 @@
         "ja": "恋は多く人生の苦痛を包むオブラートなり。",
         "en": "Love is a pill made from a great many people's sufferings."
       }
-    ]
+    ],
+    "id": 575
   },
   {
     "word": "放送",
@@ -10145,7 +10720,8 @@
         "ja": "今放送中です。",
         "en": "They are on the air now."
       }
-    ]
+    ],
+    "id": 576
   },
   {
     "word": "法律",
@@ -10163,7 +10739,8 @@
         "ja": "法律は法律です。",
         "en": "The law is the law."
       }
-    ]
+    ],
+    "id": 577
   },
   {
     "word": "訪ねる",
@@ -10181,7 +10758,8 @@
         "ja": "私達は時たま彼女を訪ねる。",
         "en": "We call on her now and again."
       }
-    ]
+    ],
+    "id": 578
   },
   {
     "word": "亡くなる",
@@ -10199,7 +10777,8 @@
         "ja": "毎年交通事故で亡くなる老人が多い。",
         "en": "Lots of old people are killed in traffic accidents every year."
       }
-    ]
+    ],
+    "id": 579
   },
   {
     "word": "忘れ物",
@@ -10217,7 +10796,8 @@
         "ja": "忘れ物無し？",
         "en": "Have you forgotten anything?"
       }
-    ]
+    ],
+    "id": 580
   },
   {
     "word": "貿易",
@@ -10235,7 +10815,8 @@
         "ja": "彼は貿易で財産を築いた。",
         "en": "He made his fortune from commerce."
       }
-    ]
+    ],
+    "id": 581
   },
   {
     "word": "僕",
@@ -10253,7 +10834,8 @@
         "ja": "僕は猫背だ。",
         "en": "I am round shouldered."
       }
-    ]
+    ],
+    "id": 582
   },
   {
     "word": "翻訳",
@@ -10271,7 +10853,8 @@
         "ja": "私は翻訳家です。",
         "en": "I am a translator."
       }
-    ]
+    ],
+    "id": 583
   },
   {
     "word": "漫画",
@@ -10289,7 +10872,8 @@
         "ja": "私は漫画を読みます。",
         "en": "I read comic books."
       }
-    ]
+    ],
+    "id": 584
   },
   {
     "word": "味",
@@ -10307,7 +10891,8 @@
         "ja": "興味ないわ。",
         "en": "I'm not interested."
       }
-    ]
+    ],
+    "id": 585
   },
   {
     "word": "味噌",
@@ -10325,7 +10910,8 @@
         "ja": "ご飯と味噌汁は合う。",
         "en": "Rice is good with miso soup."
       }
-    ]
+    ],
+    "id": 586
   },
   {
     "word": "眠い",
@@ -10343,7 +10929,8 @@
         "ja": "まだ眠いの？",
         "en": "Are you still sleepy?"
       }
-    ]
+    ],
+    "id": 587
   },
   {
     "word": "眠る",
@@ -10361,7 +10948,8 @@
         "ja": "私は部屋で眠る。",
         "en": "I sleep in my room."
       }
-    ]
+    ],
+    "id": 588
   },
   {
     "word": "夢",
@@ -10379,7 +10967,8 @@
         "ja": "夢みたいだ。",
         "en": "It's like a dream come true."
       }
-    ]
+    ],
+    "id": 589
   },
   {
     "word": "無くなる",
@@ -10398,7 +10987,8 @@
         "ja": "金は持っていると無くなる。",
         "en": "Ready money will away."
       }
-    ]
+    ],
+    "id": 590
   },
   {
     "word": "無理",
@@ -10416,7 +11006,8 @@
         "ja": "絶対に無理！",
         "en": "When pigs fly!"
       }
-    ]
+    ],
+    "id": 591
   },
   {
     "word": "娘",
@@ -10434,7 +11025,8 @@
         "ja": "私の娘です。",
         "en": "She is my daughter."
       }
-    ]
+    ],
+    "id": 592
   },
   {
     "word": "明日",
@@ -10452,7 +11044,8 @@
         "ja": "明日来るの？",
         "en": "Are you coming tomorrow?"
       }
-    ]
+    ],
+    "id": 593
   },
   {
     "word": "鳴る",
@@ -10470,7 +11063,8 @@
         "ja": "俺に怒鳴るなよ。",
         "en": "Don't yell at me."
       }
-    ]
+    ],
+    "id": 594
   },
   {
     "word": "毛",
@@ -10488,7 +11082,8 @@
         "ja": "彼は巻き毛だ。",
         "en": "He has curly hair."
       }
-    ]
+    ],
+    "id": 595
   },
   {
     "word": "木綿",
@@ -10506,7 +11101,8 @@
         "ja": "私は木綿のシャツを２枚買った。",
         "en": "I bought two cotton shirts."
       }
-    ]
+    ],
+    "id": 596
   },
   {
     "word": "戻る",
@@ -10524,7 +11120,8 @@
         "ja": "3分で戻るよ。",
         "en": "I'll be back in three minutes."
       }
-    ]
+    ],
+    "id": 597
   },
   {
     "word": "役に立つ",
@@ -10542,7 +11139,8 @@
         "ja": "役に立つでしょう。",
         "en": "That should help."
       }
-    ]
+    ],
+    "id": 598
   },
   {
     "word": "約束",
@@ -10560,7 +11158,8 @@
         "ja": "約束は約束。",
         "en": "A promise is a promise."
       }
-    ]
+    ],
+    "id": 599
   },
   {
     "word": "訳",
@@ -10579,7 +11178,8 @@
         "ja": "翻訳された!",
         "en": "Translated!"
       }
-    ]
+    ],
+    "id": 600
   },
   {
     "word": "輸出",
@@ -10597,7 +11197,8 @@
         "ja": "武器の輸出が禁止された。",
         "en": "The export of weapons was prohibited."
       }
-    ]
+    ],
+    "id": 601
   },
   {
     "word": "輸入",
@@ -10615,7 +11216,8 @@
         "ja": "輸入品は高い課税対象だ。",
         "en": "Import goods are subject to high taxes."
       }
-    ]
+    ],
+    "id": 602
   },
   {
     "word": "優しい",
@@ -10633,7 +11235,8 @@
         "ja": "姑、優しいよ。",
         "en": "My mother-in-law is kind."
       }
-    ]
+    ],
+    "id": 603
   },
   {
     "word": "遊び",
@@ -10651,7 +11254,8 @@
         "ja": "遊びにこいよ。",
         "en": "Come and see me."
       }
-    ]
+    ],
+    "id": 604
   },
   {
     "word": "予習",
@@ -10669,7 +11273,8 @@
         "ja": "君は予習をするべきだ。",
         "en": "You should prepare your lessons."
       }
-    ]
+    ],
+    "id": 605
   },
   {
     "word": "予定",
@@ -10687,7 +11292,8 @@
         "ja": "今日の予定は？",
         "en": "What's the program for today?"
       }
-    ]
+    ],
+    "id": 606
   },
   {
     "word": "予約",
@@ -10705,7 +11311,8 @@
         "ja": "予約しとくね。",
         "en": "I'll make a reservation."
       }
-    ]
+    ],
+    "id": 607
   },
   {
     "word": "揺れる",
@@ -10724,7 +11331,8 @@
         "ja": "私は床が揺れるのを感じた。",
         "en": "I felt the floor shake."
       }
-    ]
+    ],
+    "id": 608
   },
   {
     "word": "用",
@@ -10742,7 +11350,8 @@
         "ja": "心配ご無用！",
         "en": "Don't worry!"
       }
-    ]
+    ],
+    "id": 609
   },
   {
     "word": "用意",
@@ -10760,7 +11369,8 @@
         "ja": "用意周到だな。",
         "en": "It's well-prepared, isn't it?"
       }
-    ]
+    ],
+    "id": 610
   },
   {
     "word": "用事",
@@ -10778,7 +11388,8 @@
         "ja": "私は街に用事がある。",
         "en": "I have an errand to do in town."
       }
-    ]
+    ],
+    "id": 611
   },
   {
     "word": "葉",
@@ -10796,7 +11407,8 @@
         "ja": "若葉が茂る。",
         "en": "The young leaves are lush."
       }
-    ]
+    ],
+    "id": 612
   },
   {
     "word": "踊り",
@@ -10814,7 +11426,8 @@
         "ja": "踊りましょうか。",
         "en": "Let's dance, shall we?"
       }
-    ]
+    ],
+    "id": 613
   },
   {
     "word": "踊る",
@@ -10832,7 +11445,8 @@
         "ja": "踊るのは好きだよ。",
         "en": "I like to dance."
       }
-    ]
+    ],
+    "id": 614
   },
   {
     "word": "落す",
@@ -10850,7 +11464,8 @@
         "ja": "妻が堕落するのは夫が悪いのだ。",
         "en": "It is their husbands' faults if wives do fall."
       }
-    ]
+    ],
+    "id": 615
   },
   {
     "word": "落る",
@@ -10858,7 +11473,8 @@
     "meanings": [
       "to fall or drop"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 616
   },
   {
     "word": "利用",
@@ -10876,7 +11492,8 @@
         "ja": "彼は雨を利用した。",
         "en": "He availed himself of the rain."
       }
-    ]
+    ],
+    "id": 617
   },
   {
     "word": "理由",
@@ -10894,7 +11511,8 @@
         "ja": "火災の理由は何か。",
         "en": "What caused the fire?"
       }
-    ]
+    ],
+    "id": 618
   },
   {
     "word": "裏",
@@ -10912,7 +11530,8 @@
         "ja": "裏には裏がある。",
         "en": "There are wheels within wheels."
       }
-    ]
+    ],
+    "id": 619
   },
   {
     "word": "立てる",
@@ -10930,7 +11549,8 @@
         "ja": "彼は直に腹を立てる。",
         "en": "He is quick to take offense."
       }
-    ]
+    ],
+    "id": 620
   },
   {
     "word": "留守",
@@ -10948,7 +11568,8 @@
         "ja": "留守番しててね。",
         "en": "Would you look after the place while I'm out?"
       }
-    ]
+    ],
+    "id": 621
   },
   {
     "word": "旅館",
@@ -10966,7 +11587,8 @@
         "ja": "この旅館は客の扱いがよい。",
         "en": "This inn gives good service."
       }
-    ]
+    ],
+    "id": 622
   },
   {
     "word": "両方",
@@ -10984,7 +11606,8 @@
         "ja": "両方要るよ。",
         "en": "We need both."
       }
-    ]
+    ],
+    "id": 623
   },
   {
     "word": "力",
@@ -11003,7 +11626,8 @@
         "ja": "全力でやれ。",
         "en": "Give it all you've got."
       }
-    ]
+    ],
+    "id": 624
   },
   {
     "word": "林",
@@ -11022,7 +11646,8 @@
         "ja": "林檎の形は丸い。",
         "en": "An apple is round in shape."
       }
-    ]
+    ],
+    "id": 625
   },
   {
     "word": "例えば",
@@ -11040,7 +11665,8 @@
         "ja": "例えば、英語が好きですか。",
         "en": "For example, do you like English?"
       }
-    ]
+    ],
+    "id": 626
   },
   {
     "word": "冷える",
@@ -11058,7 +11684,8 @@
         "ja": "今夜は冷えるでしょう。",
         "en": "It will cool down tonight."
       }
-    ]
+    ],
+    "id": 627
   },
   {
     "word": "冷房",
@@ -11076,7 +11703,8 @@
         "ja": "冷房のある部屋が欲しいです。",
         "en": "I would like an air-conditioned room."
       }
-    ]
+    ],
+    "id": 628
   },
   {
     "word": "歴史",
@@ -11094,7 +11722,8 @@
         "ja": "私は歴史に弱い。",
         "en": "I am not up on history."
       }
-    ]
+    ],
+    "id": 629
   },
   {
     "word": "連れる",
@@ -11102,7 +11731,8 @@
     "meanings": [
       "to lead"
     ],
-    "level": "N4"
+    "level": "N4",
+    "id": 630
   },
   {
     "word": "連絡",
@@ -11120,7 +11750,8 @@
         "ja": "連絡を怠るな。",
         "en": "Don't neglect reaching out."
       }
-    ]
+    ],
+    "id": 631
   },
   {
     "word": "腕",
@@ -11138,6 +11769,7 @@
         "ja": "腕が痛いの？",
         "en": "Does your arm hurt?"
       }
-    ]
+    ],
+    "id": 632
   }
 ]
