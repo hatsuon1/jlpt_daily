@@ -55,15 +55,15 @@ let todaysWord = null;
 let counter = 0;
 
 // for supabase
-async function submitReport(questionId, issueType, comment) {
+async function submitReport(feedback) {
   const { error } = await db
     .from('feedback')
     .insert([
       { 
-        id: questionId,  
-        jlpt_level: jlpt_level, 
-        ja_word: ja_word, 
-        en_translation: en_translation, 
+        id: todaysWord.id,  
+        jlpt_level: todaysWord.level, 
+        ja_word: todaysWord.word, 
+        en_translation: todaysWord.meanings, 
         feedback: feedback
       }
     ]);
@@ -250,6 +250,6 @@ form.addEventListener("submit", function (event) {
   }
 });
 
-formFeedback.addEventListener("submit", function(event) => {
+formFeedback.addEventListener("submit", function (event) => {
   console.log("feedback form working");
 });
