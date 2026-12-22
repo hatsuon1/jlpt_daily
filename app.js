@@ -29,6 +29,7 @@ const form = document.querySelector("#guess-form");
 const feedbackBtn = document.getElementById("feedback-btn");
 const feedbackModal = document.getElementById("feedback-modal");
 const fbModalCloseBtn = document.getElementById("fb-modal-close-btn");
+const formFeedback = document.getElementById("feedback-form");
 
 // Where does response go to
 // responseInput disables the submit button
@@ -37,11 +38,13 @@ const responseInput = document.querySelector("#response");
 // We are selecting all the line class
 const lines = document.querySelectorAll(".line");
 
+// results modal box
 const resultModal = document.getElementById("result-modal");
 const viewResultsBtn = document.getElementById("view-results-btn");
 const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
 
+// supabase variables to send information
 const supabaseUrl = 'https://rpzelcmngnmabfvusioe.supabase.co';
 const supabaseKey = 'sb_publishable_2zK9QHV7GGj6KPQosH6Akg_eSWyM9JM';
 const db = supabase.createClient(supabaseUrl, supabaseKey);
@@ -54,8 +57,16 @@ let counter = 0;
 // for supabase
 async function submitReport(questionId, issueType, comment) {
   const { error } = await db
-    .from('question_reports')
-    .insert([{ question_id: questionId, issue_type: issueType, comment: comment }]);
+    .from('feedback')
+    .insert([
+      { 
+        id: questionId,  
+        jlpt_level: jlpt_level, 
+        ja_word: ja_word, 
+        en_translation: en_translation, 
+        feedback: feedback
+      }
+    ]);
 
   if (error) {
     alert('Failed to send report.');
@@ -237,4 +248,8 @@ form.addEventListener("submit", function (event) {
       showResultModal("Out of Attempts!", counter);
     }
   }
+});
+
+formFeedback.addEventListener("submit", function(event) => {
+  console.log("feedback form working");
 });
