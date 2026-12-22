@@ -42,8 +42,8 @@ const viewResultsBtn = document.getElementById("view-results-btn");
 const modalTitle = resultModal.querySelector("h2");
 const closeModalBtn = document.getElementById("close-modal-btn");
 
-const supabaseUrl = 'https://ivjxtjnagnpmauymbyxn.supabase.co';
-const supabaseKey = 'sb_publishable_FW3amZOWoatYKLXe3x-ltw_z-vipOB-';
+const supabaseUrl = 'https://rpzelcmngnmabfvusioe.supabase.co';
+const supabaseKey = 'sb_publishable_2zK9QHV7GGj6KPQosH6Akg_eSWyM9JM';
 const db = supabase.createClient(supabaseUrl, supabaseKey);
 
 
