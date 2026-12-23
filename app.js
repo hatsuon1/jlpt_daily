@@ -61,7 +61,7 @@ async function submitReport(feedback) {
     .from('feedback')
     .insert([
       { 
-        id: todaysWord.id,  
+        question_id: todaysWord.id,  
         jlpt_level: todaysWord.level, 
         ja_word: todaysWord.word, 
         en_translation: todaysWord.meanings, 
