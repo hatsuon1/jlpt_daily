@@ -254,7 +254,7 @@ form.addEventListener("submit", function (event) {
 formFeedback.addEventListener("submit", function (event) {
   console.log("feedback form working");
   // submitting data to supabase
-  cleaned = feedbackResponse.trim();
+  const cleaned = feedbackResponse.trim();
   console.log(cleaned);
   submitReport(cleaned);
 });
