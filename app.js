@@ -30,6 +30,7 @@ const feedbackBtn = document.getElementById("feedback-btn");
 const feedbackModal = document.getElementById("feedback-modal");
 const fbModalCloseBtn = document.getElementById("fb-modal-close-btn");
 const formFeedback = document.getElementById("feedback-form");
+const feedbackResponse = document.getElementById("issue-detail-response");
 
 // Where does response go to
 // responseInput disables the submit button
@@ -252,4 +253,8 @@ form.addEventListener("submit", function (event) {
 
 formFeedback.addEventListener("submit", function (event) {
   console.log("feedback form working");
+  // submitting data to supabase
+  cleaned = feedbackResponse.value.trim();
+  console.log(cleaned);
+  submitReport(cleaned);
 });
